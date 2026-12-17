@@ -1,0 +1,67 @@
+{
+ "zip": "/home/z/my-project/work/references/Samurai Outerwear/Samurai Outerwear (persona).zip",
+ "gif": "/home/z/my-project/work/references/Samurai Outerwear/SmartSelect_20261128_191423.gif",
+ "meta": {
+  "piece_id": "45dae576-4294-49eb-4dbb-b08dc5ffa4a0",
+  "piece_name": "samurai_outerwear",
+  "piece_type": "persona_outerwear",
+  "texture_sources": [
+   {
+    "texture": "body.png"
+   }
+  ],
+  "geometry_sources": [
+   {
+    "arm_size": "wide",
+    "body_size": "medium",
+    "geometry": "geometry.samurai_outerwear.medium.wide",
+    "texture": "texture.png"
+   },
+   {
+    "arm_size": "slim",
+    "body_size": "medium",
+    "geometry": "geometry.samurai_outerwear.medium.slim",
+    "texture": "texture.png"
+   },
+   {
+    "arm_size": "wide",
+    "body_size": "tall",
+    "geometry": "geometry.samurai_outerwear.tall.wide",
+    "texture": "texture.png"
+   },
+   {
+    "arm_size": "slim",
+    "body_size": "tall",
+    "geometry": "geometry.samurai_outerwear.tall.slim",
+    "texture": "texture.png"
+   },
+   {
+    "arm_size": "wide",
+    "body_size": "small",
+    "geometry": "geometry.samurai_outerwear.small.wide",
+    "texture": "texture.png"
+   },
+   {
+    "arm_size": "slim",
+    "body_size": "small",
+    "geometry": "geometry.samurai_outerwear.small.slim",
+    "texture": "texture.png"
+   },
+   {
+    "arm_size": "wide",
+    "body_size": "smaller",
+    "geometry": "geometry.samurai_outerwear.smaller.wide",
+    "texture": "texture.png"
+   },
+   {
+    "arm_size": "slim",
+    "body_size": "smaller",
+    "geometry": "geometry.samurai_outerwear.smaller.slim",
+    "texture": "texture.png"
+   }
+  ]
+ },
+ "atlasFrames": 0,
+ "animated": false,
+ "pieceType": "persona_outerwear"
+}

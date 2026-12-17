@@ -1,0 +1,89 @@
+{
+ "zip": "/home/z/my-project/work/references/Plague Doctor Coat/Plague Doctor Coat (persona).zip",
+ "gif": "/home/z/my-project/work/references/Plague Doctor Coat/SmartSelect_20261128_192414.gif",
+ "meta": {
+  "piece_id": "cb9c4489-2c6d-c648-2a17-c81b3b2f7efe",
+  "piece_name": "texture_plague_doctor_c",
+  "piece_type": "persona_hood",
+  "texture_sources": [
+   {
+    "texture": "head_plague_doctor_c.png",
+    "use_face_uv": true,
+    "animated": true,
+    "frames": 32
+   },
+   {
+    "texture": "body_plague_doctor_c.png"
+   }
+  ],
+  "geometry_sources": [
+   {
+    "arm_size": "wide",
+    "body_size": "medium",
+    "geometry": "geometry.texture_plague_doctor_c.medium.wide",
+    "texture": "texture_plague_doctor_c.png",
+    "animated": true,
+    "frames": 32
+   },
+   {
+    "arm_size": "slim",
+    "body_size": "medium",
+    "geometry": "geometry.texture_plague_doctor_c.medium.slim",
+    "texture": "texture_plague_doctor_c.png",
+    "animated": true,
+    "frames": 32
+   },
+   {
+    "arm_size": "wide",
+    "body_size": "tall",
+    "geometry": "geometry.texture_plague_doctor_c.tall.wide",
+    "texture": "texture_plague_doctor_c.png",
+    "animated": true,
+    "frames": 32
+   },
+   {
+    "arm_size": "slim",
+    "body_size": "tall",
+    "geometry": "geometry.texture_plague_doctor_c.tall.slim",
+    "texture": "texture_plague_doctor_c.png",
+    "animated": true,
+    "frames": 32
+   },
+   {
+    "arm_size": "wide",
+    "body_size": "small",
+    "geometry": "geometry.texture_plague_doctor_c.small.wide",
+    "texture": "texture_plague_doctor_c.png",
+    "animated": true,
+    "frames": 32
+   },
+   {
+    "arm_size": "slim",
+    "body_size": "small",
+    "geometry": "geometry.texture_plague_doctor_c.small.slim",
+    "texture": "texture_plague_doctor_c.png",
+    "animated": true,
+    "frames": 32
+   },
+   {
+    "arm_size": "wide",
+    "body_size": "smaller",
+    "geometry": "geometry.texture_plague_doctor_c.smaller.wide",
+    "texture": "texture_plague_doctor_c.png",
+    "animated": true,
+    "frames": 32
+   },
+   {
+    "arm_size": "slim",
+    "body_size": "smaller",
+    "geometry": "geometry.texture_plague_doctor_c.smaller.slim",
+    "texture": "texture_plague_doctor_c.png",
+    "animated": true,
+    "frames": 32
+   }
+  ]
+ },
+ "atlasFrames": 32,
+ "animated": true,
+ "pieceType": "persona_hood"
+}

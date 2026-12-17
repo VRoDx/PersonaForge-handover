@@ -1,0 +1,46 @@
+{
+ "cosmetic": "Plague Doctor Coat",
+ "plugin": "oraxen-1.220.1",
+ "gameVersion": "1.21.11",
+ "items": [
+  "persona_plague_doctor_coat",
+  "persona_plague_doctor_coat_body"
+ ],
+ "pieceType": "persona_hood",
+ "animatedTexture": true,
+ "atlasFrames": 32,
+ "gifFrames": 58,
+ "expectedCycleMs": 3200,
+ "screenshots": {
+  "front": "cosmetics/plague_doctor_coat/screenshots/oraxen-plague_doctor_coat-front.png",
+  "back": "cosmetics/plague_doctor_coat/screenshots/oraxen-plague_doctor_coat-back.png",
+  "left": "cosmetics/plague_doctor_coat/screenshots/oraxen-plague_doctor_coat-left.png",
+  "right": "cosmetics/plague_doctor_coat/screenshots/oraxen-plague_doctor_coat-right.png",
+  "top": "cosmetics/plague_doctor_coat/screenshots/oraxen-plague_doctor_coat-top.png",
+  "face": "cosmetics/plague_doctor_coat/screenshots/oraxen-plague_doctor_coat-face.png",
+  "close_front": "cosmetics/plague_doctor_coat/screenshots/oraxen-plague_doctor_coat-close_front.png"
+ },
+ "recording": "cosmetics/plague_doctor_coat/recordings/oraxen-plague_doctor_coat-anim.mp4",
+ "videoFrames": 79,
+ "animDeterministic": {
+  "liveness": "STATIC",
+  "meanFrameDiff": 0.032,
+  "autocorrAtExpectedCycle": -0.176,
+  "expectedCycleMs": 3200,
+  "atlasFrames": 32,
+  "nFrames": 79,
+  "v3": {
+   "liveness": "SUBTLE_HUE",
+   "circularVariance": 0.0062,
+   "hueSpreadRad": 0.396,
+   "brightnessRelStd": 0.2056,
+   "brightnessAutocorr": 0.723,
+   "autocorrBest": 0.314,
+   "autocorrAtExpected": 0.011,
+   "estCycleMs": 3100,
+   "expectedCycleMs": 3200,
+   "frames": 79
+  }
+ },
+ "equipOk": true
+}

@@ -1,0 +1,34 @@
+# Inspection Report — Plague Doctor Coat (Oraxen 1.220.1, Java 1.21.11)
+
+**Note on resolution:** The Java frames are very small (player is ~30px tall in-frame) and show the **back** of the cosmetic, while the reference shows multiple **front/side angles**. Only the large emissive areas are reliably assessable; fine pixel-level animation (e.g., the tiny flickering green dots on the coat trim) is **UNVERIFIED** at this resolution.
+
+## 1. Is the animation playing?
+- **Reference:** Yes — the green emissive glow spots on the coat body/trim visibly change position and intensity between REF t0→t3, and the beak glow (pale cyan) also varies with angle. This is a color/glow-cycling (emissive shimmer) animation.
+- **Java:** The central glowing emblem on the coat back (green core with pale halo) is present in all four frames. There is a *slight* apparent change in the halo brightness/extent between JAVA t0 and t1, but the emblem looks essentially **identical across t1→t3**. At this resolution I cannot confirm genuine frame-by-frame cycling vs. a static emissive texture. **Partially UNVERIFIED — leaning toward mostly static or extremely subtle.**
+
+## 2. Do animated regions match?
+- The reference animates: (a) scattered green emissive dots on the coat, (b) beak/eye glow.
+- Java: a single concentrated green/white glow emblem on the back is visible. This is plausibly the back-face of the same animated texture (the reference's scattered dots are on the front/sides, not visible from behind). The glow *region* is consistent with the cosmetic's design. The **beak glow cannot be verified** (beak not clearly visible / viewed from behind). Match: **plausible but UNVERIFIED in detail.**
+
+## 3. Speed / cycle consistency
+- Cannot measure reliably: no clearly identifiable phase change between Java frames beyond t0→t1. If the t0→t1 difference is real animation, it's too subtle to compare against the reference's cadence. **UNVERIFIED.**
+
+## 4. Loop cleanliness
+- The recording spans "two cycles," but JAVA t0 and t3 appear near-identical, which is *consistent* with a clean loop **or** with a static texture — not distinguishable. **UNVERIFIED.**
+
+## 5. Frozen parts / snapping / flicker / missing elements
+- No snapping or flicker artifacts detected.
+- No missing model parts — hat, coat, and glow emblem all render correctly.
+- Main concern: **the coat-body glow animation may be frozen** in Java, but frame size prevents a definitive call.
+
+## 6. Differences table
+
+| Frame | Component | Issue | Severity |
+|---|---|---|---|
+| JAVA t1–t3 | Coat back glow emblem | No perceptible phase change (possibly frozen emissive cycling) — **needs higher-res capture to confirm** | Medium (if confirmed) / Info (if resolution artifact) |
+| JAVA t0–t3 | Beak glow | UNVERIFIED — beak not visible from camera angle | Info (inspection limitation, not a defect) |
+| All | Rendering engine | Reference is a studio render (black backdrop, ideal lighting); Java uses in-game lighting — expected brightness differences only, not conversion defects | Info |
+
+## 7. VERDICT
+
+**ANIM_PARTIAL** — The cosmetic converts and renders correctly with its emissive glow present, but the Java frames show at best very subtle texture animation and cannot confirm active cycling; a higher-resolution or closer-camera capture is required to distinguish a frozen emissive frame from a resolution-limited view. If a re-capture confirms no phase change, downgrade to **ANIM_STATIC_IN_JAVA**.

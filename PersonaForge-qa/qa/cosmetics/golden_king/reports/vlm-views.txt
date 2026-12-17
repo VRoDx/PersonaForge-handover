@@ -1,0 +1,14 @@
+1. **Same cosmetic present?** Yes — a black/gold ornamental cosmetic is visible on the player's head in all four Java screenshots, consistent with the Golden King's palette. However, the Java renders are very small, so fine details are UNVERIFIED.
+
+2. **Geometry:** The reference is a large, bulky crown + pauldron/upper-body assembly covering the head and shoulders, with prominent tall crown spikes. In the Java shots, the cosmetic appears noticeably smaller and confined to the head, without the wide shoulder/pauldron spread visible in REF0/REF2. The crown spikes on top are present but appear shorter. The apparent size reduction could partly be normal head-attachment scaling vs. the preview render, but the missing shoulder bulk suggests missing or mispositioned parts. Severity: major; partially confounded by renderer/scale difference.
+
+3. **Texture:** The black base with gold/orange accents matches the reference palette on the visible pixels. No checkerboard/missing-texture pattern is visible. UV detail, crown face patterns, and white highlights cannot be judged at this resolution — UNVERIFIED.
+
+4. **Attachment:** Worn on the head, correct region for a crown cosmetic. Offset looks reasonable (sits on head, not floating or buried). The reference also shows shoulder armor extending onto the torso, which is not clearly present in Java — possibly a separate bone/attachment not converted.
+
+5. **Differences:**
+   - All views, whole cosmetic — smaller overall footprint / missing shoulder-pauldron spread: **major** — could be renderer scale difference, but the absent shoulder mass looks like a conversion defect.
+   - All views, crown spikes — appear shorter/less pronounced: **minor-to-major** — possibly resolution-limited; UNVERIFIED.
+   - Texture detail fidelity: **UNVERIFIED** (screenshots too small).
+
+6. **VERDICT: PARTIAL** — the cosmetic is present, correctly attached to the head, with matching palette, but the Java result appears to lack the full crown bulk/shoulder armor of the original; higher-resolution screenshots would be needed for a confident PASS.
