@@ -1,0 +1,32 @@
+## Inspection Report — Wow Frog Hoodie (Oraxen 1.220.1, Java 1.21.11)
+
+### 1. Is the animation playing in Java frames?
+**Yes — animation is playing.** Across JAVA t0 → t3, the frog-face region (green head, orange/brown belly) is consistently present, and the yellow sparkle/glint pixels on the dark hoodie fabric **change position between frames** (e.g., sparkles shift between the left chest area in t0/t1 and more symmetric/both-side placement in t2/t3). This indicates an active per-frame texture animation, not a frozen texture.
+
+### 2. Do animated parts match the reference?
+- **Match:** The frog face (green eyes/top, orange mouth/belly) and scattered yellow sparkle accents appear in the same body region (front chest/hood area) as REF t0/t3. Sparkle shimmer is the animated element in both.
+- **Difference:** The reference includes frames showing the **back** of the hoodie (REF t1/t2) with sparkle accents on the back shoulders. All Java frames are front-facing, so the back-face animation **cannot be verified** — the Java frames simply don't show that side. Back animation = **UNVERIFIED**, not proven defective.
+- Rendering-engine note: Java frames are dimmer/smaller with in-game lighting and nametag; this affects brightness perception only, not the animation logic.
+
+### 3. Speed / cycle plausibility
+Java frames span "two animation cycles" per the capture description. Sparkle positions differ between t0/t1 and t2/t3, and t3 differs from t0 — consistent with a slow shimmer cycle plausibly matching the reference cadence. No evidence of hyper-fast flicker or stalled timing. **Plausible pass**, though exact FPS cannot be measured from 4 frames (partially UNVERIFIED).
+
+### 4. Clean loop?
+JAVA t3 does not exactly equal JAVA t0 (sparkle layout differs slightly). If the capture truly spans two cycles, t3 ≈ t0 would be expected for a clean loop; the mismatch suggests either a phase offset or a non-trivial shimmer pattern. **Minor, low severity.**
+
+### 5. Frozen parts / snapping / flicker / missing elements
+- No frozen regions detected on the visible (front) face.
+- No snapping or violent flicker — sparkle changes are discrete but that matches pixel-art shimmer behavior.
+- No missing animated elements on the visible face; frog face is fully present in all Java frames.
+
+### 6. Differences table
+
+| # | Frame | Component | Difference | Severity |
+|---|-------|-----------|------------|----------|
+| 1 | JAVA t1–t2 vs REF t1–t2 | Hoodie back sparkles | Back-face animation not visible in Java capture — cannot confirm back animates | UNVERIFIED (capture angle, not proven defect) |
+| 2 | JAVA t3 vs JAVA t0 | Sparkle pixels | Loop state not identical after nominal two cycles | Low |
+| 3 | All JAVA frames | Overall brightness/scale | Darker, smaller due to in-game lighting/zoom | Informational — rendering engine, not a defect |
+
+### 7. VERDICT
+**ANIM_PASS**
+(Front-face shimmer animation confirmed live and matching the reference; back-face animation unverifiable due to camera angle; loop alignment slightly ambiguous at low severity.)

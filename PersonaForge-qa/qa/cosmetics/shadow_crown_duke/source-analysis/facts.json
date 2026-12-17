@@ -1,0 +1,25 @@
+{
+ "zip": "/home/z/my-project/work/references/Shadow Crown Duke/Shadow Crown Duke (persona).zip",
+ "gif": "/home/z/my-project/work/references/Shadow Crown Duke/SmartSelect_20261128_192556.gif",
+ "meta": {
+  "piece_id": "375e2899-127b-a045-be5a-2a2bb0d241bf",
+  "piece_name": "shadow_crown_duke",
+  "piece_type": "persona_hood",
+  "texture_sources": [
+   {
+    "texture": "head.png",
+    "use_face_uv": true,
+    "animated": true,
+    "frames": 16
+   },
+   {
+    "texture": "body.png",
+    "animated": true,
+    "frames": 16
+   }
+  ]
+ },
+ "atlasFrames": 16,
+ "animated": true,
+ "pieceType": "persona_hood"
+}

@@ -1,0 +1,38 @@
+## Inspection
+
+**Note on frames:** The Java frames are small, captured from a distance, and at a different camera angle than the reference. The fine shimmer/glow details visible in the reference (chest panel texture, edge glow) cannot be resolved reliably at this resolution — those specific regions are marked UNVERIFIED. What *can* be inspected is the dominant color state of the crown and upper body across the four frames.
+
+### 1. Is the animation playing?
+Yes, partially. Comparing the Java frames:
+- JAVA t0: crown/body purple, dark.
+- JAVA t1: essentially identical to t0 (no visible change over this step).
+- JAVA t2: **clear magenta/pink tint on the crown top** — a distinct phase shift, matching the reference's purple→magenta cycle (REF t1/t3 show the same pink phase).
+- JAVA t3: returned toward the purple state.
+
+So the cosmetic is not frozen — at least one full color phase transition (purple ↔ magenta) is visible.
+
+### 2. Same regions / kind of change?
+The region that changes in Java (crown) matches the reference's primary animated region (crown cycles purple→magenta→purple). The reference also shows animated shimmer on the chest/body panel; that region in the Java frames is too small/dark to verify — **UNVERIFIED**, not evidence of a defect.
+
+### 3. Speed/cycle consistency
+The Java sampling spans two cycles but the visible state sequence (purple, purple, magenta, purple) is broadly consistent with a cycling timeline like the reference's (magenta appears at alternating phases in both REF and JAVA). No evidence of wrong speed; exact tick timing can't be measured from stills — UNVERIFIED.
+
+### 4. Clean loop
+JAVA t0 and JAVA t3 both show the purple state, consistent with a clean loop. Weakly confirmed (low resolution).
+
+### 5. Frozen parts / snapping / flicker
+- No flicker or snapping detected.
+- t0→t1 showing no change is plausible (sampling may have caught two frames in the same phase); not a defect on its own.
+- No missing animated elements detectable.
+
+### 6. Differences table
+
+| Frame | Component | Difference | Severity |
+|---|---|---|---|
+| JAVA t1 | Crown color phase | No visible change vs t0 (may be sampling artifact) | Minor / possibly none |
+| JAVA t0–t3 | Body/chest shimmer | Cannot be resolved at capture resolution | UNVERIFIED — inspection limit, not a defect |
+
+Rendering-engine differences (lighting, grass background, player model vs. armor stand in REF) are environmental and not conversion defects.
+
+### 7. VERDICT: **ANIM_PASS**
+The animated color cycle (purple ↔ magenta on the crown) is confirmed present and looping in the Java client. Confidence moderate due to low-resolution capture; fine shimmer details UNVERIFIED rather than failed.

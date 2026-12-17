@@ -1,0 +1,24 @@
+{
+ "zip": "/home/z/my-project/work/references/OG Green/OG Green (persona).zip",
+ "gif": "/home/z/my-project/work/references/OG Green/SmartSelect_20261128_191005.gif",
+ "meta": {
+  "piece_id": "5ceed121-19b3-a024-09bd-90310cceff02",
+  "piece_name": "xbox_base",
+  "piece_type": "persona_skin",
+  "tint_base_color": {
+   "r_color": "#FF7F4A"
+  },
+  "texture_sources": [
+   {
+    "texture": "skin_xbox_head.png",
+    "use_face_uv": true
+   },
+   {
+    "texture": "skin_xbox_body.png"
+   }
+  ]
+ },
+ "atlasFrames": 0,
+ "animated": false,
+ "pieceType": "persona_skin"
+}

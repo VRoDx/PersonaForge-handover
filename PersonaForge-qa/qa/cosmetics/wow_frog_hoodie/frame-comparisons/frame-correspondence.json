@@ -1,0 +1,44 @@
+{
+ "cosmetic": "Wow Frog Hoodie",
+ "atlasFrames": 4,
+ "cycleMs": 400,
+ "records": [
+  {
+   "sourceFrame": 0,
+   "gifPhase": 0.0,
+   "javaSamples": 13,
+   "javaHueRad": 1.491,
+   "sourceHueRad": 1.159,
+   "hueDeltaRad": 0.332,
+   "verdict": "PHASE_OK"
+  },
+  {
+   "sourceFrame": 1,
+   "gifPhase": 0.25,
+   "javaSamples": 13,
+   "javaHueRad": 1.491,
+   "sourceHueRad": 1.159,
+   "hueDeltaRad": 0.331,
+   "verdict": "PHASE_OK"
+  },
+  {
+   "sourceFrame": 2,
+   "gifPhase": 0.5,
+   "javaSamples": 12,
+   "javaHueRad": 1.482,
+   "sourceHueRad": 1.151,
+   "hueDeltaRad": 0.331,
+   "verdict": "PHASE_OK"
+  },
+  {
+   "sourceFrame": 3,
+   "gifPhase": 0.75,
+   "javaSamples": 12,
+   "javaHueRad": 1.488,
+   "sourceHueRad": 1.151,
+   "hueDeltaRad": 0.337,
+   "verdict": "PHASE_OK"
+  }
+ ],
+ "coverage": "4/4"
+}

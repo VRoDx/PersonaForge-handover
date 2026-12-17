@@ -1,0 +1,13 @@
+1. **Same cosmetic present?** Yes — a dark charcoal hoodie-like garment on the torso with a green/brown frog graphic on the chest, matching the reference. Not just the bare player.
+
+2. **Geometry:** Overall torso shape and proportions match the reference (dark body, layered chest panel). However, the reference clearly includes a **hood covering the head** (the large gray/light block atop the model in all 4 ref frames), and in the Java screenshots the head is bare (player skin head visible). No obvious floating or clipped parts on the torso; leg area is largely obscured/UNVERIFIED at this resolution.
+
+3. **Texture:** Front view shows the green frog body with brown/tan accents and lighter highlights on a dark gray garment — palette matches the reference front. Back view is uniformly dark gray like REF1/REF2. Side views too small to judge cuff stripes → UNVERIFIED. No checkerboard/missing-texture pattern visible.
+
+4. **Attachment:** Worn on chest/torso region at correct offset — matches where the reference garment sits. Correct body region.
+
+5. **Differences:**
+   - Java front/back: missing hood/head coverage — affected part: hood — **major** — could partly be a renderer/layer difference, but the hood geometry should still render on the head slot, so likely a conversion/attachment defect (hood omitted or bound to wrong bone).
+   - Java sides: cuff stripe details unresolvable — UNVERIFIED.
+
+6. **VERDICT: PARTIAL** — torso cosmetic converts faithfully, but the hood/head portion is missing.

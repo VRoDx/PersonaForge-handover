@@ -1,0 +1,12 @@
+{
+ "liveness": "SUBTLE_BRIGHTNESS",
+ "circularVariance": 0.0006,
+ "hueSpreadRad": 0.116,
+ "brightnessRelStd": 0.0395,
+ "brightnessAutocorr": 0.913,
+ "autocorrBest": 0.717,
+ "autocorrAtExpected": 0.375,
+ "estCycleMs": 4100,
+ "expectedCycleMs": 400,
+ "frames": 50
+}

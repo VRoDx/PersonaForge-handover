@@ -1,0 +1,23 @@
+{
+ "zip": "/home/z/my-project/work/references/Wow Frog Hoodie/Wow Frog Hoodie (persona).zip",
+ "gif": "/home/z/my-project/work/references/Wow Frog Hoodie/SmartSelect_20261128_190943.gif",
+ "meta": {
+  "piece_id": "6f0a2166-07ab-5925-2eae-04eeaa14dacb",
+  "piece_name": "wow_frog_hoodie",
+  "piece_type": "persona_outerwear",
+  "texture_sources": [
+   {
+    "texture": "head.png",
+    "use_face_uv": true
+   },
+   {
+    "texture": "body.png",
+    "animated": true,
+    "frames": 4
+   }
+  ]
+ },
+ "atlasFrames": 4,
+ "animated": true,
+ "pieceType": "persona_outerwear"
+}
