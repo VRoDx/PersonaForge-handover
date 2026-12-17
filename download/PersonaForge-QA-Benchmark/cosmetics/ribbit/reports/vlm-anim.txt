@@ -1,0 +1,31 @@
+## Inspection Report — Ribbit (Oraxen 1.220.1, Java 1.21.11)
+
+### 1. Is the animation playing in the Java frames?
+**No visible animation detected.** JAVA t0–t3 (spanning two cycles) show the cosmetic as a static green chest/backpack with a dark frog head. No perceivable color shift, shimmer, or pattern change across any frame. However, the Java frames are low-resolution and captured from a distance — fine pixel-level shimmer on the lower edge (where the reference animates) may be below resolvable detail. The lower-front/side areas of the Java cosmetic are technically **UNVERIFIED at pixel level**; the overall frames themselves are consistent and verifiable.
+
+### 2. Animated parts match?
+- **Reference:** a bright neon-green glow band on the lower torso/sleeve edges cycles in intensity/position across REF t0→t3 (clearly visible change: glowing patch migrates/brightens each phase). The screen/visor element on the head also shifts appearance (white rectangle visible at t0/t3, teal accents at t1).
+- **Java:** cosmetic renders with correct geometry, green palette, and the frog head — but no visible cycling glow band. Base texture matches the reference's *base* state.
+
+### 3. Speed/cycle consistency
+Cannot be assessed — no change over time is observable in Java frames, so no cycle period can be measured.
+
+### 4. Clean loop
+JAVA t0 and t3 are effectively identical (consistent with either a frozen state or a completed cycle), but since no intermediate change exists, loop behavior is **UNVERIFIED** — indistinguishable from a frozen texture.
+
+### 5. Frozen parts / snapping / flicker
+- Entire cosmetic appears frozen in Java frames (head, torso, glow band all static).
+- No flicker or snapping (nothing changes at all).
+- No missing geometry — model conversion itself looks correct.
+
+### 6. Differences
+
+| Frame(s) | Component | Difference | Severity |
+|---|---|---|---|
+| JAVA t0–t3 (all) | Lower torso/sleeve glow band | Neon glow cycling absent (static base texture) — per-frame detail UNVERIFIED due to resolution, but no macro-level change across two cycles | **High** |
+| JAVA t0–t3 (all) | Head visor element | Reference visor appearance varies per phase; Java head appears static | **Medium** (UNVERIFIED detail, small on-screen) |
+
+Note: static lighting/shading differences between the reference renders (dark studio) and Java frames (in-world grass lighting) are rendering-engine/environment differences, not conversion defects.
+
+### 7. VERDICT
+**ANIM_STATIC_IN_JAVA** — the reference GIF clearly animates (glow cycling on lower torso, visor change), while the Java frames show no detectable animation over two cycles. Caveat: Java capture resolution means pixel-level shimmer is UNVERIFIED; recommend a closer re-capture before final confirmation, but the absence of any macro change across a full span strongly indicates the animated texture is not playing.

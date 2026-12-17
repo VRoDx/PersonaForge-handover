@@ -1,0 +1,14 @@
+1. **Same cosmetic present?** Yes — a checkered green/yellow body cosmetic with dark inner layer and red/pink lower parts is visible on the player in all Java views, consistent with the Oni Swordsmen outfit. Not a bare player.
+
+2. **Geometry:** Overall structure matches: torso-length outer coat over a darker inner layer, sleeves with lighter cuff areas, and full-leg coverage. No floating or missing limbs visible. The coat appears slightly shorter on the legs in Java than the near-ground-length coat in REF (REF coat reaches near ankle height on the front; Java shows red only from hip down in a narrower column — the coat's red half may be shortened or moved). Small images; leg/coat length is UNVERIFIED at this resolution.
+
+3. **Texture:** Palette matches (green/yellow checker, crimson red, black, white accents, pinkish red on legs). Checker pattern is present and not scrambled or checkerboard-missing-texture. Key difference: in the reference, the **crimson red half of the coat dominates the front/back of the torso**, with the checker on the sides. In Java, the **checker dominates the torso front/back**, and red appears mainly on the legs/lower area. This looks like a UV/region assignment difference or the outer coat layer rendering differently, not random UV scrambling.
+
+4. **Attachment:** Worn on the correct region (body/legs as an outfit). No visible offset, floating, or clipping into the player.
+
+5. **Differences:**
+   - All views, torso outer coat: red vs checkered halves appear swapped/shifted relative to reference — **major**; could be renderer/layer rendering differences (e.g., outer-layer coat not rendering fully on Java), but more likely a conversion/UV defect.
+   - All views, lower body: red/pink leg coloring present but coat length appears shorter than reference — **minor**; possibly renderer scale — UNVERIFIED due to image size.
+   - Cuffs/white accents: present, matching — no defect.
+
+6. **VERDICT: PARTIAL** — correct cosmetic, palette, and attachment; visible redistribution of the red/checkered pattern and apparent coat-length difference.

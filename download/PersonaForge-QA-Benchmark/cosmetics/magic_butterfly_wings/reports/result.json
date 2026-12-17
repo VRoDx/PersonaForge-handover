@@ -1,0 +1,45 @@
+{
+ "cosmetic": "Magic Butterfly Wings",
+ "plugin": "oraxen-1.220.1",
+ "gameVersion": "1.21.11",
+ "items": [
+  "persona_magic_butterfly_wings"
+ ],
+ "pieceType": "persona_back",
+ "animatedTexture": true,
+ "atlasFrames": 8,
+ "gifFrames": 84,
+ "expectedCycleMs": 800,
+ "screenshots": {
+  "front": "cosmetics/magic_butterfly_wings/screenshots/oraxen-magic_butterfly_wings-front.png",
+  "back": "cosmetics/magic_butterfly_wings/screenshots/oraxen-magic_butterfly_wings-back.png",
+  "left": "cosmetics/magic_butterfly_wings/screenshots/oraxen-magic_butterfly_wings-left.png",
+  "right": "cosmetics/magic_butterfly_wings/screenshots/oraxen-magic_butterfly_wings-right.png",
+  "top": "cosmetics/magic_butterfly_wings/screenshots/oraxen-magic_butterfly_wings-top.png",
+  "face": "cosmetics/magic_butterfly_wings/screenshots/oraxen-magic_butterfly_wings-face.png",
+  "close_front": "cosmetics/magic_butterfly_wings/screenshots/oraxen-magic_butterfly_wings-close_front.png"
+ },
+ "recording": "cosmetics/magic_butterfly_wings/recordings/oraxen-magic_butterfly_wings-anim.mp4",
+ "videoFrames": 50,
+ "animDeterministic": {
+  "liveness": "STATIC",
+  "meanFrameDiff": 0.049,
+  "autocorrAtExpectedCycle": 0.3,
+  "expectedCycleMs": 800,
+  "atlasFrames": 8,
+  "nFrames": 50,
+  "v3": {
+   "liveness": "SUBTLE_HUE",
+   "circularVariance": 0.0057,
+   "hueSpreadRad": 0.377,
+   "brightnessRelStd": 0.057,
+   "brightnessAutocorr": 0.991,
+   "autocorrBest": 0.643,
+   "autocorrAtExpected": -0.095,
+   "estCycleMs": 3700,
+   "expectedCycleMs": 800,
+   "frames": 50
+  }
+ },
+ "equipOk": true
+}

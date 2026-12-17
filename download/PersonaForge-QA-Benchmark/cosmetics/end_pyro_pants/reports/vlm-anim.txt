@@ -1,0 +1,28 @@
+# Inspection Report: End Pyro Pants (Oraxen 1.220.1 → Java 1.21.11)
+
+## Reference (top row, REF10–REF13)
+- The cosmetic animates strongly: the skirt/leg region cycles between dark ender-black pixels and bright magenta/purple glow patches. The bright flare shifts position and intensity each phase (peak flare at bottom hem in REF10/REF12, asymmetric flare REF11/REF13). This is a color-cycling/shimmer animation, likely with multiple texture frames.
+- Geometry consistent throughout.
+
+## Java frames (bottom row, JAVA10–JAVA13)
+- Cosmetic is present and rendered on the player: purple pants visible on the legs in all four frames. Overall texture is clearly the purple/ender-style cosmetic, so conversion of the **static** texture succeeded.
+- However, at this capture resolution (~60 px character height), the four Java frames are essentially indistinguishable from one another. I cannot resolve pixel-level pattern changes in the leg texture across frames. I will not claim the pixels animate when I cannot see them.
+
+## Findings
+
+1. **Animation playing?** UNVERIFIED. All four Java frames look visually identical; no discernible color/pattern shift is resolvable. Either the animation is frozen/static, or it is too fine-grained to detect at this zoom — indistinguishable from the supplied evidence.
+2. **Region match?** Animated region in Java (legs) corresponds to the animated region in reference (skirt/legs). ✔ base texture region correct. Behavior UNVERIFIED.
+3. **Speed/cycle?** Cannot evaluate — no visible change to time-stamp.
+4. **Clean loop?** Cannot evaluate; frames identical (which trivially satisfies "first ≈ last," but that also holds for a frozen texture, so it is not evidence of looping).
+5. **Anomalies:** No missing model, no geometry break, no z-fighting/flicker. The white/gray "robe" overlay from the reference is not clearly visible on the Java character (upper body appears to be the player's blue shirt), suggesting the reference is a full stand render while Java shows only the pants layer — a presentation difference, not necessarily a defect. No bright magenta flare state observed in any Java frame (e.g., JAVA12 should correspond to a high-flare reference phase; Java shows no bright flare), which weakly suggests either a frozen mid-cycle frame or missing animated frames.
+6. **Differences table:**
+
+| Frame | Component | Issue | Severity |
+|---|---|---|---|
+| JAVA10–13 | Leg texture animation | No resolvable change across frames spanning 2 cycles; expected phase-to-phase color cycling not observable | **Major** (if confirmed frozen) / UNVERIFIED |
+| JAVA12 | Glow flare | Reference phase shows intense magenta hem flare; Java shows none | Moderate |
+| All | Upper overlay | Reference robe/overlay not visible in Java render | Minor / possibly capture framing |
+
+## Verdict
+
+**ANIM_STATIC_IN_JAVA** (provisional) — the reference clearly animates while the Java frames show no detectable animation over two cycles. Caveat: frame resolution is insufficient for pixel-level verification; re-capture at ≥2× zoom or with a texture-debug view is recommended before a hard ANIM_FAIL. Base cosmetic rendering itself is a PASS.

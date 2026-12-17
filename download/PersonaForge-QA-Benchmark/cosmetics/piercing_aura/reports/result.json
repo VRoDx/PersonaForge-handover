@@ -1,0 +1,45 @@
+{
+ "cosmetic": "Piercing Aura",
+ "plugin": "oraxen-1.220.1",
+ "gameVersion": "1.21.11",
+ "items": [
+  "persona_piercing_aura"
+ ],
+ "pieceType": "persona_face_accessory",
+ "animatedTexture": true,
+ "atlasFrames": 16,
+ "gifFrames": 80,
+ "expectedCycleMs": 1600,
+ "screenshots": {
+  "front": "cosmetics/piercing_aura/screenshots/oraxen-piercing_aura-front.png",
+  "back": "cosmetics/piercing_aura/screenshots/oraxen-piercing_aura-back.png",
+  "left": "cosmetics/piercing_aura/screenshots/oraxen-piercing_aura-left.png",
+  "right": "cosmetics/piercing_aura/screenshots/oraxen-piercing_aura-right.png",
+  "top": "cosmetics/piercing_aura/screenshots/oraxen-piercing_aura-top.png",
+  "face": "cosmetics/piercing_aura/screenshots/oraxen-piercing_aura-face.png",
+  "close_front": "cosmetics/piercing_aura/screenshots/oraxen-piercing_aura-close_front.png"
+ },
+ "recording": "cosmetics/piercing_aura/recordings/oraxen-piercing_aura-anim.mp4",
+ "videoFrames": 50,
+ "animDeterministic": {
+  "liveness": "STATIC",
+  "meanFrameDiff": 0.071,
+  "autocorrAtExpectedCycle": 0.203,
+  "expectedCycleMs": 1600,
+  "atlasFrames": 16,
+  "nFrames": 50,
+  "v3": {
+   "liveness": "SUBTLE_HUE",
+   "circularVariance": 0.0114,
+   "hueSpreadRad": 0.566,
+   "brightnessRelStd": 0.0922,
+   "brightnessAutocorr": 0.683,
+   "autocorrBest": 0.647,
+   "autocorrAtExpected": -0.017,
+   "estCycleMs": 4500,
+   "expectedCycleMs": 1600,
+   "frames": 50
+  }
+ },
+ "equipOk": true
+}

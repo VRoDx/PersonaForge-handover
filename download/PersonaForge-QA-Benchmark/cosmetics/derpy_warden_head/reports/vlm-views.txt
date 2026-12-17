@@ -1,0 +1,13 @@
+1. Yes — the Java screenshots show a teal/dark warden-like head cosmetic worn by the player (in addition to the player's own body).
+
+2. Geometry: Overall head-cube shape and proportions look similar to REF0/REF3. The horn-like protrusions visible in the reference (top-left and top-right spikes) appear on the Java front view as small side protrusions, but they look reduced/partially missing in the Java views (especially back/left/right, where the reference back views show prominent horns). No obvious floating or clipped parts; the head sits on the player's head region. Horn completeness: UNVERIFIED at this resolution/angle.
+
+3. Texture: Palette matches — teal/cyan speckled top fading to dark navy/black lower half, with a lighter face plate area visible on the Java front view, consistent with REF0/REF3. No checkerboard/missing-texture pattern, no scrambling visible at this size. Fine detail fidelity: UNVERIFIED due to small render size.
+
+4. Attachment: Worn on the head, correct region and roughly correct offset (sits over the player's head, replacing hat layer).
+
+5. Differences:
+   - Back/left/right views, horns: horns appear much shorter or absent compared to REF1/REF2 (which show prominent top spikes from behind). Severity: major. Could be a renderer/angle difference, but the reference back views clearly show them, so likely a conversion defect (missing bone/cube).
+   - Front view, horns: side horns present but smaller than REF0. Severity: minor–major; possibly scale/position offset or renderer perspective.
+
+6. VERDICT: PARTIAL

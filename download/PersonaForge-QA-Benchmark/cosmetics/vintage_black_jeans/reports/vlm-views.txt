@@ -1,0 +1,14 @@
+1. **Same cosmetic present?** Yes, partially verifiable. The Java screenshots show dark/black pants on the legs with what appears to be a light-blue bib panel on the front torso, consistent with an "overall/jeans" cosmetic. However, at the tiny on-screen scale of the Java screenshots, fine texture detail is UNVERIFIABLE.
+
+2. **Geometry:** The reference GIFs show an oversized showcase render (large legs/torso with a tall white bib front). The Java result shows the cosmetic rendered at normal player-leg scale on the leg layers, with a bib-like blue panel on the chest. No floating, buried, or clipping geometry is visible. No extra or missing parts can be confirmed at this resolution — UNVERIFIED for fine structure.
+
+3. **Texture:** The legs in Java are black/dark with subtle pixel variation, matching the dark jeans palette of the reference. The blue/white bib element appears on the front (and seemingly also visible from the back view, which is suspicious — in the reference the bib is a front-only element; if the blue panel appears on the back view too, that suggests a UV/mirroring issue). Texture is too small to rule out UV scrambling — UNVERIFIED beyond palette.
+
+4. **Attachment:** Worn on the legs (lower body) and the bib portion on the torso — the correct body regions for jeans/overalls. Offset looks correct; no mispositioning visible.
+
+5. **Differences:**
+   - All views, bib panel possibly visible from the back: **minor-to-major** — could be a renderer difference (Java leg-layer rendering) or a UV mirroring defect in conversion. UNVERIFIED due to scale.
+   - All views, overall scale: the reference's oversized showcase proportions are not reproduced — **minor**, likely just a preview-render difference (reference GIFs are zoomed showcase renders), not a conversion defect.
+   - Fine texture detail: **UNVERIFIED** at this resolution.
+
+6. **VERDICT: PARTIAL** — the cosmetic is present, attached to the correct region, with a matching dark-jeans palette, but resolution prevents confirming texture fidelity, and the possible back-visible bib warrants a higher-resolution check.

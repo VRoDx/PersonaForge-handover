@@ -1,0 +1,16 @@
+## Inspection Report — Mecha Knight (Oraxen 1.220.1, Java 1.21.11)
+
+**Reference row (REF t0–t3):** Clearly animated. The cyan/blue flame plumes around the shoulders and torso change shape, brightness, and coverage frame-to-frame (t1 shows a large bright flame cluster on the right shoulder, t2 shifts it, t3 spreads bright cyan across both sides). Dark armor panels and eye glow also shift slightly. Strong shimmer/energy-flame color cycling.
+
+**Java row (JAVA t0–t3):**
+1. **Animation playing?** No detectable change. All four Java frames show the cosmetic in essentially the same state — same blue/cyan distribution on the wings/shoulder plumes, same dark armor patterning, same teal visor. No visible flame spread, brightness shift, or pattern movement across the sampled span (which covers two full reference cycles, so a real cycle would necessarily show variation).
+2. **Region match:** Cannot confirm — no changing regions observed. The static texture does place cyan energy effects in approximately the correct areas (shoulders, side plumes, visor), so the *base* converted texture is correct, but the animated flame overlay appears absent or frozen on its first frame.
+3. **Speed/cycle:** N/A — no cycle observable over a two-cycle window.
+4. **Loop:** N/A — first and last frames are identical, but this indicates stasis, not clean looping.
+5. **Frozen/missing parts:** The animated energy-flame element (the dominant animated feature in the reference) is frozen/missing. No flicker or snapping observed — because nothing changes at all.
+6. **Differences:**
+   - JAVA t0–t3 (all four frames), component: animated cyan flame/energy plumes (shoulders + torso sides), severity: **major** — reference shows strong frame-to-frame variation; Java shows none.
+   - Reference eye/visor glow variation: also static in Java, severity: moderate (less prominent at Java's small render scale — flagged with lower confidence).
+7. **Caveats:** Java frames are small, back/three-quarter angled, outdoor-lit, and downsampled; subtle shimmer could theoretically be washed out by compression/scale. However, the reference's animation is high-contrast and large-area — it would be visible even at this scale. Rendering-engine lighting differences explain the overall tone shift (darker armor, no glow bloom) but do not explain total absence of temporal change. No frame is marked UNVERIFIED; all four are inspectable, just mutually identical.
+
+## VERDICT: ANIM_STATIC_IN_JAVA

@@ -1,0 +1,35 @@
+## Inspection Report — Golden King (Oraxen 1.220.1, Java 1.21.11)
+
+**Reference (REF t0–t3):** Clearly animating. The crown/torso gold pattern visibly shifts — bright gold vs. dark-black regions swap positions across frames (e.g., REF t0 mostly bright gold front, REF t1 darker with bright highlights, REF t2 bright again with different pattern layout, REF t3 side-angle shimmer). This is a gold/black shimmer or color-cycling animation on the crown and chest. Camera angle also rotates, so some differences are viewpoint-related, but pixel colors in matching regions change beyond rotation alone.
+
+**Java (JAVA t0–t3):** The cosmetic is extremely small in frame (player at distance), which limits pixel-level certainty, but:
+- The visible gold/black pattern on the chest/shoulders appears **identical in all four frames**.
+- The gold pixels occupy the same positions with the same brightness at t0, t1, t2, and t3 — no shimmer, no color cycling, no pattern shift detectable.
+- Only the name tag and slight ambient variation are present; the cosmetic itself is static.
+
+Frame-by-frame:
+- JAVA t0 vs t1: no visible change in cosmetic pixels.
+- JAVA t1 vs t2: no visible change.
+- JAVA t2 vs t3: no visible change.
+- Since these four frames span two animation cycles (per the prompt), the reference would show at least two distinct pattern states; the Java frames show one.
+
+**Caveats:** Distance/resolution in the Java capture means subtle 1–2 pixel shimmer could be lost. However, the reference animation is high-contrast (large gold↔black region swaps), which would be visible even at this scale. So "frozen" is a reliable read, not an artifact of resolution.
+
+### Findings
+
+| # | Frame(s) | Component | Issue | Severity |
+|---|----------|-----------|-------|----------|
+| 1 | JAVA t0–t3 | Whole cosmetic (crown + chest shimmer) | No animation — static texture across all frames spanning 2 cycles | **Critical** |
+| 2 | JAVA t0–t3 | Gold highlight regions | Missing brightness/shimmer cycling present in REF t1/t3 | Major |
+| 3 | — | Loop check | Cannot be assessed — no state change to loop (UNVERIFIED) | — |
+
+Rendering-engine differences (lighting, angle, name tag) are noted but do **not** explain the absence of any texture change.
+
+### Answers
+1. **Frozen** — no color/pattern change over time.
+2. **No** — reference animates crown/chest gold shimmer; Java shows none.
+3. N/A (no animation to time).
+4. N/A / UNVERIFIED.
+5. Entire animated element (shimmer) missing; no flicker or snapping observed (it's simply static).
+
+**VERDICT: ANIM_STATIC_IN_JAVA**

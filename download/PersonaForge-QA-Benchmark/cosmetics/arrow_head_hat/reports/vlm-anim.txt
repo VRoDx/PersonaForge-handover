@@ -1,0 +1,27 @@
+## Inspection Report — Arrow Head Hat (Oraxen 1.220.1 → Java 1.21.11)
+
+### Frame-by-frame observations
+
+**Reference (REF t0–t3):** A hat with a multicolored top surface (rainbow/orange/cyan segments) and white/feather "arrow fletching" elements that visibly rotate/shift position between frames. The colored pattern layout also changes orientation across t0→t3 — clearly an animated cosmetic (rotating/moving arrow parts), not just a color cycle.
+
+**Java (JAVA t0–t3):** Cosmetic present on the player's head at all four timestamps. The small colored top pattern (orange/cyan/green/blue blocks) is visible and its arrangement/appearance of the feather element differs slightly between frames (e.g., the white feather/spike element shifts between t0, t1, t2). However, frames are very small (~40 px for the hat), so fine detail (exact segment colors, subtle shimmer) is limited.
+
+### Answers
+
+1. **Animation playing?** Yes — the hat's colored top and the feather element change appearance across JAVA t0→t3. Not frozen.
+2. **Matching animated parts?** Yes — the same region animates (the multicolored arrow/fletching assembly on the hat top). The Java version appears to reproduce movement of the feather element and colored segments, consistent with the reference.
+3. **Speed/cycle?** Java spans two cycles; visible state changes occur between successive frames at a rate plausible vs. the reference (visible change per frame interval). Cannot measure exact period precisely at this resolution — **partially UNVERIFIED**.
+4. **Loop cleanliness?** Unverifiable at this resolution; no obvious discontinuity seen between t0 and t3, but too small to confirm exact match — **UNVERIFIED**.
+5. **Frozen parts / snapping / flicker?** None clearly detectable. No missing animated elements observed. The visible feather element appears in all frames (not disappearing intermittently).
+
+### Detected differences
+
+| # | Frame | Component | Difference | Severity |
+|---|-------|-----------|------------|----------|
+| 1 | All JAVA | Whole cosmetic | Resolution too low to verify exact segment colors/cycle timing | Minor / UNVERIFIED |
+| 2 | JAVA t2 | Top colored pattern | Possible slight color arrangement difference vs REF t2 — likely perspective/render-engine (entity is viewed from front only, REF from angled top view) rather than a conversion defect | Negligible |
+
+### Rendering vs. defect
+The main limitation is **camera angle and capture scale**, not a conversion defect: the reference shows an angled top-down view, Java frames are ground-level front view. No evidence of missing textures, frozen layers, or wrong animation binding.
+
+### VERDICT: **ANIM_PASS** (with minor UNVERIFIED caveats on cycle timing/loop exactness due to frame resolution)

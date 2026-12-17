@@ -1,0 +1,14 @@
+1. Yes — a Mecha Knight–style cosmetic is present: dark armor with cyan glowing accents on head/chest/back, worn by the player in all four Java views.
+
+2. Geometry: UNVERIFIED in detail due to very small render size. Overall silhouette is consistent: bulky head/helm, shoulder/back mass, cyan side/wing panels visible in front/back views. The side (left/right) views appear narrower than expected — the large flaring side panels seen in REF0/REF3 are not clearly visible from the sides; they may be there but the resolution is too low to confirm. No obviously floating, buried, or clipped parts detected.
+
+3. Texture: Palette matches where resolvable — dark gunmetal/black base with bright cyan emissive-style highlights on the face/helm and chest/back panels. No checkerboard/missing-texture pattern, no obvious UV scrambling or stretching visible at this size. Fine pattern details are UNVERIFIED.
+
+4. Attachment: Correct region — it occupies head and torso/back as in the reference, roughly the right offset relative to the player body.
+
+5. Differences:
+- Views (left/right), side panels: minor — reduced apparent width of cyan side elements; could be renderer difference (orthographic ref frames vs. perspective client screenshots, distance, angle) rather than a conversion defect.
+- Overall scale: reference frames are heavily zoomed, so apparent size difference is not a defect.
+- Fine texture detail: UNVERIFIED — screenshots too small to judge emissive layers or pixel patterns.
+
+6. VERDICT: PARTIAL — same cosmetic, correct attachment and palette; side geometry and fine texture fidelity cannot be confirmed at this resolution, with no clear critical defect visible.

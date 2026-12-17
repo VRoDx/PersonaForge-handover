@@ -1,0 +1,35 @@
+## Inspection Report — Ash Wings (Oraxen 1.220.1 → Java 1.21.11)
+
+### Frame-by-frame observations
+
+**Reference row (REF t0–t3):**
+- t0: Wings folded/curled behind the player, dark gray with subtle red flecks.
+- t1: Side view, wings partially extended, red accents visible along feather edges.
+- t2: Wings fully spread — dramatic open pose, prominent red glow/vein pattern near the body.
+- t3: Wings folding back to a side-collapsed state.
+→ Reference clearly animates: geometric spread + red shimmer/color cycling. Confirmed animated.
+
+**Java row (JAVA t0–t3):**
+- All four frames show the player ("PersonalWearer") with a small dark, feather-like cluster sitting on top of the head. No wing geometry spreading to the sides or behind the body is visible in any frame.
+- The dark cluster appears essentially identical across t0→t3: same silhouette, same size, no visible color cycling, red shimmer, or glow change.
+- Frame resolution/zoom is low; individual pixel color deltas on the cluster cannot be resolved with certainty.
+
+### Findings
+
+1. **Animation playing in Java?** No geometric animation is visible. Any color-level animation is UNVERIFIED due to resolution, but no change is apparent across four frames spanning two cycles.
+2. **Match with reference?** No. Reference shows large animated wings spreading/folding with red shimmer; Java shows only a static small dark head-attachment. The animated wing elements are missing entirely, not merely scaled — this is a conversion defect, not a rendering-engine difference.
+3. **Speed/cycle:** Not assessable — no animation to time.
+4. **Looping:** Not assessable; frames are static/identical.
+5. **Frozen/missing parts:** The entire wing assembly appears missing or collapsed onto the head. Possibly the wing bones/attachment points failed to convert, leaving only the head-anchored portion rendered.
+
+### Differences table
+
+| Frame | Component | Difference | Severity |
+|---|---|---|---|
+| JAVA t0–t3 (all) | Wings (both) | Wings not extended/spreading; only small static head cluster visible | **Critical** |
+| JAVA t0–t3 (all) | Red shimmer/glow accents | No visible red color cycling or shimmer present | **Major** |
+| JAVA t0–t3 (all) | Fine color animation | UNVERIFIED — resolution too low to rule out pixel-level cycling | Minor |
+
+### VERDICT: **ANIM_FAIL**
+
+The reference cosmetic animates (wing spread + red shimmer), but the Java frames show a static, drastically reduced cosmetic with no visible animation and missing wing geometry — a conversion/attachment defect, not an engine rendering difference.

@@ -1,0 +1,13 @@
+1. **Same cosmetic present?** Yes. All four Java screenshots show a cubical head-worn cosmetic with a black face panel surrounded by a multicolored RGB pixel/scatter pattern, matching the reference frames' appearance (the gray block below in the reference is the display stand, not part of the cosmetic).
+
+2. **Geometry:** Same overall cube shape worn as a head overlay. Proportions look slightly flatter/shorter in the Java shots than the reference cube, but this is a small region and could be perspective/renderer scale — UNVERIFIED as a true difference. No floating, buried, or clearly clipped parts visible; the cube sits over the head like the reference.
+
+3. **Texture:** Pattern structure matches — dark/black center face with a ring of bright rainbow pixels around it, including a recurring large bright accent shape (green/yellow on front, magenta on left, red on right). The dominant hue differs per view/frame, which is consistent with the animated RGB cycling seen in the reference (each REF frame also has a different dominant hue: purple, orange, magenta, green). No checkerboard/missing texture, no UV scrambling or stretching visible at this resolution.
+
+4. **Attachment:** Correct — worn on the head, covering the face/head region, at the expected offset for a head cosmetic.
+
+5. **Differences:**
+   - All views, head cube proportions: appears slightly flatter than reference — minor, possibly renderer/perspective difference, not conclusively a conversion defect.
+   - Front view, face texture: exact pixel layout of the rainbow scatter can't be compared 1:1 due to animation and resolution — UNVERIFIED/minor.
+
+6. **VERDICT: PASS** (faithful within renderer limits; differences are minor and plausibly due to animation timing, angle, and resolution).

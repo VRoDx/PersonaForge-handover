@@ -1,0 +1,14 @@
+1. **Same cosmetic present?** Yes — a Gentle Golem-style head is visible on the player's head in all four Java views (blocky head with gray/white body, green accents). However, it is rendered at a drastically smaller scale than the reference.
+
+2. **Geometry:** The reference cosmetic is a giant head model that covers nearly the entire player (head ≈ full torso width, body/arms as part of the model). In the Java screenshots the cosmetic is only a small helmet-sized block sitting on top of the player's normal head — the player's actual body, arms, and legs are fully visible wearing normal clothing. The large golem body/torso part of the model appears missing or collapsed to near-zero scale. No floating or clipped parts are apparent, but the overall model proportions are wrong.
+
+3. **Texture:** The small head block shows a gray/whiteish top with what appears to be a red/green accent (possibly the flower) and brownish side pixels — palette roughly matches REF 3 (right side view with white/gray tones), but at this size detailed texture comparison (eyes, nose, apron pattern) is **UNVERIFIED**. No checkerboard/missing-texture pattern visible.
+
+4. **Attachment:** Worn on the head, roughly correct offset (sitting on top of head). But it should dominate the whole player silhouette per the reference; here it's just a hat.
+
+5. **Differences:**
+   - All views (front/back/left/right), whole model: **critical** scale error — cosmetic rendered ~head-sized instead of full-body-sized; player body exposed. Not explainable as a renderer difference; Java item models can be scaled, so this is likely a conversion/model-scale defect.
+   - All views, golem torso/arms part: **critical** — missing or degenerate (not visible). Could partially be a renderer limitation only if the model relies on non-standard display transforms, but visually it's absent.
+   - Texture detail (face, apron): **UNVERIFIED** due to resolution/size.
+
+6. **VERDICT: FAIL** — cosmetic present but at wrong scale with the main body geometry missing, exposing the player underneath.

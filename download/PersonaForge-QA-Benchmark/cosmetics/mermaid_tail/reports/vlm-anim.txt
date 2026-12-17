@@ -1,0 +1,27 @@
+## Inspection Report — Mermaid Tail (Oraxen 1.220.1, Java 1.21.11)
+
+**Reference row (REF f0–f3):** A large cyan/turquoise mermaid tail attached behind the model, clearly animated — the tail curls, sweeps, and re-orients between frames (f0: small flick near shoulder; f1: long S-curve down the back; f2: large curled tail across the torso; f3: tail flicked up to the right). Colors shift subtly (light teal → deeper blue gradient) with the motion. This is a positional/fluid-swim animation, not just a color cycle.
+
+**Java row (JAVA f0–f3):** Player "Personallearner" on grass terrain. The cosmetic is visible only as a **very small teal/cyan element near the top-right of the head/hat area** (partially occluded by the name tag). No large tail geometry is visible behind or around the body in any frame. Frame-to-frame differences at this scale are at/below the resolution threshold — I cannot confirm any meaningful pose, curl, or color change between JAVA f0–f3. The element in JAVA f3 appears marginally brighter/shifted, but this is not reliably distinguishable (name-tag occlusion + tiny screen footprint), so the Java animation state is **UNVERIFIED** beyond "a static-looking small fragment is present."
+
+### Findings
+
+1. **Animation playing in Java?** UNVERIFIED — no observable pose/color change across JAVA f0–f3. What is visible appears static.
+2. **Match with reference?** No. The reference shows a large, sweeping tail with gradient shading; Java shows only a small teal fragment at head height. The main tail body is not visibly rendered in any Java frame.
+3. **Speed/cycle:** Cannot be assessed — no measurable animation in the Java frames.
+4. **Looping:** Cannot be assessed (UNVERIFIED). Frames span two cycles but show no comparable repeating states.
+5. **Defects:** Missing/undersized animated geometry; cosmetic appears anchored at the head rather than the rear/lower body; possible z-fighting or attachment-offset defect (Oraxen bone/attachment point mismatch), not a rendering-engine artifact — a real client would render a correctly sized item model regardless of engine.
+
+### Per-difference list
+| Frame | Component | Issue | Severity |
+|---|---|---|---|
+| JAVA f0–f3 (all) | Mermaid tail main body | Missing / not visible; only a small fragment near head | **Critical** |
+| JAVA f0–f3 (all) | Attachment anchor | Cosmetic positioned at head, not behind lower body as in reference | **High** |
+| JAVA f0–f3 | Tail animation (curl/sweep) | No observable motion across two cycles — UNVERIFIED/static-looking | **High** |
+| JAVA f0–f3 | Teal gradient shading | Gradient/depth of reference not discernible in Java fragment | Medium |
+
+### Notes
+- Rendering-engine differences (Java vs Bedrock lighting) would not explain a missing/misplaced model body; this points to a conversion/attachment defect (incorrect model scale, wrong bone anchor, or item-model replaced by a small fragment).
+- The tiny screen size and name-tag occlusion mean a definitive "frozen" ruling is not possible; the visible evidence is consistent with a static fragment.
+
+**VERDICT: ANIM_PARTIAL** — cosmetic is present but the animated tail geometry is largely missing/misanchored and no animation is verifiable in Java frames; if the tail is confirmed absent in higher-resolution capture, this escalates to ANIM_FAIL.

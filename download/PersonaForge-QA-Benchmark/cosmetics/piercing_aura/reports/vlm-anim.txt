@@ -1,0 +1,36 @@
+# Piercing Aura — Java vs. Bedrock Reference Inspection
+
+## Frame-by-Frame Analysis
+
+**Reference (REF t0–t3):**
+- The aura is a large, spiky multi-plane effect orbiting the head/torso, featuring bright orange/yellow "eye" bars cycling against black/red shards.
+- Ref t0: bars facing forward, bright fiery core.
+- Ref t1: effect rotated/swung to the side; core dimmer, bars edge-on.
+- Ref t2: effect swung to opposite side; core mostly dark, red shards dominate.
+- Ref t3: bars return bright facing camera — clear orbital/rotation + brightness-cycling animation.
+
+**Java (JAVA t0–t3):**
+- Cosmetic renders as a head-mounted multi-plane effect (black/red shards with orange/yellow bars). It is present and attached at the head in all four frames.
+- The visible pattern of orange bars and dark shards **shifts subtly between frames** (bar orientation/intensity differs slightly t0→t1→t2→t3), indicating the texture/planes are not frozen — some animation is running.
+- However, the Java effect is rendered at a **much smaller scale and tighter clumping** than the reference, which sprawls widely around the head/torso. The large orbital sweep seen in the reference (effect clearly swinging left→back→right across frames) is **not reproduced** — the Java effect stays clustered on the head with only minor internal shimmer.
+- Frames span two cycles per the brief; JAVA t0 and t3 show broadly similar states (dark shard field with bright bars), suggesting a repeating state, but the strong per-frame phase differentiation of the reference is muted. Individual frame detail is small at this resolution — portions of the per-frame state are **UNVERIFIED** at pixel level.
+
+## Findings
+
+1. **Playing or frozen?** Playing — subtle texture/geometry changes across Java frames; not frozen.
+2. **Match with reference?** Partial. Same animated components (fiery bars + black/red shards on head-mounted planes) and same kind of change (color/brightness shimmer). Missing the reference's pronounced orbital positional sweep.
+3. **Speed/cycle:** Plausibly consistent; state at JAVA t0 ≈ JAVA t3 supports a repeating cycle of plausible length. Cannot measure exact tick rate — UNVERIFIED at fine granularity.
+4. **Loop:** Appears clean (t0 and t3 similar), though low frame resolution limits certainty.
+5. **Defects:** Effect scale/clustering significantly reduced vs. reference; orbital motion amplitude greatly reduced (appears mostly as texture shimmer rather than spatial swing). No flicker or snapping detected; no fully frozen sub-component confirmed.
+
+## Differences
+
+| Frame | Component | Difference | Severity |
+|---|---|---|---|
+| All JAVA (t0–t3) | Aura overall geometry | Effect clumped/small vs. sprawling reference silhouette | **Major** (likely conversion/scale defect, not engine difference) |
+| JAVA t1–t2 | Orbital sweep | Reference swings widely left/right; Java shows only mild shimmer, no large positional displacement | **Major** |
+| All JAVA | Frame-level detail | Resolution too low to verify per-pixel color cycling; parts UNVERIFIED | Verification gap, not a defect |
+
+Rendering-engine differences (lighting, blocky Java item-model rendering vs. Bedrock particle/mesh look) explain some softness but **not** the missing orbital sweep or scale loss — those are conversion defects.
+
+## VERDICT: **ANIM_PARTIAL**

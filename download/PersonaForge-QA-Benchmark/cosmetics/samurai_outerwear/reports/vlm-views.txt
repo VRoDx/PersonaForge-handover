@@ -1,0 +1,14 @@
+1. Yes — the Java screenshots show a red/gold samurai-style armor cosmetic on the player, matching the reference's palette and general design, not just the default player.
+
+2. Geometry: The overall structure appears similar — chest/body armor with shoulder guards and a waist/skirt piece. The Java views are much smaller and lower resolution, so fine details are UNVERIFIED. No obvious floating or extra parts visible; the armor appears correctly positioned around the torso and legs. The large shoulder pads present in the reference are visible in the Java front/back views as well.
+
+3. Texture: Red base with gold/yellow trim matches the reference palette on the front and back views. No checkerboard/missing texture visible. Fine pattern details (e.g., the gold sash/knot design at the waist, lamellar banding) cannot be confirmed at this resolution — UNVERIFIED for UV accuracy.
+
+4. Attachment: Worn on the chest/body (with leg/skirt coverage), which is the correct body region for "outerwear." Offset looks correct — armor hugs the body with no visible displacement.
+
+5. Differences:
+- All views, overall scale/detail: minor — Java screenshots are far smaller, limiting inspection; this is a screenshot/renderer issue, not a conversion defect.
+- Side views (left/right): the armor looks narrower, consistent with the reference side profiles; no clear defect. Any subtle differences are UNVERIFIED at this size and could be renderer/perspective differences.
+- No critical or major defects identified.
+
+6. VERDICT: PASS (faithful within renderer limits — color, geometry, and placement match; fine texture detail UNVERIFIED due to screenshot resolution).

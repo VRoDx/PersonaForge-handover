@@ -1,0 +1,14 @@
+1. **Same cosmetic present?** Yes — a dark torso cosmetic is worn on the player in all four Java views, but it appears far smaller and much less detailed than the reference.
+
+2. **Geometry:** The reference shows a large, boxy chest/torso piece with layered/neon-framed panels and small floating pixel accents around the shoulders. In Java, the cosmetic hugs the player's torso tightly with no visible outer frame layer, no floating accent pixels, and no enlarged proportions. The shape looks like a flat re-textured chestplate layer rather than the bulky multi-part model. Missing: outer shell volume, floating side accents. Severity: major.
+
+3. **Texture:** Reference has a bright multicolor neon pattern (rainbow bars, magenta/cyan/orange circuit outlines on black). Java front shows only a small muted blue/dark detail; back shows a small magenta/purple figure on black; left/right show tiny yellow/magenta marks. Most of the neon palette and pattern density is absent — likely a heavily downscaled or misapplied UV. No checkerboard/missing-texture observed. Severity: major (possible UV scaling issue).
+
+4. **Attachment:** Worn on the chest/torso region — correct body region. Offset looks close to the body rather than the larger offset of the ref, but position is plausible.
+
+5. **Differences:**
+   - All views, whole cosmetic: **major** — missing outer shell geometry/floating accents; renderer scaling could shrink models slightly, but not this much; likely conversion defect.
+   - Front/back, texture: **major** — pattern reduced to tiny fragments; could partly be resolution/rendering at distance, but density loss suggests UV/conversion defect.
+   - Left/right views: texture largely blank/dark — **major**, UNVERIFIED whether sides should have full circuit patterns (ref right view does show them).
+
+6. **VERDICT: FAIL** — cosmetic present on the chest but geometry volume and nearly all neon texture detail are missing.

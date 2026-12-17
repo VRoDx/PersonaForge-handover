@@ -1,0 +1,35 @@
+# Inspection Report — Magic Butterfly Wings (Oraxen 1.220.1, Java 1.21.11)
+
+## Frame-by-frame observations
+
+**Reference (REF t0–t3):**
+- Large pink/white butterfly wings clearly visible behind the player.
+- t0→t1→t2→t3: wing pose/shape changes (spread, edge shape shifts), pink pixel clusters (hearts/shimmer accents) change position and density; small floating heart particles visible near wings (t0, t3).
+- Clear color/pattern animation across the wing surface.
+
+**Java (JAVA t0–t3):**
+- Player model present on grass. Only **very small pink/purple pixel accents** are visible near the head/shoulder area (left of head and to the right of the head).
+- These tiny pink marks are essentially **identical in position, size, and color across all four frames**.
+- The large animated butterfly wings from the reference are **not visible at all** — no large wing geometry, no color cycling, no shimmer, no heart particles.
+- Caveat: the Java frames are small, distant, and low-resolution; the wings may exist but be rendered at very small scale, or could be occluded by the camera angle. However, even at this scale, wings of the reference's size would be clearly visible — they are not.
+
+## Answers
+
+1. **Animation playing?** No observable animation in the Java frames. The small pink accents are static across t0–t3. Effectively frozen.
+2. **Match with reference?** No. Reference animates large wing surfaces (pattern/color shifting, heart particles); Java shows no wing surfaces and no animated regions.
+3. **Speed/cycle?** Cannot be assessed — no animation detected.
+4. **Clean loop?** Not assessable; all Java frames are identical (static).
+5. **Frozen/missing elements:** The entire wing cosmetic appears missing or drastically downscaled; the only visible pink pixels (near head) appear to be static remnants/fragments. Possible conversion/export defect (wrong attach point, missing wing geometry, or texture animation not applied). Rendering-engine differences cannot explain the absence of the whole wing shape.
+6. **Differences:**
+
+| Frame | Component | Issue | Severity |
+|---|---|---|---|
+| JAVA t0–t3 (all) | Butterfly wings (main geometry) | Missing / not rendered or collapsed to a few pixels | **Critical** |
+| JAVA t0–t3 (all) | Wing texture animation (color cycle/shimmer) | Not present — static accents only | **Critical** |
+| JAVA t0–t3 (all) | Heart particle effects | Absent | Major |
+| JAVA t0–t3 (all) | Static pink pixels near head | Possibly misplaced/scaled-down wing remnants | Major |
+
+Note: All Java frames are low-resolution; strictly, the fine detail is **UNVERIFIED**, but the absence of any large wing structure is unambiguous even at this resolution.
+
+## VERDICT
+**ANIM_STATIC_IN_JAVA** — the reference animates, but the Java frames show no animated cosmetic (wings effectively missing/frozen).

@@ -1,0 +1,14 @@
+1. Cosmetic presence: A green cosmetic object is present, but it does not match the reference's form — the reference is a full-body translucent green suit (large head cube + torso/limb panels) sized to the player; the Java screenshots show only a small green cube/box roughly item-sized at the player's torso/hand area.
+
+2. Geometry: Mismatch. The reference geometry (oversized head cube, wide torso slab, side panels) is absent. The Java result is a single small block with some small attached fragments — most of the model is missing or collapsed to a fraction of the intended size. No oversized head piece, no torso slab. The small object appears held/worn near the body, slightly overlapping the player model.
+
+3. Texture: Palette is green and roughly consistent (bright green edges, darker green faces), so it plausibly uses the same texture, but at this scale/fragmentation it's UNVERIFIED whether UVs are correct. No checkerboard/missing-texture pattern visible.
+
+4. Attachment: Wrong region/scale. It sits at the chest/hand area rather than being worn as a full-body/head cosmetic, and it is far smaller than the reference's player-sized proportions.
+
+5. Differences:
+- All four Java views (front/back/left/right): entire suit geometry missing except a small cube — CRITICAL (not explainable as renderer difference; renderer scaling would not shrink a player-sized model to item size).
+- All views: object positioned at torso/hand instead of covering head/body — CRITICAL (attachment/scale conversion defect).
+- Texture detail check — UNVERIFIED due to tiny on-screen size.
+
+6. VERDICT: FAIL (broken/mostly missing; appears converted as a small item-scale model instead of a full-body cosmetic).

@@ -1,0 +1,13 @@
+1. **Same cosmetic present?** Yes — pink/white butterfly-style wings are visible in Java back/left/right views. Not present in front view (expected, wings are behind).
+
+2. **Geometry:** Same overall butterfly wing shape with two wings behind the back. Proportions differ: reference wings are much larger, extending above the head and far out to the sides; Java wings are noticeably smaller and sit lower, roughly torso-height, not extending above the shoulders. No missing parts, nothing floating/buried. Antenna/particle details from reference not verifiable at this size (UNVERIFIED).
+
+3. **Texture:** Palette matches broadly — pink/white with soft shading. Reference shows a purple accent patch on inner wing (REF 1); a purple patch is visible on the Java left/right views too. Java wings look slightly compressed/washed-out due to small screenshot size; no checkerboard or scrambled UV evident, but fine pattern detail is UNVERIFIED.
+
+4. **Attachment:** Worn on the back, correct region and offset; wings spread behind the torso as in reference. Correct.
+
+5. **Differences:**
+   - Java back/left/right: wing scale smaller than reference, sits lower (doesn't reach above head) — **major**; unlikely a renderer difference (Java renderer wouldn't shrink a model), likely conversion scale/offset defect.
+   - Fine texture detail (pink spots pattern) appears less defined — **minor**; could be screenshot resolution/renderer difference.
+
+6. **VERDICT: PARTIAL** — cosmetic present, textured, and attached correctly, but wing size/position visibly smaller and lower than the original.

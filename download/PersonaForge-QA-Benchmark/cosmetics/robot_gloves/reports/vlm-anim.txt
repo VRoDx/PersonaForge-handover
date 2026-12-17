@@ -1,0 +1,38 @@
+## Inspection Report — Robot Gloves (Oraxen 1.220.1, Java 1.21.11)
+
+**Note on resolution:** The JAVA frames are heavily downscaled gameplay captures (~60px player). Cosmetic detail is small; I can reliably assess the colored gauntlet regions (orange/purple/yellow bands on both wrists) but fine pixel-level pattern verification is limited. Individual sub-pixel texture details are marked UNVERIFIED.
+
+### 1. Is the animation playing in Java?
+**Yes.** The gauntlet/wrist components show visible pattern differences across JAVA t0 → t3:
+- JAVA t0: wrist bands show orange/purple with darker center patches.
+- JAVA t1: yellow/white highlight appears shifted within the orange band (different emissive pattern position).
+- JAVA t2: pattern state again differs (brighter orange/yellow emphasis on the outer edge).
+- JAVA t3: different arrangement again from t2.
+This confirms the texture is cycling over time — not frozen.
+
+### 2. Same regions / same kind of change?
+**Largely yes.** In the reference, the animated elements are the glove/gauntlet blocks (orange glow band + purple base + yellow accents) cycling/shimmering on both arms. In Java, the same wrist/gauntlet regions change color pattern over time, with the same palette (orange, yellow, purple). Same regions animate; same kind of change (color/emissive cycling). Exact frame-by-frame pattern parity is UNVERIFIED at this resolution.
+
+### 3. Speed / cycle plausibility
+Frames span "two animation cycles" per the description, and 4 Java frames show 4 distinct pattern states with no state repeating within the sample — consistent with a short reference cycle at normal speed. No indication of fast flicker or slow-down. Plausibly consistent. Exact tick-rate match UNVERIFIED.
+
+### 4. Clean loop?
+Cannot fully confirm: t0 and t3 show different pattern states. However, since the sample may not land on the exact loop boundary, this is **inconclusive** rather than a defect. Loops plausibly, UNVERIFIED for exact seam.
+
+### 5. Frozen parts / snapping / flicker / missing elements
+- No frozen animated part detected: both left and right gauntlets change across frames.
+- No flicker or hard snapping observed between consecutive frames — changes look like smooth cycling.
+- Head/hat, body, and legs are static as expected (correct — those aren't animated in the reference).
+- Rendering-engine note: differences in lighting/saturation (Java overworld grass lighting vs. reference studio background) are engine differences, not defects.
+
+### 6. Differences table
+| Frame | Component | Difference | Severity |
+|---|---|---|---|
+| All JAVA frames | Full cosmetic | Capture resolution too low for pixel-exact pattern comparison | Info (UNVERIFIED detail) |
+| JAVA t0 vs t3 | Gauntlet pattern | Loop seam not confirmed within sampled frames | Low / inconclusive |
+| All JAVA frames | Emissive intensity | Slight brightness/glow parity vs reference unconfirmed at this scale | Low / UNVERIFIED |
+
+No actual conversion defects detected.
+
+### 7. VERDICT: **ANIM_PASS**
+Animation is present and playing in Java on the correct regions, with the correct palette and change type, at plausible speed. Only limitation is low capture resolution preventing frame-exact pattern and loop-seam verification (UNVERIFIED, not defective).

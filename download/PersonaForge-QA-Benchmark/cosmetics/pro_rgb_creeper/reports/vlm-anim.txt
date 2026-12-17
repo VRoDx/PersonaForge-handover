@@ -1,0 +1,32 @@
+# Inspection Report — Pro RGB Creeper (Oraxen 1.220.1, Java 1.21.11)
+
+## Frame-by-frame observations
+
+**Reference (REF t0–t3):**
+- Head band animates with a multi-color RGB swirl (blue → red → mixed → orange/yellow dominant), with rainbow pixel noise cycling around the band.
+- Body/limbs static gray. Animated region = head band only, change type = full rainbow hue cycling + pixel shimmer.
+
+**Java (JAVA t0–t3):**
+- Head band is clearly visible and changes color each frame: cyan/teal (t0) → green (t1) → green/teal (t2) → yellow/orange (t3).
+- Band shows the same region animating (hat-layer band around the head), rest of the cosmetic (dark visor, gray/white accents) stays static, matching the reference's static body.
+- Frame resolution is small; fine per-pixel rainbow noise cannot be verified — **UNVERIFIED for pixel-level shimmer detail**.
+
+## Findings
+
+1. **Animation playing?** Yes — head band color changes across all four Java frames.
+2. **Matches reference?** Same animated region (head band), same change type (RGB hue cycling). Java frames show fewer simultaneous hues at once than the reference's dense rainbow — likely a rendering-scale artifact of the small capture, not necessarily a defect. Partially verifiable.
+3. **Speed/plausible cycle?** Colors advance steadily per frame; over t0→t3 the band spans cyan→green→yellow, consistent with a continuous RGB cycle. Plausible match; exact cycle length UNVERIFIED (Java capture spans "two cycles" per metadata, but the four sampled frames only show a monotonic hue progression — consistent with sampling, not a contradiction).
+4. **Looping?** Cannot be confirmed — no Java frame shows a return to the t0 cyan state. **UNVERIFIED**.
+5. **Frozen parts / defects:** Static parts (visor, body accents) appear intentionally static, matching reference. No snapping, flicker, or missing animation detected at this resolution.
+
+## Difference table
+
+| Frame | Component | Difference | Severity |
+|---|---|---|---|
+| JAVA t0–t3 | Band pixel detail | Per-pixel rainbow noise not resolvable at capture size | Info / UNVERIFIED |
+| JAVA t3 vs t0 | Loop point | Return-to-start state not captured | Info / UNVERIFIED |
+| — | Rendering engine | Reference shown on dark model-viewer background vs in-game grass lighting | Not a defect |
+
+## VERDICT: **ANIM_PASS**
+
+The RGB head-band animation is live in Java, animates the correct region with the correct change type (hue cycling), at a plausible speed. Loop cleanliness and pixel-level shimmer detail are UNVERIFIED due to capture resolution, not evidence of failure.

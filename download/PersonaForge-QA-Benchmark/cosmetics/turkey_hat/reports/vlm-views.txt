@@ -1,0 +1,8 @@
+1. Yes — a hat with brown feathers and red/orange tail plumes is present on the player's head in all 4 Java views, consistent with the Turkey Hat.
+2. UNVERIFIED at fine detail (screenshots are small), but overall structure matches: head-hugging brown cap/base with an upright fan of feathers rising from the back/top, plus red accents. No floating or buried parts apparent. Java version appears slightly more compact/less spread than the reference's wide fanned tail — possible scale/position difference, but resolution limits certainty.
+3. Palette matches: browns for feathers, red/orange streaks on the tail, a lighter beak/face area visible on Java front. No checkerboard/missing texture or obvious UV scrambling detectable at this size; fine UV mapping is UNVERIFIED.
+4. Worn on the head — correct region, with the tail fan rising above/behind the head as in the reference.
+5. Differences:
+   - Back view (Java back): tail fan looks narrower/less spread than REF 1 — minor; could be renderer/lighting or viewing angle, cannot confirm as conversion defect at this resolution.
+   - All views: overall cosmetic smaller relative to player than in reference GIFs — minor; reference shows it on a dummy model, so proportions may differ by renderer; UNVERIFIED as a defect.
+6. VERDICT: PARTIAL — same cosmetic, correct attachment, matching palette, but size/fan spread differences cannot be confirmed faithful at screenshot resolution.

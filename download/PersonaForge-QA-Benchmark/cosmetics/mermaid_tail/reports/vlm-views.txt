@@ -1,0 +1,14 @@
+1. Yes — a teal/blue tail cosmetic is present on the player in all four Java screenshots, not just the skin.
+
+2. Geometry: Reference shows a large, curved mermaid tail wrapping around the body — wide at the top, tapering to fin flukes near the feet/legs, curving around one side. In Java, only a thin, narrow S-curved strand of teal voxels is visible, running from behind the head down past the legs. It lacks the width, volume, and broad fluke at the bottom. The tail appears to hang behind the player rather than wrapping around the body. Severity: major — the tail is present but drastically thinner/flatter than the reference (possibly a renderer-scale difference, but the missing wide fluke shape suggests real geometry loss).
+
+3. Texture: The teal-to-blue gradient palette matches the reference (light cyan tips fading to darker blue). No checkerboard/missing texture visible. Finer detail is UNVERIFIED at this resolution.
+
+4. Attachment: Attached at the rear/lower head–upper back region and hangs down the back — consistent with the reference's tail origin. Offset looks slightly high (starts near head level) but roughly correct.
+
+5. Differences:
+   - Back/left/right views, whole tail: major — tail is a thin ribbon instead of a broad curved tail with flukes; could partly be renderer scaling, but shape loss looks like a genuine conversion defect.
+   - Back view, tail position: minor — tail floats slightly away from the body; likely renderer/attachment offset, not clearly a defect.
+   - All views, texture detail: UNVERIFIED.
+
+6. VERDICT: PARTIAL

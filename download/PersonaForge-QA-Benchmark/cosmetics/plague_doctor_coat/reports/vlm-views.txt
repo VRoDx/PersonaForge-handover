@@ -1,0 +1,14 @@
+1. Yes — the Java screenshots show a black robe cosmetic with mask/beak and green accents, matching the Plague Doctor Coat, not just the bare player.
+
+2. Geometry: overall silhouette matches — long black coat covering torso/arms down to the hips, wide hood/head, white beak mask protruding from the front of the head, brown belt band at the waist. No missing or obviously extra parts, no checkerboard holes. The coat appears slightly narrower on the sides in the Java views than the reference, but proportions are broadly consistent. The beak is present on Java front and right; on the "left" view the beak is visible but appears smaller/flatter — possibly a rotation/offset question, see #5. Nothing floating or buried.
+
+3. Texture: palette matches — black/dark-grey robes with subtle noise, bright green accent speckles on the chest/back, brown belt with metallic buckle, white/grey beak mask with dark tip. No checkerboard, no scrambling, no visible stretching at this resolution. Green accents and belt placement align with the reference.
+
+4. Attachment: worn correctly on the body/head region — the mask sits at the head and the coat wraps torso/arms at the correct height (belt at waist, coat hem above legs). Offset looks right.
+
+5. Differences:
+   - All Java views: overall render is very small/low resolution; fine texture detail cannot be judged — severity: minor, likely renderer/screenshot-scale difference, not a conversion defect. Marked UNVERIFIED for pixel-level UV detail.
+   - Java left view: beak appears less prominent than in REF left-side views — severity: minor; could be angle/render-distance difference rather than mispositioning. UNVERIFIED at pixel level.
+   - Reference frames show more coat flare/volume at the shoulders; Java looks slightly slimmer — severity: minor, possibly renderer lighting/scale difference.
+
+6. VERDICT: PASS (faithful within renderer limits; pixel-level texture detail UNVERIFIED due to screenshot scale).

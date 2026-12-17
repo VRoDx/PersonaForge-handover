@@ -1,0 +1,13 @@
+1. **Same cosmetic present?** Yes. The Java screenshots show the dark, wispy multi-tendril wing structure with red accent pixels, matching the Ash Wings design. Not just the player.
+
+2. **Geometry:** The overall structure — several curved dark tendrils fanning out from the back with curled tips — is present in Java back/left/right views. However, in Java the tendrils appear anchored higher (around head/upper-back level) and droop more tightly around the body, while the reference tendrils fan wider and extend further down toward leg level. No checkerboard/missing geometry, no obvious floating pieces, though exact proportions are hard to verify at this small scale.
+
+3. **Texture:** Palette matches — dark gray/black feather texture with scattered red accent pixels (clearly visible red patch on Java back). No UV scrambling, stretching, or missing-texture checkerboard visible.
+
+4. **Attachment:** Worn on the back, correct body region. In Java the wings visually rise up beside/over the head more than in the reference, suggesting the anchor/offset may be slightly higher or the tendrils are rotated differently — but it's on the back, not head/chest.
+
+5. **Differences:**
+   - All views, wing tendril spread/length: **minor** — Java tendrils hang closer to the body and appear shorter/higher-anchored than reference. Could partly be renderer difference (Java player model proportions vs. Bedrock mannequin reference), but the offset difference looks like a possible conversion/anchor deviation.
+   - Java front view, head area: **minor** — dark tendril pixels appear near the head from the front, whereas the reference front (REF0) shows wings mostly hidden behind the body. Likely the same offset issue; possibly renderer/model-positioning difference.
+
+6. **VERDICT: PARTIAL** — cosmetic is converted correctly (geometry, palette, red accents, back attachment all present) but the wing anchor offset/pose visibly differs from the reference.

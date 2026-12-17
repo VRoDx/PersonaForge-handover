@@ -1,0 +1,32 @@
+# Inspection Report — RGB Spectral Top (Oraxen 1.220.1, Java 1.21.11)
+
+## 1. Is the animation playing in Java frames?
+**No.** Across JAVA t0 → t3 (spanning two reference cycles), the cosmetic texture on the player's torso/back is visually identical in all four frames: same dark base, same faint static pattern, same accent pixels. No color cycling, glow shift, or shimmer is detectable. The frames are low-resolution (the cosmetic occupies only ~20×20 px), but even accounting for scaling, a rainbow RGB cycle of the magnitude shown in the reference (bright red/green/blue/yellow neon rings) would be clearly visible even at this scale — none is present.
+
+## 2. Match of animated regions / kind of change
+Reference: concentric neon RGB rings on the torso front/back/sides with strong hue cycling and emitter "wing" elements whose colors rotate (yellow/red/green/blue swaps between REF t0 and REF t2). Java: only a faint dark bluish pattern on the back; no neon rings, no color rotation. **Regions that should animate show no animation.**
+
+## 3. Speed / cycle consistency
+Cannot be meaningfully assessed — there is no observable cycle in the Java frames.
+
+## 4. Loop cleanliness
+Trivially "clean" only because the state is frozen: first and last Java frames are identical. This is not evidence of a correct loop.
+
+## 5. Frozen parts / snapping / missing elements
+- **Entire cosmetic appears frozen** (or its animated texture is missing and replaced by a static fallback layer).
+- The neon ring pattern and animated side "emitter" elements visible in the reference are absent or reduced to a dim static texture in Java.
+- No flicker or snapping observed — consistent with a static texture, not a broken animation.
+- **Resolution caveat:** Java frames are small; per-pixel verification of subtle shimmer is UNVERIFIED. However, the reference animation is high-contrast and large-area, so its absence is reliably detectable.
+
+## 6. Differences per frame
+| Frame | Component | Difference | Severity |
+|---|---|---|---|
+| JAVA t0–t3 (all) | Torso front/back neon RGB rings | Frozen — no hue cycling vs. reference | **Major** |
+| JAVA t0–t3 (all) | Side emitter elements | Missing / static; colors never rotate | **Major** |
+| JAVA t0–t3 (all) | Overall brightness/glow | No glow pulse; texture dim vs. reference neon | Moderate |
+| Frame size limitation | Whole cosmetic | Sub-pixel shimmer unverifiable | Note (UNVERIFIED at pixel level, but macro-level absence confirmed) |
+
+Rendering-engine differences (lighting, saturation, nametag rendering) cannot explain the total absence of a rainbow hue cycle — that is a conversion/animation defect, not an engine artifact.
+
+## 7. VERDICT
+**ANIM_STATIC_IN_JAVA** — the reference cosmetic animates (RGB ring cycling), but the Java frames show a static, non-cycling texture across two expected cycles.

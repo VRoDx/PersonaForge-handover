@@ -1,0 +1,34 @@
+## Inspection Report — Turkey Hat (Oraxen 1.220.1, Java 1.21.11)
+
+### Reference (top row, REF10–REF13)
+- The turkey hat's **tail feather fan** is clearly animated: feathers sweep/rotate and their **orange→red flame pattern shifts** between frames (REF10: feathers swept left/up; REF11: angled spread; REF12: large flared red/orange plume; REF13: narrow single feather spike to the right).
+- The wattle/snood (red) and body (brown) remain constant — animation is localized to the feather plume, with color cycling + geometric movement.
+- Some frames are different camera angles of the model viewer, so exact feather shape per frame is partially UNVERIFIED, but animation of the plume is unambiguous.
+
+### Java (bottom row, JAVA10–JAVA13)
+- Player "PersonWearer" in gameplay, front-facing, small scale.
+- The hat renders as a **static brown turkey hat** (body + darker cap). Across all four frames spanning two cycles:
+  - No visible feather plume extension above/behind the hat.
+  - No color cycling (brown/tan tones identical in every frame).
+  - No red wattle/flame elements visible changing.
+- Caveat: gameplay resolution and distance limit inspection of fine texture detail — small texture-level shimmer **cannot be fully ruled out** and is marked UNVERIFIED. However, the large animated plume from the reference (a prominent element filling much of REF frames) is clearly absent or not animating — that much is reliably observable.
+
+### Findings
+| # | Question | Result |
+|---|----------|--------|
+| 1 | Animation playing in Java? | **No** — hat appears frozen across all 4 frames (fine shimmer UNVERIFIED at this resolution) |
+| 2 | Matches reference regions? | No — reference animates feather plume; Java shows none |
+| 3 | Speed/cycle consistent? | Cannot assess — no visible animation |
+| 4 | Clean loop? | Java frame 1 ≈ frame 4, but only because it is static |
+| 5 | Frozen/missing parts | **Entire animated feather plume missing or frozen**; static brown shell only |
+
+### Differences
+| Frame | Component | Issue | Severity |
+|-------|-----------|-------|----------|
+| JAVA10–JAVA13 (all) | Tail feather plume | Animated plume not visibly present/animating (missing element vs. REF10–REF13) | **High** |
+| JAVA10–JAVA13 (all) | Hat texture | No color cycling/flame pattern | **High** (pending UNVERIFIED caveat on micro-shimmer) |
+
+Rendering-engine differences (lighting, perspective, grass background) do not explain the absence of the large animated plume — this is a conversion/export defect, not an engine artifact.
+
+### VERDICT: **ANIM_STATIC_IN_JAVA**
+Reference animates (feather plume movement + color cycling); Java frames show a frozen/static hat with no observable animation over two cycles.

@@ -1,0 +1,13 @@
+1. **Same cosmetic present?** Yes — purple/black patterned legwear is visible on the player's legs in all four Java views, matching the reference's magenta/purple fragmented "End pyro" pattern on the lower body. The white/grey boxy rig in REF is just a preview mannequin, not part of the cosmetic.
+
+2. **Geometry:** The Java cosmetic appears as a fitted layer on the legs only, no extra floats or large side panels. The reference shows purple geometry mostly around the hips/lower torso and legs. In the Java shots the pattern sits on the leg region; given the tiny player size, fine details (e.g., any hip wrap or protruding shards) are **UNVERIFIED**. No obvious floating or buried parts visible.
+
+3. **Texture:** Purple/magenta/black speckled palette matches the reference's End-flame pattern in all four views. Resolution is too low to check UV scrambling or stretching — **UNVERIFIED** at detail level, but no checkerboard/missing texture and colors look correct.
+
+4. **Attachment:** Worn on legs (pants slot) at correct offset — pattern covers both legs down to the boots area in front/back/left/right. Correct body region.
+
+5. **Differences:**
+   - All views, overall scale/detail: **minor** — cannot confirm small geometry shards seen in REF due to tiny screenshots; could be renderer/preview-scale difference rather than conversion defect.
+   - No missing texture, misposition, or wrong-color defects observed.
+
+6. **VERDICT: PASS** (faithful within renderer limits; fine geometry/UV detail UNVERIFIED at this screenshot scale).

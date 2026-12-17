@@ -1,0 +1,14 @@
+1. Yes — a fiery/lava-patterned cosmetic is present on the player in all four Java views (not just the base skin).
+
+2. Geometry: Reference shows a large flame/aura cluster wrapping around the upper head/shoulder area. In Java, the cosmetic sits on the head as a smaller cluster of dark/red/orange flame blocks. The aura appears reduced in size and extent compared to REF0/REF3, where flames spread wider across the face and shoulders. No floating or buried parts visible; parts appear attached to the head. The reduced coverage suggests either scaled-down geometry or renderer occlusion — UNVERIFIED which.
+
+3. Texture: Palette matches (black/dark red/orange/yellow flame pattern). Java front and right views show the recognizable lava/flame gradient similar to REF0/REF3. Back view shows mostly dark/red texture with the player's black hair overlapping, so full texture coverage there is UNVERIFIED. No checkerboard or scrambling seen.
+
+4. Attachment: Worn on the head, correct region; offset appears correct (covers top/sides of head). Reference also wore it around the head/upper torso, so placement is consistent, though Java lacks the shoulder-wide spread.
+
+5. Differences:
+   - All views, aura size/coverage: cosmetic smaller than reference, flames not spreading to shoulders — major, but could partly be renderer difference (Bedrock vs Java item rendering scale).
+   - Java back view, back of head: cosmetic mostly hidden behind player hair, cannot confirm full back texture — minor/UNVERIFIED, likely renderer difference.
+   - No missing texture (checkerboard), no UV scrambling, no clipping — none found.
+
+6. VERDICT: PARTIAL — cosmetic present, correctly attached to the head, correct palette, but visibly smaller/less extensive than the Bedrock reference.

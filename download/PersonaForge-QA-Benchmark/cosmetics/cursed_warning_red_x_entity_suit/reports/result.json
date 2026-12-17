@@ -1,0 +1,46 @@
+{
+ "cosmetic": "Cursed Warning Red X Entity Suit",
+ "plugin": "oraxen-1.220.1",
+ "gameVersion": "1.21.11",
+ "items": [
+  "persona_cursed_warning_red_x_entity_suit",
+  "persona_cursed_warning_red_x_entity_suit_top"
+ ],
+ "pieceType": "persona_hood",
+ "animatedTexture": true,
+ "atlasFrames": 16,
+ "gifFrames": 79,
+ "expectedCycleMs": 1600,
+ "screenshots": {
+  "front": "cosmetics/cursed_warning_red_x_entity_suit/screenshots/oraxen-cursed_warning_red_x_entity_suit-front.png",
+  "back": "cosmetics/cursed_warning_red_x_entity_suit/screenshots/oraxen-cursed_warning_red_x_entity_suit-back.png",
+  "left": "cosmetics/cursed_warning_red_x_entity_suit/screenshots/oraxen-cursed_warning_red_x_entity_suit-left.png",
+  "right": "cosmetics/cursed_warning_red_x_entity_suit/screenshots/oraxen-cursed_warning_red_x_entity_suit-right.png",
+  "top": "cosmetics/cursed_warning_red_x_entity_suit/screenshots/oraxen-cursed_warning_red_x_entity_suit-top.png",
+  "face": "cosmetics/cursed_warning_red_x_entity_suit/screenshots/oraxen-cursed_warning_red_x_entity_suit-face.png",
+  "close_front": "cosmetics/cursed_warning_red_x_entity_suit/screenshots/oraxen-cursed_warning_red_x_entity_suit-close_front.png"
+ },
+ "recording": "cosmetics/cursed_warning_red_x_entity_suit/recordings/oraxen-cursed_warning_red_x_entity_suit-anim.mp4",
+ "videoFrames": 50,
+ "animDeterministic": {
+  "liveness": "STATIC",
+  "meanFrameDiff": 0.058,
+  "autocorrAtExpectedCycle": 0.046,
+  "expectedCycleMs": 1600,
+  "atlasFrames": 16,
+  "nFrames": 50,
+  "v3": {
+   "liveness": "ANIMATED_HUE",
+   "circularVariance": 0.0224,
+   "hueSpreadRad": 0.71,
+   "brightnessRelStd": 0.2636,
+   "brightnessAutocorr": 0.751,
+   "autocorrBest": 0.975,
+   "autocorrAtExpected": 0.189,
+   "estCycleMs": 4700,
+   "expectedCycleMs": 1600,
+   "frames": 50
+  }
+ },
+ "equipOk": true
+}

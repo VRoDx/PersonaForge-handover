@@ -1,0 +1,28 @@
+## Inspection Report — Teddy Head (Oraxen 1.220.1, Java 1.21.11)
+
+### 1. Is the animation playing in the Java frames?
+**No visible animation detected.** Across JAVA f0 → f3 the teddy head texture appears identical in all four frames — same face colors, same shading, no discernible color cycling or shimmer. However, the Java frames are small, low-resolution, and in a dim in-game environment, so subtle per-pixel color cycling cannot be fully ruled out. Head/torso region: **UNVERIFIED for fine pixel-level change; no gross change visible.**
+
+### 2. Do the animated parts match the reference?
+Reference GIF frames (REF f0–f3) show the teddy head at multiple angles with what appears to be a light/pattern shift on the head (highlight/shimmer moving across the face and ear region, plus strong viewing-angle variation between frames). In Java, the head shows the static teddy face (ears, eyes, muzzle) with no visible shimmer or highlight movement. **Region match cannot be confirmed — no animation observed to compare regions.**
+
+### 3. Speed/cycle consistency
+Cannot be evaluated — no animated behavior observable in the Java frames. UNVERIFIED.
+
+### 4. Loop cleanliness
+Cannot be evaluated for the same reason. The four Java frames being identical is consistent with "frozen," not with "looping."
+
+### 5. Frozen parts / snapping / flicker / missing elements
+- The head cosmetic itself renders (teddy face present, worn on player).
+- No flicker or snapping observed (nothing changes at all).
+- **Note:** the Java head appears visually smaller and positioned differently than the oversized reference head — likely a scale/attach-point difference, possibly rendering-engine related, but the reference's oversized head look vs. the Java's smaller head could also be a conversion/scale defect (see differences).
+
+### 6. Detected differences
+| Frame | Component | Difference | Severity |
+|---|---|---|---|
+| JAVA f0–f3 | Teddy head texture | No visible animation/color cycling; reference shows animated highlight/pattern shift | **High** (though fine pixels UNVERIFIED due to resolution) |
+| JAVA f0–f3 | Head scale/position | Head renders notably smaller than reference's oversized head | Medium (possibly rendering-context difference — reference is isolated studio shots vs. worn in-game) |
+| JAVA f0–f3 | Whole image | Frames too small/dark for confident pixel inspection | — (inspection limitation) |
+
+### 7. VERDICT
+**ANIM_STATIC_IN_JAVA** — the reference demonstrates an animated teddy-head cosmetic, but no animation is observable in any Java frame; the cosmetic appears to render a single static texture state (pending the noted resolution caveat).

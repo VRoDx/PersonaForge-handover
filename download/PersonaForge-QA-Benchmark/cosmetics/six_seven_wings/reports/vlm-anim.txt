@@ -1,0 +1,36 @@
+## Inspection Report — Six Seven Wings (Oraxen 1.220.1, Java 1.21.11)
+
+### Frame-by-frame notes
+
+**Reference (REF t0–t3):**
+- t0: Large "7" digit behind player, white core with rainbow/holographic rim, partially occluded by player model.
+- t1: "6" digit dominant, rainbow gradient shifting along the digit edge; a rainbow sliver visible at the side (other digit rotating/edge-on).
+- t2: Both "6" and "7" visible — "6" nearly edge-on (thin rainbow ring appearance), "7" fully visible with rainbow border cycling.
+- t3: "6" digit dominant again, rainbow edge hue offset different from t1.
+- Conclusion: the reference animation is (a) a rotation/swing of the two digits around the player and (b) a rainbow hue-cycling shader/effect along the digit outlines. Cycle appears to be digit swap "7 → 6 → (6/7) → 6" over the sampled span.
+
+**Java (JAVA t0–t3):**
+- All four frames are low-resolution third-person captures; the cosmetic renders as a multicolored (rainbow-striped) wing/fin shape extending from the player's back/side. The digit shapes ("6"/"7") cannot be resolved at this resolution.
+- t0 → t1 → t2 → t3: the rainbow stripe pattern on the visible wing shows slight variation in hue/position between frames (t1 vs t2 vs t3 show subtly different rainbow banding). This indicates the texture is **not frozen** — some animated color cycling is occurring.
+- The **large rotating digit geometry** seen in the reference is not clearly present in the Java frames; the element visible is much smaller and wing-shaped. This could be a scale/model conversion issue, but the small frame size prevents a definitive call → **UNVERIFIED** for the digit geometry and rotation behavior.
+- No snapping, flicker, or popping is observable across t0–t3.
+- First vs last frame (t0 vs t3) show similar rainbow states — plausible loop, but with only two cycles at this resolution a clean-loop call is **UNVERIFIED**.
+
+### Findings
+
+1. **Animation playing?** Yes — rainbow coloration changes over time in Java frames; not frozen.
+2. **Matches reference?** Partially. Color cycling (rainbow shimmer) is present. The dominant reference feature — the large "6"/"7" digits swinging around the player — is not resolvable in Java frames (UNVERIFIED, likely reduced or absent given the much smaller visible footprint).
+3. **Speed/cycle:** Cannot be measured reliably at this resolution — hue shift between consecutive frames is modest, roughly consistent with the reference's gradual cycling. UNVERIFIED for exact rate.
+4. **Loop:** t0 and t3 appear similar → plausibly loops; UNVERIFIED confirmation.
+5. **Frozen/snapping/flicker:** None detected. Possibly missing/downscaled digit geometry (UNVERIFIED).
+
+### Differences
+
+| Frame | Component | Issue | Severity |
+|---|---|---|---|
+| All JAVA | Digit "6"/"7" geometry | Large animated digits not resolvable; visible element much smaller than reference — possible scale/model conversion defect | **Major (UNVERIFIED)** — cannot confirm vs rendering-size difference |
+| All JAVA | Rainbow cycle | Present but hue-band behavior can't be compared frame-exact | Minor (UNVERIFIED) |
+
+### Verdict
+
+**ANIM_PARTIAL** — Rainbow color animation is live in Java, but the signature rotating "6/7" digit animation cannot be verified (and appears absent or drastically downscaled); higher-resolution captures required for final confirmation.

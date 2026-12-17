@@ -1,0 +1,33 @@
+## Inspection Report — Derpy Warden Head (Oraxen 1.220.1, Java 1.21.11)
+
+### 1. Is the animation playing?
+**Yes, partially confirmed.** Comparing JAVA t0 → t1 → t2 → t3:
+- The cyan/soul-flame glow patches on top and back of the warden head shift position and intensity between frames (t0 vs t1 vs t2 show different speck patterns on the crown).
+- JAVA t3 shows a noticeably brighter cyan patch on the right side of the head, indicating an active color/glow cycle rather than a frozen texture.
+However, the Java frames are small and at an oblique rear angle — the face/visor area (the main animated element in the reference) is **not visible** in most Java frames, so face animation is **UNVERIFIED**.
+
+### 2. Do animated regions match the reference?
+- Reference animates: the glowing cyan crest/soul-flame horns on top and the face/visor (frames REF t0/t2 show a bright teal visor; t1/t3 show dark/rotated states).
+- Java frames confirm animated glow on the **crest and back of the head** — same kind of change (shimmering cyan soul-glow speckles). ✅ consistent with reference crown.
+- Face/visor: **UNVERIFIED** (not visible from the camera angle; JAVA t3 hints at a brighter cyan region that could be the visor glowing, but cannot be confirmed).
+
+### 3. Speed / cycle consistency
+Java frames span two reference cycles. The visible glow pattern changes at every sampled frame (t0→t1→t2→t3 all differ), consistent with the reference's per-frame changes. No evidence of a too-fast or too-slow cycle. **Plausible match**, though exact timing cannot be measured from 4 samples.
+
+### 4. Loop cleanliness
+JAVA t3's state is not obviously identical to JAVA t0, but since frames span two cycles and sampling is sparse, a clean loop is **plausible but UNVERIFIED**.
+
+### 5. Frozen parts / artifacts
+- No frozen static appearance detected — glow changes every frame.
+- No snapping or flicker visible.
+- The perspective difference (reference is a studio turntable render; Java is in-game third person from behind) is a **rendering/camera difference, not a defect**.
+
+### 6. Differences table
+| Frame | Component | Issue | Severity |
+|---|---|---|---|
+| JAVA t0–t3 | Face/visor animation | Not visible at this camera angle — cannot verify reference visor cycling | UNVERIFIED (not a defect) |
+| JAVA t3 | Possible visor glow | Brighter cyan region on right side; may be visor or crest — ambiguous at this resolution | Minor / UNVERIFIED |
+| All Java frames | Render context | Different camera, lighting, shadows vs reference studio render | Cosmetic rendering-engine difference — not a conversion defect |
+
+### 7. VERDICT
+**ANIM_PASS** — the Java client shows live, per-frame glow/color animation on the warden crest matching the reference's animated regions and change type. Face animation could not be directly confirmed due to camera angle (UNVERIFIED), but no evidence of freeze, snapping, or missing animated elements was found.

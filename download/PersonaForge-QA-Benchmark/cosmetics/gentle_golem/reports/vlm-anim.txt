@@ -1,0 +1,38 @@
+## Inspection Report — Gentle Golem (Oraxen 1.220.1, Java 1.21.11)
+
+### 1. Is the animation playing in Java?
+**Yes — the head texture is changing over time.**
+- JAVA f0: brown/dirt-toned head
+- JAVA f1: noticeably lighter/whitish head with light patches
+- JAVA f2: brown head with a distinct red/colored accent on top
+- JAVA f3: brown head again, similar to f0
+
+The head is the only region visibly changing; body/arms/legs (green shirt, blue overalls) remain static across all four frames — consistent with a head-only animated cosmetic.
+
+### 2. Match with reference?
+**Partial.**
+- Reference cycles through: brown → plain beige → white with vine/moss accents → cream with red accent. The Java frames also show brown → whitish → brown-with-red-accent → brown, so the same *kind* of change (full head-skin color cycling, including a red-accent phase) is present.
+- However, the Java frames are captured at low resolution and steep camera angle, so exact texture phases (vine detail, exact palette) **cannot be reliably confirmed** → those sub-checks are **UNVERIFIED**.
+
+### 3. Speed/cycle plausibility
+The Java frames span two cycles per the prompt. The visible states (brown → light → red-accent → brown) suggest a full cycle completing within the sampled window, which is consistent with a 4-phase reference cycle. Exact tick timing UNVERIFIED from stills.
+
+### 4. Loop cleanliness
+JAVA f0 and JAVA f3 both show a brown head with similar markings → loop appears to return to its start state. **Pass** (low-res caveat).
+
+### 5. Frozen parts / artifacts
+- Body, arms, legs: static in both reference and Java → not a defect (matches reference behavior).
+- No flicker, tearing, or snapping detected between sampled frames.
+- Reference frame 3 (REF f3) shows a red accent on the head; Java f2 also shows a red accent — matching phase order, possibly phase-shifted by one frame. Minor, low confidence.
+
+### 6. Differences table
+| Frame | Component | Difference | Severity |
+|---|---|---|---|
+| JAVA f1 | Head texture | Light phase present but exact pattern (vine/moss detail) unresolvable at capture resolution | Minor / UNVERIFIED |
+| JAVA f0–f3 | Phase alignment | Java sequence may be offset ~1 phase vs reference sampling order | Negligible (sampling offset, not a conversion defect) |
+| All Java | Whole model | Java shows full player body (shirt/overalls) vs torso-only reference render — rendering-context difference, not a defect | None (engine/context) |
+
+No missing animated elements, no frozen animated part, no flicker detected.
+
+### 7. VERDICT
+**ANIM_PASS** *(with the caveat that fine texture detail is UNVERIFIED at capture resolution; the animation is demonstrably playing, cycles through matching color states including the red-accent phase, and loops cleanly)*
