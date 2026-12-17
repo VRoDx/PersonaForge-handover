@@ -1,0 +1,87 @@
+{
+ "zip": "/home/z/my-project/work/references/Mecha Knight/Mecha Knight (persona).zip",
+ "gif": "/home/z/my-project/work/references/Mecha Knight/SmartSelect_20261128_192527.gif",
+ "meta": {
+  "piece_id": "e7ec4076-a587-0464-daa6-5cbb2b43e27f",
+  "piece_name": "mecha_knight",
+  "piece_type": "persona_hood",
+  "texture_sources": [
+   {
+    "texture": "head.png",
+    "use_face_uv": true
+   },
+   {
+    "texture": "body.png"
+   }
+  ],
+  "geometry_sources": [
+   {
+    "arm_size": "wide",
+    "body_size": "medium",
+    "geometry": "geometry.mecha_knight.medium.wide",
+    "texture": "cubess.png",
+    "animated": true,
+    "frames": 8
+   },
+   {
+    "arm_size": "slim",
+    "body_size": "medium",
+    "geometry": "geometry.mecha_knight.medium.slim",
+    "texture": "cubess.png",
+    "animated": true,
+    "frames": 8
+   },
+   {
+    "arm_size": "wide",
+    "body_size": "tall",
+    "geometry": "geometry.mecha_knight.tall.wide",
+    "texture": "cubess.png",
+    "animated": true,
+    "frames": 8
+   },
+   {
+    "arm_size": "slim",
+    "body_size": "tall",
+    "geometry": "geometry.mecha_knight.tall.slim",
+    "texture": "cubess.png",
+    "animated": true,
+    "frames": 8
+   },
+   {
+    "arm_size": "wide",
+    "body_size": "small",
+    "geometry": "geometry.mecha_knight.small.wide",
+    "texture": "cubess.png",
+    "animated": true,
+    "frames": 8
+   },
+   {
+    "arm_size": "slim",
+    "body_size": "small",
+    "geometry": "geometry.mecha_knight.small.slim",
+    "texture": "cubess.png",
+    "animated": true,
+    "frames": 8
+   },
+   {
+    "arm_size": "wide",
+    "body_size": "smaller",
+    "geometry": "geometry.mecha_knight.smaller.wide",
+    "texture": "cubess.png",
+    "animated": true,
+    "frames": 8
+   },
+   {
+    "arm_size": "slim",
+    "body_size": "smaller",
+    "geometry": "geometry.mecha_knight.smaller.slim",
+    "texture": "cubess.png",
+    "animated": true,
+    "frames": 8
+   }
+  ]
+ },
+ "atlasFrames": 8,
+ "animated": true,
+ "pieceType": "persona_hood"
+}

@@ -1,0 +1,12 @@
+{
+ "liveness": "ANIMATED_BRIGHTNESS",
+ "circularVariance": 0.002,
+ "hueSpreadRad": 0.312,
+ "brightnessRelStd": 0.1035,
+ "brightnessAutocorr": 0.712,
+ "autocorrBest": 0.473,
+ "autocorrAtExpected": 0.004,
+ "estCycleMs": 4500,
+ "expectedCycleMs": 800,
+ "frames": 50
+}

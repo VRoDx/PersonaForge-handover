@@ -1,0 +1,87 @@
+{
+ "zip": "/home/z/my-project/work/references/Cursed Warning Red X Entity Suit/Cursed Warning Red X Entity Suit (persona).zip",
+ "gif": "/home/z/my-project/work/references/Cursed Warning Red X Entity Suit/SmartSelect_20261128_191451.gif",
+ "meta": {
+  "piece_id": "f242d4ef-c0a7-d8c1-62e2-b5881e530eb1",
+  "piece_name": "Cursed_Warning_Red_X_Entity_Suit_outerwear",
+  "piece_type": "persona_hood",
+  "zone": [
+   "head",
+   "head_clothing"
+  ],
+  "texture_sources": [
+   {
+    "texture": "cursed warning red x entity suit body.png"
+   }
+  ],
+  "geometry_sources": [
+   {
+    "arm_size": "wide",
+    "body_size": "tall",
+    "geometry": "geometry.Cursed_Warning_Red_X_Entity_Suit_outerwear.tall.wide",
+    "texture": "cursed warning red x entity suit.png",
+    "animated": true,
+    "frames": 16
+   },
+   {
+    "arm_size": "wide",
+    "body_size": "medium",
+    "geometry": "geometry.Cursed_Warning_Red_X_Entity_Suit_outerwear.medium.wide",
+    "texture": "cursed warning red x entity suit.png",
+    "animated": true,
+    "frames": 16
+   },
+   {
+    "arm_size": "wide",
+    "body_size": "small",
+    "geometry": "geometry.Cursed_Warning_Red_X_Entity_Suit_outerwear.small.wide",
+    "texture": "cursed warning red x entity suit.png",
+    "animated": true,
+    "frames": 16
+   },
+   {
+    "arm_size": "wide",
+    "body_size": "smaller",
+    "geometry": "geometry.Cursed_Warning_Red_X_Entity_Suit_outerwear.smaller.wide",
+    "texture": "cursed warning red x entity suit.png",
+    "animated": true,
+    "frames": 16
+   },
+   {
+    "arm_size": "slim",
+    "body_size": "tall",
+    "geometry": "geometry.Cursed_Warning_Red_X_Entity_Suit_outerwear.tall.slim",
+    "texture": "cursed warning red x entity suit.png",
+    "animated": true,
+    "frames": 16
+   },
+   {
+    "arm_size": "slim",
+    "body_size": "medium",
+    "geometry": "geometry.Cursed_Warning_Red_X_Entity_Suit_outerwear.medium.slim",
+    "texture": "cursed warning red x entity suit.png",
+    "animated": true,
+    "frames": 16
+   },
+   {
+    "arm_size": "slim",
+    "body_size": "small",
+    "geometry": "geometry.Cursed_Warning_Red_X_Entity_Suit_outerwear.small.slim",
+    "texture": "cursed warning red x entity suit.png",
+    "animated": true,
+    "frames": 16
+   },
+   {
+    "arm_size": "slim",
+    "body_size": "smaller",
+    "geometry": "geometry.Cursed_Warning_Red_X_Entity_Suit_outerwear.smaller.slim",
+    "texture": "cursed warning red x entity suit.png",
+    "animated": true,
+    "frames": 16
+   }
+  ]
+ },
+ "atlasFrames": 16,
+ "animated": true,
+ "pieceType": "persona_hood"
+}

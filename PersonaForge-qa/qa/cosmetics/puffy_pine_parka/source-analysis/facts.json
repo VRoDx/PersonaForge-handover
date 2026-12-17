@@ -1,0 +1,439 @@
+{
+ "zip": "/home/z/my-project/work/references/Puffy Pine Parka/Puffy Pine Parka (persona).zip",
+ "gif": "/home/z/my-project/work/references/Puffy Pine Parka/SmartSelect_20261128_190915.gif",
+ "meta": {
+  "piece_id": "21ab0447-fd5b-cf71-56fe-644842b78c5c",
+  "piece_name": "puffy_pine_parka",
+  "piece_type": "persona_hood",
+  "zone": [
+   "body_front_lower",
+   "body_back_upper",
+   "body_back_lower",
+   "left_leg_upper",
+   "right_arm_upper",
+   "left_arm_upper"
+  ],
+  "texture_sources": [
+   {
+    "texture": "puffy_pine_parka_head.png",
+    "use_face_uv": true
+   },
+   {
+    "texture": "puffy_pine_parka_body.png"
+   }
+  ],
+  "geometry_sources": [
+   {
+    "arm_size": "wide",
+    "body_size": "medium",
+    "geometry": "geometry.puffy_pine_parka.medium.wide",
+    "texture": "puffy_pine_parka_geo.png"
+   },
+   {
+    "arm_size": "wide",
+    "body_size": "medium",
+    "geometry": "geometry.puffy_pine_parka.medium.wide.head_top",
+    "zone": [
+     "head_top"
+    ],
+    "texture": "puffy_pine_parka_geo.png"
+   },
+   {
+    "arm_size": "wide",
+    "body_size": "medium",
+    "geometry": "geometry.puffy_pine_parka.medium.wide.body_front_upper",
+    "zone": [
+     "body_front_upper"
+    ],
+    "texture": "puffy_pine_parka_geo.png"
+   },
+   {
+    "arm_size": "wide",
+    "body_size": "medium",
+    "geometry": "geometry.puffy_pine_parka.medium.wide.right_arm_middle",
+    "zone": [
+     "right_arm_middle"
+    ],
+    "texture": "puffy_pine_parka_geo.png"
+   },
+   {
+    "arm_size": "wide",
+    "body_size": "medium",
+    "geometry": "geometry.puffy_pine_parka.medium.wide.left_arm_middle",
+    "zone": [
+     "left_arm_middle"
+    ],
+    "texture": "puffy_pine_parka_geo.png"
+   },
+   {
+    "arm_size": "wide",
+    "body_size": "medium",
+    "geometry": "geometry.puffy_pine_parka.medium.wide.right_leg_upper",
+    "zone": [
+     "right_leg_upper"
+    ],
+    "texture": "puffy_pine_parka_geo.png"
+   },
+   {
+    "arm_size": "wide",
+    "body_size": "small",
+    "geometry": "geometry.puffy_pine_parka.small.wide",
+    "texture": "puffy_pine_parka_geo.png"
+   },
+   {
+    "arm_size": "wide",
+    "body_size": "small",
+    "geometry": "geometry.puffy_pine_parka.small.wide.head_top",
+    "zone": [
+     "head_top"
+    ],
+    "texture": "puffy_pine_parka_geo.png"
+   },
+   {
+    "arm_size": "wide",
+    "body_size": "small",
+    "geometry": "geometry.puffy_pine_parka.small.wide.body_front_upper",
+    "zone": [
+     "body_front_upper"
+    ],
+    "texture": "puffy_pine_parka_geo.png"
+   },
+   {
+    "arm_size": "wide",
+    "body_size": "small",
+    "geometry": "geometry.puffy_pine_parka.small.wide.right_arm_middle",
+    "zone": [
+     "right_arm_middle"
+    ],
+    "texture": "puffy_pine_parka_geo.png"
+   },
+   {
+    "arm_size": "wide",
+    "body_size": "small",
+    "geometry": "geometry.puffy_pine_parka.small.wide.left_arm_middle",
+    "zone": [
+     "left_arm_middle"
+    ],
+    "texture": "puffy_pine_parka_geo.png"
+   },
+   {
+    "arm_size": "wide",
+    "body_size": "small",
+    "geometry": "geometry.puffy_pine_parka.small.wide.right_leg_upper",
+    "zone": [
+     "right_leg_upper"
+    ],
+    "texture": "puffy_pine_parka_geo.png"
+   },
+   {
+    "arm_size": "wide",
+    "body_size": "smaller",
+    "geometry": "geometry.puffy_pine_parka.smaller.wide",
+    "texture": "puffy_pine_parka_geo.png"
+   },
+   {
+    "arm_size": "wide",
+    "body_size": "smaller",
+    "geometry": "geometry.puffy_pine_parka.smaller.wide.head_top",
+    "zone": [
+     "head_top"
+    ],
+    "texture": "puffy_pine_parka_geo.png"
+   },
+   {
+    "arm_size": "wide",
+    "body_size": "smaller",
+    "geometry": "geometry.puffy_pine_parka.smaller.wide.body_front_upper",
+    "zone": [
+     "body_front_upper"
+    ],
+    "texture": "puffy_pine_parka_geo.png"
+   },
+   {
+    "arm_size": "wide",
+    "body_size": "smaller",
+    "geometry": "geometry.puffy_pine_parka.smaller.wide.right_arm_middle",
+    "zone": [
+     "right_arm_middle"
+    ],
+    "texture": "puffy_pine_parka_geo.png"
+   },
+   {
+    "arm_size": "wide",
+    "body_size": "smaller",
+    "geometry": "geometry.puffy_pine_parka.smaller.wide.left_arm_middle",
+    "zone": [
+     "left_arm_middle"
+    ],
+    "texture": "puffy_pine_parka_geo.png"
+   },
+   {
+    "arm_size": "wide",
+    "body_size": "smaller",
+    "geometry": "geometry.puffy_pine_parka.smaller.wide.right_leg_upper",
+    "zone": [
+     "right_leg_upper"
+    ],
+    "texture": "puffy_pine_parka_geo.png"
+   },
+   {
+    "arm_size": "wide",
+    "body_size": "tall",
+    "geometry": "geometry.puffy_pine_parka.tall.wide",
+    "texture": "puffy_pine_parka_geo.png"
+   },
+   {
+    "arm_size": "wide",
+    "body_size": "tall",
+    "geometry": "geometry.puffy_pine_parka.tall.wide.head_top",
+    "zone": [
+     "head_top"
+    ],
+    "texture": "puffy_pine_parka_geo.png"
+   },
+   {
+    "arm_size": "wide",
+    "body_size": "tall",
+    "geometry": "geometry.puffy_pine_parka.tall.wide.body_front_upper",
+    "zone": [
+     "body_front_upper"
+    ],
+    "texture": "puffy_pine_parka_geo.png"
+   },
+   {
+    "arm_size": "wide",
+    "body_size": "tall",
+    "geometry": "geometry.puffy_pine_parka.tall.wide.right_arm_middle",
+    "zone": [
+     "right_arm_middle"
+    ],
+    "texture": "puffy_pine_parka_geo.png"
+   },
+   {
+    "arm_size": "wide",
+    "body_size": "tall",
+    "geometry": "geometry.puffy_pine_parka.tall.wide.left_arm_middle",
+    "zone": [
+     "left_arm_middle"
+    ],
+    "texture": "puffy_pine_parka_geo.png"
+   },
+   {
+    "arm_size": "wide",
+    "body_size": "tall",
+    "geometry": "geometry.puffy_pine_parka.tall.wide.right_leg_upper",
+    "zone": [
+     "right_leg_upper"
+    ],
+    "texture": "puffy_pine_parka_geo.png"
+   },
+   {
+    "arm_size": "slim",
+    "body_size": "medium",
+    "geometry": "geometry.puffy_pine_parka.medium.slim",
+    "texture": "puffy_pine_parka_geo.png"
+   },
+   {
+    "arm_size": "slim",
+    "body_size": "medium",
+    "geometry": "geometry.puffy_pine_parka.medium.slim.head_top",
+    "zone": [
+     "head_top"
+    ],
+    "texture": "puffy_pine_parka_geo.png"
+   },
+   {
+    "arm_size": "slim",
+    "body_size": "medium",
+    "geometry": "geometry.puffy_pine_parka.medium.slim.body_front_upper",
+    "zone": [
+     "body_front_upper"
+    ],
+    "texture": "puffy_pine_parka_geo.png"
+   },
+   {
+    "arm_size": "slim",
+    "body_size": "medium",
+    "geometry": "geometry.puffy_pine_parka.medium.slim.right_arm_middle",
+    "zone": [
+     "right_arm_middle"
+    ],
+    "texture": "puffy_pine_parka_geo.png"
+   },
+   {
+    "arm_size": "slim",
+    "body_size": "medium",
+    "geometry": "geometry.puffy_pine_parka.medium.slim.left_arm_middle",
+    "zone": [
+     "left_arm_middle"
+    ],
+    "texture": "puffy_pine_parka_geo.png"
+   },
+   {
+    "arm_size": "slim",
+    "body_size": "medium",
+    "geometry": "geometry.puffy_pine_parka.medium.slim.right_leg_upper",
+    "zone": [
+     "right_leg_upper"
+    ],
+    "texture": "puffy_pine_parka_geo.png"
+   },
+   {
+    "arm_size": "slim",
+    "body_size": "small",
+    "geometry": "geometry.puffy_pine_parka.small.slim",
+    "texture": "puffy_pine_parka_geo.png"
+   },
+   {
+    "arm_size": "slim",
+    "body_size": "small",
+    "geometry": "geometry.puffy_pine_parka.small.slim.head_top",
+    "zone": [
+     "head_top"
+    ],
+    "texture": "puffy_pine_parka_geo.png"
+   },
+   {
+    "arm_size": "slim",
+    "body_size": "small",
+    "geometry": "geometry.puffy_pine_parka.small.slim.body_front_upper",
+    "zone": [
+     "body_front_upper"
+    ],
+    "texture": "puffy_pine_parka_geo.png"
+   },
+   {
+    "arm_size": "slim",
+    "body_size": "small",
+    "geometry": "geometry.puffy_pine_parka.small.slim.right_arm_middle",
+    "zone": [
+     "right_arm_middle"
+    ],
+    "texture": "puffy_pine_parka_geo.png"
+   },
+   {
+    "arm_size": "slim",
+    "body_size": "small",
+    "geometry": "geometry.puffy_pine_parka.small.slim.left_arm_middle",
+    "zone": [
+     "left_arm_middle"
+    ],
+    "texture": "puffy_pine_parka_geo.png"
+   },
+   {
+    "arm_size": "slim",
+    "body_size": "small",
+    "geometry": "geometry.puffy_pine_parka.small.slim.right_leg_upper",
+    "zone": [
+     "right_leg_upper"
+    ],
+    "texture": "puffy_pine_parka_geo.png"
+   },
+   {
+    "arm_size": "slim",
+    "body_size": "smaller",
+    "geometry": "geometry.puffy_pine_parka.smaller.slim",
+    "texture": "puffy_pine_parka_geo.png"
+   },
+   {
+    "arm_size": "slim",
+    "body_size": "smaller",
+    "geometry": "geometry.puffy_pine_parka.smaller.slim.head_top",
+    "zone": [
+     "head_top"
+    ],
+    "texture": "puffy_pine_parka_geo.png"
+   },
+   {
+    "arm_size": "slim",
+    "body_size": "smaller",
+    "geometry": "geometry.puffy_pine_parka.smaller.slim.body_front_upper",
+    "zone": [
+     "body_front_upper"
+    ],
+    "texture": "puffy_pine_parka_geo.png"
+   },
+   {
+    "arm_size": "slim",
+    "body_size": "smaller",
+    "geometry": "geometry.puffy_pine_parka.smaller.slim.right_arm_middle",
+    "zone": [
+     "right_arm_middle"
+    ],
+    "texture": "puffy_pine_parka_geo.png"
+   },
+   {
+    "arm_size": "slim",
+    "body_size": "smaller",
+    "geometry": "geometry.puffy_pine_parka.smaller.slim.left_arm_middle",
+    "zone": [
+     "left_arm_middle"
+    ],
+    "texture": "puffy_pine_parka_geo.png"
+   },
+   {
+    "arm_size": "slim",
+    "body_size": "smaller",
+    "geometry": "geometry.puffy_pine_parka.smaller.slim.right_leg_upper",
+    "zone": [
+     "right_leg_upper"
+    ],
+    "texture": "puffy_pine_parka_geo.png"
+   },
+   {
+    "arm_size": "slim",
+    "body_size": "tall",
+    "geometry": "geometry.puffy_pine_parka.tall.slim",
+    "texture": "puffy_pine_parka_geo.png"
+   },
+   {
+    "arm_size": "slim",
+    "body_size": "tall",
+    "geometry": "geometry.puffy_pine_parka.tall.slim.head_top",
+    "zone": [
+     "head_top"
+    ],
+    "texture": "puffy_pine_parka_geo.png"
+   },
+   {
+    "arm_size": "slim",
+    "body_size": "tall",
+    "geometry": "geometry.puffy_pine_parka.tall.slim.body_front_upper",
+    "zone": [
+     "body_front_upper"
+    ],
+    "texture": "puffy_pine_parka_geo.png"
+   },
+   {
+    "arm_size": "slim",
+    "body_size": "tall",
+    "geometry": "geometry.puffy_pine_parka.tall.slim.right_arm_middle",
+    "zone": [
+     "right_arm_middle"
+    ],
+    "texture": "puffy_pine_parka_geo.png"
+   },
+   {
+    "arm_size": "slim",
+    "body_size": "tall",
+    "geometry": "geometry.puffy_pine_parka.tall.slim.left_arm_middle",
+    "zone": [
+     "left_arm_middle"
+    ],
+    "texture": "puffy_pine_parka_geo.png"
+   },
+   {
+    "arm_size": "slim",
+    "body_size": "tall",
+    "geometry": "geometry.puffy_pine_parka.tall.slim.right_leg_upper",
+    "zone": [
+     "right_leg_upper"
+    ],
+    "texture": "puffy_pine_parka_geo.png"
+   }
+  ]
+ },
+ "atlasFrames": 0,
+ "animated": false,
+ "pieceType": "persona_hood"
+}

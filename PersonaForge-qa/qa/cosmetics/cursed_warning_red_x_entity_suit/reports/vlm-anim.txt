@@ -1,0 +1,34 @@
+## Inspection Report — Cursed Warning Red X Entity Suit (Oraxen 1.220.1, Java 1.21.11)
+
+### 1. Is the animation playing in Java?
+**Yes, partially.** Across JAVA t0–t3 the cosmetic is not frozen:
+- The red head element changes state frame to frame (t0: mostly dark, no visible red; t1: red sliver on top of the head; t2: distinct red specks/pixels visible; t3: red visible again with different arrangement).
+- The yellow/black body swirl is present in all frames; subtle per-frame differences in the yellow speck placement are plausibly consistent with the shimmer, though at this resolution it is **UNVERIFIED** whether the body texture truly re-tints per frame or is static.
+
+### 2. Region & kind-of-change match
+- **Yellow/black shimmer region (body/suit):** matches reference — same regions (torso/arms wrap) carry the yellow-on-black animated pattern. ✅
+- **Red animated element (head):** kind of change (red color cycling / shape flicker) is present, but **the red element in Java is drastically smaller than in the reference**. Reference shows a large red column/X-shaped animated mass extending well above the body; Java shows only a few red pixels at the head. ⚠️ This looks like a **conversion/scale defect (missing or shrunk animated geometry/model part), not a rendering-engine difference** — Java item-model rendering would still show full-size geometry if it existed.
+
+### 3. Speed / cycle consistency
+The red element toggles visibility/pattern across successive Java frames at a rate plausibly consistent with the reference's per-phase flicker. **UNVERIFIED precisely** (Java frames are ~real-time captures, not aligned to reference phase indices), but no evidence of wrong speed (no slow crawl, no strobe).
+
+### 4. Loop cleanliness
+Frames span two cycles; t0 and t3 show a broadly similar state (dark head with red emerging, yellow swirl in same overall position). No gross discontinuity observed. ✅ (Weak confidence at this resolution.)
+
+### 5. Frozen parts / snapping / flicker / missing elements
+- **Missing/shrunken:** the large animated red headpiece (flame/X mass) is the main defect — it exists in Java only as a few pixels.
+- No frozen body pattern confirmed frozen (body region UNVERIFIED at pixel level).
+- No snapping or frame-tearing observed.
+- Armor stand/base and shadow are static as expected.
+
+### 6. Differences table
+
+| # | Frame(s) | Component | Difference | Severity |
+|---|----------|-----------|------------|----------|
+| 1 | JAVA t0–t3 (all) | Red animated head element | Present but drastically reduced in size vs. reference (few pixels vs. large animated red mass); t0 nearly absent | **High — conversion/model defect** |
+| 2 | JAVA t0 vs t1–t3 | Red head element | Red visible only intermittently; possibly a phase mismatch rather than a defect | Low–Medium — UNVERIFIED |
+| 3 | JAVA t0–t3 | Yellow/black body shimmer | Per-frame change too small to confirm at capture resolution | Info — UNVERIFIED, likely rendering-scale artifact |
+
+### 7. VERDICT
+**ANIM_PARTIAL**
+Animation is live in Java (red element flickers, shimmer present), loops plausibly, but the signature large red animated headpiece is missing/shrunken — a genuine conversion defect, not a rendering-engine difference.

@@ -1,0 +1,46 @@
+{
+ "cosmetic": "Mecha Knight",
+ "plugin": "oraxen-1.220.1",
+ "gameVersion": "1.21.11",
+ "items": [
+  "persona_mecha_knight",
+  "persona_mecha_knight_top"
+ ],
+ "pieceType": "persona_hood",
+ "animatedTexture": true,
+ "atlasFrames": 8,
+ "gifFrames": 82,
+ "expectedCycleMs": 800,
+ "screenshots": {
+  "front": "cosmetics/mecha_knight/screenshots/oraxen-mecha_knight-front.png",
+  "back": "cosmetics/mecha_knight/screenshots/oraxen-mecha_knight-back.png",
+  "left": "cosmetics/mecha_knight/screenshots/oraxen-mecha_knight-left.png",
+  "right": "cosmetics/mecha_knight/screenshots/oraxen-mecha_knight-right.png",
+  "top": "cosmetics/mecha_knight/screenshots/oraxen-mecha_knight-top.png",
+  "face": "cosmetics/mecha_knight/screenshots/oraxen-mecha_knight-face.png",
+  "close_front": "cosmetics/mecha_knight/screenshots/oraxen-mecha_knight-close_front.png"
+ },
+ "recording": "cosmetics/mecha_knight/recordings/oraxen-mecha_knight-anim.mp4",
+ "videoFrames": 50,
+ "animDeterministic": {
+  "liveness": "STATIC",
+  "meanFrameDiff": 0.032,
+  "autocorrAtExpectedCycle": 0.434,
+  "expectedCycleMs": 800,
+  "atlasFrames": 8,
+  "nFrames": 50,
+  "v3": {
+   "liveness": "ANIMATED_BRIGHTNESS",
+   "circularVariance": 0.002,
+   "hueSpreadRad": 0.312,
+   "brightnessRelStd": 0.1035,
+   "brightnessAutocorr": 0.712,
+   "autocorrBest": 0.473,
+   "autocorrAtExpected": 0.004,
+   "estCycleMs": 4500,
+   "expectedCycleMs": 800,
+   "frames": 50
+  }
+ },
+ "equipOk": true
+}

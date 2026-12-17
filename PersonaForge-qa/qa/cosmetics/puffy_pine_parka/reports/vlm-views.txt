@@ -1,0 +1,8 @@
+1. Yes — the Java screenshots show a green puffy parka cosmetic with a fur-rimmed hood, not just the base player model.
+2. Geometry: The overall structure matches — bulky puffy torso with layered segments and a tall hood with fur trim. The hood appears present in all views. Proportions look slightly slimmer/narrower in Java (small on-screen size limits judgment). No obvious floating, buried, or clipped parts. UNVERIFIED for fine details due to screenshot scale.
+3. Texture: Dark green puffy texture with lighter trim matches the reference palette. The yellow zipper accent visible in REF0/REF3 front views is not clearly discernible in JAVA front — UNVERIFIED at this resolution. No checkerboard, scrambling, or stretching visible. The fur trim appears cream/white as in the reference.
+4. Attachment: Worn on the head/torso region (hood over head, parka covering chest/arms), which matches the reference; offset appears correct.
+5. Differences:
+   - Java front: zipper/yellow stripe detail unclear — minor — likely just screenshot resolution, not a conversion defect (could be renderer/scale).
+   - All Java views: cosmetic appears somewhat narrower/smaller than reference — minor — could be renderer scale difference; UNVERIFIED.
+6. VERDICT: PASS (faithful within renderer limits; small-scale screenshots leave fine texture details UNVERIFIED).
