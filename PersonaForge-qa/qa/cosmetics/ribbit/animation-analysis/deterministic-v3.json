@@ -1,0 +1,12 @@
+{
+ "liveness": "STATIC",
+ "circularVariance": 0.0001,
+ "hueSpreadRad": 0.055,
+ "brightnessRelStd": 0.0108,
+ "brightnessAutocorr": 0.977,
+ "autocorrBest": 0.721,
+ "autocorrAtExpected": 0.133,
+ "estCycleMs": 4600,
+ "expectedCycleMs": 800,
+ "frames": 50
+}

@@ -1,0 +1,8 @@
+{
+ "liveness": "STATIC",
+ "meanFrameDiff": 0.028,
+ "autocorrAtExpectedCycle": 0.746,
+ "expectedCycleMs": 800,
+ "atlasFrames": 8,
+ "nFrames": 50
+}

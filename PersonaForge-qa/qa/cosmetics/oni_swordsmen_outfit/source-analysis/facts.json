@@ -1,0 +1,17 @@
+{
+ "zip": "/home/z/my-project/work/references/Oni Swordsmen Outfit/Oni Swordsmen Outfit (persona).zip",
+ "gif": "/home/z/my-project/work/references/Oni Swordsmen Outfit/SmartSelect_20261128_192724.gif",
+ "meta": {
+  "piece_id": "6b01af13-c043-e145-05a0-71aebdf9d042",
+  "piece_name": "sq_oniswordsmenoutfit",
+  "piece_type": "persona_outerwear",
+  "texture_sources": [
+   {
+    "texture": "body.png"
+   }
+  ]
+ },
+ "atlasFrames": 0,
+ "animated": false,
+ "pieceType": "persona_outerwear"
+}

@@ -1,0 +1,13 @@
+1. **Same cosmetic present?** Yes — a green frog-like cosmetic is visible on the player's head/upper body in all four Java views.
+
+2. **Geometry:** The Java cosmetic appears as a hood-like green covering on the head and torso, matching the reference's overall hooded shape. However, the Java version appears noticeably smaller/less bulky — the large boxy hood with prominent eyes on top and the white faceplate are not clearly discernible at this resolution. No missing-texture checkerboard or floating parts are evident. Faceplate/eyes: UNVERIFIED due to image size.
+
+3. **Texture:** Green pixelated frog-skin palette matches the reference's green shades. Brighter yellow-green patches appear on the arms, similar to the reference's lime accents. The white faceplate and orange/black eye details cannot be confirmed: UNVERIFIED.
+
+4. **Attachment:** Worn on head/upper body, correct region and roughly correct offset.
+
+5. **Differences:**
+   - All views, overall bulk/detail of hood and faceplate, minor-to-major — cannot confirm faceplate/eyes present; likely a resolution artifact of the screenshot rather than a conversion defect (renderer/scale difference plausible).
+   - Otherwise no clear critical defects visible.
+
+6. **VERDICT: PARTIAL** — cosmetic present, colors and placement match, but fine details (faceplate, eyes) are unverifiable at this screenshot resolution; no evidence of broken geometry or UV scrambling.

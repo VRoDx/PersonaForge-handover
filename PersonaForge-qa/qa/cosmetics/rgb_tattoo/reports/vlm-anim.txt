@@ -1,0 +1,29 @@
+## Inspection Report — RGB Tattoo (Oraxen 1.220.1, Java 1.21.11)
+
+**Reference (REF t0–t3):**
+- t0: bright green horizontal stripe patterns on both shoulder/arm regions
+- t1: cyan/blue stripe pattern, layout shifts (different stripe offsets/lengths)
+- t2: pink/magenta stripes on both arms
+- t3: back to green — confirming a full color-cycling loop (green → blue → pink → green), with both the hue and stripe pattern changing.
+
+**Java (JAVA t0–t3):**
+- All four frames show the cosmetic on the player's arms/torso in essentially the **same cyan/teal + yellow-green striped state**. Zooming in, the stripe layout and colors are visually identical across t0→t3; no hue shift toward pink or green is observable at any sampled time.
+- Frames span reportedly two animation cycles — if the reference cycle completed twice, Java should have shown green and pink phases at some point. It does not.
+
+### Findings
+
+1. **Animation playing?** No. The Java cosmetic appears **frozen** in a single (blue/teal) state across all sampled frames.
+2. **Match to reference?** Static pattern is stripe-based and plausibly one frame of the reference (similar to REF t1's blue phase), but the color-cycling behavior is absent.
+3. **Speed/cycle:** Not assessable — no observable cycling.
+4. **Loop:** Cannot loop; state never changes.
+5. **Defects:** Entire animated texture (both arm/torso stripe regions) is static. No flicker or snapping — just no animation.
+
+### Per-difference list
+| Frame | Component | Difference | Severity |
+|---|---|---|---|
+| JAVA t0–t3 (all) | Arm/torso RGB stripe texture | Frozen on blue phase; missing green→blue→pink cycling seen in REF t0–t2 | **Critical** |
+| JAVA t1, t3 | Color cycle | Expected pink phase (per REF t2 / second cycle) never appears | Critical |
+
+Note: this is not a rendering-engine artifact (Java supports animated textures via `animated` model textures / Oraxen per-frame models); a genuinely static texture across two full cycles indicates the animated texture frames were not converted/wired up.
+
+**VERDICT: ANIM_STATIC_IN_JAVA**

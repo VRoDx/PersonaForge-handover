@@ -1,0 +1,14 @@
+1. **Cosmetic present?** Yes — a cosmetic is worn on the Java player's arms/torso, but it appears far smaller relative to the body than the reference (which covers shoulders/upper arms with thick glowing bars).
+
+2. **Geometry:** UNVERIFIED in detail — Java screenshots are extremely low-resolution (tiny player). No clearly missing/extra parts detectable, but the reference's bulky segmented upper-arm/shoulder pieces don't read as such on Java; the visible pattern wraps arms and torso more thinly. Possible size/scale discrepancy, but resolution prevents confirmation.
+
+3. **Texture:** Mismatch in palette. Reference shows distinct per-angle color schemes (green/teal front, purple/lavender back, orange left, green/teal right — an "RGB" rainbow tattoo). Java shows blue/blue-purple tones on all four views, with some green/blue mix. The distinct color regions do not appear preserved, though at this resolution exact hue verification is UNVERIFIED. No checkerboard/missing texture visible.
+
+4. **Attachment:** Cosmetic is on torso/arms region (shirt layer), which matches the reference placement — no floating or buried parts visible.
+
+5. **Differences:**
+   - All views, cosmetic palette: colors read as blue-dominant instead of distinct green/purple/orange zones — **major** (could be partly renderer/lighting, but the lack of per-view hue differences suggests a real texture/UV defect).
+   - All views, overall scale: cosmetic looks thinner/less bulky than reference — **minor-to-major**, UNVERIFIED due to resolution; likely not a renderer artifact.
+   - Resolution of Java screenshots themselves — prevents finer judgment (not a conversion defect).
+
+6. **VERDICT: PARTIAL** — cosmetic is present and correctly attached, but palette/pattern fidelity cannot be confirmed and appears blue-shifted vs. the reference's distinct RGB color zones; re-capture at higher resolution recommended.

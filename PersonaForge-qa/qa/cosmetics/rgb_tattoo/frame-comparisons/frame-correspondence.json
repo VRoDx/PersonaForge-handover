@@ -1,0 +1,80 @@
+{
+ "cosmetic": "RGB Tattoo",
+ "atlasFrames": 8,
+ "cycleMs": 800,
+ "records": [
+  {
+   "sourceFrame": 0,
+   "gifPhase": 0.0,
+   "javaSamples": 7,
+   "javaHueRad": -2.883,
+   "sourceHueRad": -2.802,
+   "hueDeltaRad": 0.08,
+   "verdict": "PHASE_OK"
+  },
+  {
+   "sourceFrame": 1,
+   "gifPhase": 0.125,
+   "javaSamples": 7,
+   "javaHueRad": -2.863,
+   "sourceHueRad": -2.156,
+   "hueDeltaRad": 0.706,
+   "verdict": "PHASE_OK"
+  },
+  {
+   "sourceFrame": 2,
+   "gifPhase": 0.25,
+   "javaSamples": 6,
+   "javaHueRad": -2.876,
+   "sourceHueRad": -1.061,
+   "hueDeltaRad": 1.815,
+   "verdict": "PHASE_MISMATCH"
+  },
+  {
+   "sourceFrame": 3,
+   "gifPhase": 0.375,
+   "javaSamples": 6,
+   "javaHueRad": -2.86,
+   "sourceHueRad": -0.454,
+   "hueDeltaRad": 2.406,
+   "verdict": "PHASE_MISMATCH"
+  },
+  {
+   "sourceFrame": 4,
+   "gifPhase": 0.5,
+   "javaSamples": 6,
+   "javaHueRad": -2.875,
+   "sourceHueRad": 0.367,
+   "hueDeltaRad": 3.042,
+   "verdict": "PHASE_MISMATCH"
+  },
+  {
+   "sourceFrame": 5,
+   "gifPhase": 0.625,
+   "javaSamples": 6,
+   "javaHueRad": -2.885,
+   "sourceHueRad": 0.742,
+   "hueDeltaRad": 2.656,
+   "verdict": "PHASE_MISMATCH"
+  },
+  {
+   "sourceFrame": 6,
+   "gifPhase": 0.75,
+   "javaSamples": 6,
+   "javaHueRad": -2.875,
+   "sourceHueRad": 1.961,
+   "hueDeltaRad": 1.447,
+   "verdict": "PHASE_MISMATCH"
+  },
+  {
+   "sourceFrame": 7,
+   "gifPhase": 0.875,
+   "javaSamples": 6,
+   "javaHueRad": -2.875,
+   "sourceHueRad": 2.8,
+   "hueDeltaRad": 0.609,
+   "verdict": "PHASE_OK"
+  }
+ ],
+ "coverage": "3/8"
+}

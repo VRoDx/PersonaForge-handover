@@ -1,0 +1,75 @@
+{
+ "zip": "/home/z/my-project/work/references/Ribbit/Ribbit (persona).zip",
+ "gif": "/home/z/my-project/work/references/Ribbit/SmartSelect_20261128_192146.gif",
+ "meta": {
+  "piece_id": "62716313-156a-86f3-eb20-b1c80ea1b941",
+  "piece_name": "froggie_rgb_hoodie",
+  "piece_type": "persona_hood",
+  "texture_sources": [
+   {
+    "texture": "head.png",
+    "use_face_uv": true,
+    "animated": true,
+    "frames": 8
+   },
+   {
+    "texture": "body.png",
+    "animated": true,
+    "frames": 8
+   }
+  ],
+  "geometry_sources": [
+   {
+    "arm_size": "wide",
+    "body_size": "medium",
+    "geometry": "geometry.froggie_rgb_hoodie.medium.wide",
+    "texture": "texture.png"
+   },
+   {
+    "arm_size": "slim",
+    "body_size": "medium",
+    "geometry": "geometry.froggie_rgb_hoodie.medium.slim",
+    "texture": "texture.png"
+   },
+   {
+    "arm_size": "wide",
+    "body_size": "tall",
+    "geometry": "geometry.froggie_rgb_hoodie.tall.wide",
+    "texture": "texture.png"
+   },
+   {
+    "arm_size": "slim",
+    "body_size": "tall",
+    "geometry": "geometry.froggie_rgb_hoodie.tall.slim",
+    "texture": "texture.png"
+   },
+   {
+    "arm_size": "wide",
+    "body_size": "small",
+    "geometry": "geometry.froggie_rgb_hoodie.small.wide",
+    "texture": "texture.png"
+   },
+   {
+    "arm_size": "slim",
+    "body_size": "small",
+    "geometry": "geometry.froggie_rgb_hoodie.small.slim",
+    "texture": "texture.png"
+   },
+   {
+    "arm_size": "wide",
+    "body_size": "smaller",
+    "geometry": "geometry.froggie_rgb_hoodie.smaller.wide",
+    "texture": "texture.png"
+   },
+   {
+    "arm_size": "slim",
+    "body_size": "smaller",
+    "geometry": "geometry.froggie_rgb_hoodie.smaller.slim",
+    "texture": "texture.png"
+   }
+  ]
+ },
+ "atlasFrames": 8,
+ "animated": true,
+ "pieceType": "persona_hood"
+}

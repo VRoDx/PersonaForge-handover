@@ -1,0 +1,19 @@
+{
+ "zip": "/home/z/my-project/work/references/RGB Tattoo/RGB Tattoo (persona).zip",
+ "gif": "/home/z/my-project/work/references/RGB Tattoo/SmartSelect_20261128_192248.gif",
+ "meta": {
+  "piece_id": "01277741-11bf-2969-8827-443606fa76ac",
+  "piece_name": "rgb.tattoo",
+  "piece_type": "persona_arms",
+  "texture_sources": [
+   {
+    "texture": "body.png",
+    "animated": true,
+    "frames": 8
+   }
+  ]
+ },
+ "atlasFrames": 8,
+ "animated": true,
+ "pieceType": "persona_arms"
+}
