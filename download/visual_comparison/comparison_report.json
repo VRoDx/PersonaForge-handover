@@ -1,0 +1,466 @@
+[
+ {
+  "id": "arrow_head_hat",
+  "name": "Arrow Head Hat",
+  "category": "head",
+  "folder": "Arrow Head Hat",
+  "gif_frames": 3,
+  "best": {
+   "yaw": 0,
+   "ref_frame": 2,
+   "iou": 0.787,
+   "hue_corr": -0.033,
+   "lum_flat": 0.74,
+   "prop_sim": 0.818,
+   "score": 0.588
+  }
+ },
+ {
+  "id": "ash_wings",
+  "name": "Ash Wings",
+  "category": "back",
+  "folder": "Ash Wings",
+  "gif_frames": 3,
+  "best": {
+   "yaw": 160,
+   "ref_frame": 2,
+   "iou": 0.641,
+   "hue_corr": 0.449,
+   "lum_flat": 0.7,
+   "prop_sim": 0.922,
+   "score": 0.627
+  }
+ },
+ {
+  "id": "cursed_warning_red_x_entity_suit",
+  "name": "Cursed Warning Red X Entity Suit",
+  "category": "head",
+  "folder": "Cursed Warning Red X Entity Suit",
+  "gif_frames": 3,
+  "best": {
+   "yaw": 0,
+   "ref_frame": 0,
+   "iou": 0.578,
+   "hue_corr": -0.071,
+   "lum_flat": 0.494,
+   "prop_sim": 0.639,
+   "score": 0.431
+  }
+ },
+ {
+  "id": "derpy_warden_head",
+  "name": "Derpy Warden Head",
+  "category": "head",
+  "folder": "Derpy Warden Head",
+  "gif_frames": 3,
+  "best": {
+   "yaw": 0,
+   "ref_frame": 2,
+   "iou": 0.77,
+   "hue_corr": 0.088,
+   "lum_flat": 0.676,
+   "prop_sim": 0.84,
+   "score": 0.597
+  }
+ },
+ {
+  "id": "end_pyro_pants",
+  "name": "End Pyro Pants",
+  "category": "legs",
+  "folder": "End Pyro Pants",
+  "gif_frames": 3,
+  "best": {
+   "yaw": 160,
+   "ref_frame": 1,
+   "iou": 0.765,
+   "hue_corr": -0.115,
+   "lum_flat": 0.766,
+   "prop_sim": 0.824,
+   "score": 0.58
+  }
+ },
+ {
+  "id": "gentle_golem",
+  "name": "Gentle Golem",
+  "category": "head",
+  "folder": "Gentle Golem",
+  "gif_frames": 3,
+  "best": {
+   "yaw": 160,
+   "ref_frame": 2,
+   "iou": 0.92,
+   "hue_corr": 0.23,
+   "lum_flat": 0.685,
+   "prop_sim": 0.951,
+   "score": 0.727
+  }
+ },
+ {
+  "id": "golden_king",
+  "name": "Golden King",
+  "category": "full_body",
+  "folder": "Golden King",
+  "gif_frames": 3,
+  "best": {
+   "yaw": 0,
+   "ref_frame": 1,
+   "iou": 0.55,
+   "hue_corr": 0.538,
+   "lum_flat": 0.47,
+   "prop_sim": 0.59,
+   "score": 0.543
+  }
+ },
+ {
+  "id": "hazmat_boots",
+  "name": "Hazmat Boots",
+  "category": "feet",
+  "folder": "Hazmat Boots",
+  "gif_frames": 3,
+  "best": {
+   "yaw": 160,
+   "ref_frame": 2,
+   "iou": 0.849,
+   "hue_corr": -0.124,
+   "lum_flat": 0.748,
+   "prop_sim": 0.903,
+   "score": 0.632
+  }
+ },
+ {
+  "id": "magic_butterfly_wings",
+  "name": "Magic Butterfly Wings",
+  "category": "back",
+  "folder": "Magic Butterfly Wings",
+  "gif_frames": 3,
+  "best": {
+   "yaw": 160,
+   "ref_frame": 0,
+   "iou": 0.664,
+   "hue_corr": 0.013,
+   "lum_flat": 0.682,
+   "prop_sim": 0.962,
+   "score": 0.533
+  }
+ },
+ {
+  "id": "mecha_knight",
+  "name": "Mecha Knight",
+  "category": "arms",
+  "folder": "Mecha Knight",
+  "gif_frames": 3,
+  "best": {
+   "yaw": 0,
+   "ref_frame": 0,
+   "iou": 0.611,
+   "hue_corr": 0.578,
+   "lum_flat": 0.633,
+   "prop_sim": 0.695,
+   "score": 0.613
+  }
+ },
+ {
+  "id": "mermaid_tail",
+  "name": "Mermaid Tail",
+  "category": "back",
+  "folder": "Mermaid Tail",
+  "gif_frames": 3,
+  "best": {
+   "yaw": 0,
+   "ref_frame": 1,
+   "iou": 0.93,
+   "hue_corr": -0.209,
+   "lum_flat": 0.781,
+   "prop_sim": 0.999,
+   "score": 0.69
+  }
+ },
+ {
+  "id": "mirror_of_secrets",
+  "name": "Mirror of Secrets",
+  "category": "back",
+  "folder": "Mirror of Secrets",
+  "gif_frames": 3,
+  "best": {
+   "yaw": 0,
+   "ref_frame": 0,
+   "iou": 0.976,
+   "hue_corr": -0.153,
+   "lum_flat": 0.706,
+   "prop_sim": 0.982,
+   "score": 0.706
+  }
+ },
+ {
+  "id": "og_green",
+  "name": "OG Green",
+  "category": "head",
+  "folder": "OG Green",
+  "gif_frames": 3,
+  "best": {
+   "yaw": 160,
+   "ref_frame": 0,
+   "iou": 0.842,
+   "hue_corr": 0.223,
+   "lum_flat": 0.917,
+   "prop_sim": 0.881,
+   "score": 0.699
+  }
+ },
+ {
+  "id": "oni_swordsmen_outfit",
+  "name": "Oni Swordsmen Outfit",
+  "category": "full_body",
+  "folder": "Oni Swordsmen Outfit",
+  "gif_frames": 3,
+  "best": {
+   "yaw": 160,
+   "ref_frame": 1,
+   "iou": 0.849,
+   "hue_corr": 0.304,
+   "lum_flat": 0.655,
+   "prop_sim": 0.88,
+   "score": 0.697
+  }
+ },
+ {
+  "id": "piercing_aura",
+  "name": "Piercing Aura",
+  "category": "face",
+  "folder": "Piercing Aura",
+  "gif_frames": 3,
+  "best": {
+   "yaw": 160,
+   "ref_frame": 1,
+   "iou": 0.869,
+   "hue_corr": -0.105,
+   "lum_flat": 0.773,
+   "prop_sim": 0.896,
+   "score": 0.645
+  }
+ },
+ {
+  "id": "plague_doctor_coat",
+  "name": "Plague Doctor Coat",
+  "category": "head",
+  "folder": "Plague Doctor Coat",
+  "gif_frames": 3,
+  "best": {
+   "yaw": 0,
+   "ref_frame": 2,
+   "iou": 0.44,
+   "hue_corr": 0.055,
+   "lum_flat": 0.633,
+   "prop_sim": 0.446,
+   "score": 0.364
+  }
+ },
+ {
+  "id": "pro_rgb_creeper",
+  "name": "Pro RGB Creeper",
+  "category": "head",
+  "folder": "Pro RGB Creeper",
+  "gif_frames": 3,
+  "best": {
+   "yaw": 0,
+   "ref_frame": 2,
+   "iou": 0.831,
+   "hue_corr": -0.023,
+   "lum_flat": 0.678,
+   "prop_sim": 0.835,
+   "score": 0.608
+  }
+ },
+ {
+  "id": "puffy_pine_parka",
+  "name": "Puffy Pine Parka",
+  "category": "head",
+  "folder": "Puffy Pine Parka",
+  "gif_frames": 3,
+  "best": {
+   "yaw": 160,
+   "ref_frame": 2,
+   "iou": 0.756,
+   "hue_corr": 0.583,
+   "lum_flat": 0.65,
+   "prop_sim": 0.853,
+   "score": 0.712
+  }
+ },
+ {
+  "id": "rgb_spectral_top",
+  "name": "RGB Spectral Top",
+  "category": "body",
+  "folder": "RGB Spectral Top",
+  "gif_frames": 3,
+  "best": {
+   "yaw": 160,
+   "ref_frame": 0,
+   "iou": 0.499,
+   "hue_corr": -0.125,
+   "lum_flat": 0.743,
+   "prop_sim": 0.519,
+   "score": 0.401
+  }
+ },
+ {
+  "id": "rgb_tattoo",
+  "name": "RGB Tattoo",
+  "category": "arms",
+  "folder": "RGB Tattoo",
+  "gif_frames": 3,
+  "best": {
+   "yaw": 160,
+   "ref_frame": 1,
+   "iou": 0.921,
+   "hue_corr": -0.202,
+   "lum_flat": 0.768,
+   "prop_sim": 0.977,
+   "score": 0.681
+  }
+ },
+ {
+  "id": "ribbit",
+  "name": "Ribbit",
+  "category": "head",
+  "folder": "Ribbit",
+  "gif_frames": 3,
+  "best": {
+   "yaw": 160,
+   "ref_frame": 0,
+   "iou": 0.904,
+   "hue_corr": 0.192,
+   "lum_flat": 0.877,
+   "prop_sim": 0.951,
+   "score": 0.728
+  }
+ },
+ {
+  "id": "robot_gloves",
+  "name": "Robot Gloves",
+  "category": "arms",
+  "folder": "Robot Gloves",
+  "gif_frames": 3,
+  "best": {
+   "yaw": 0,
+   "ref_frame": 2,
+   "iou": 0.955,
+   "hue_corr": 0.013,
+   "lum_flat": 0.701,
+   "prop_sim": 0.994,
+   "score": 0.698
+  }
+ },
+ {
+  "id": "samurai_outerwear",
+  "name": "Samurai Outerwear",
+  "category": "full_body",
+  "folder": "Samurai Outerwear",
+  "gif_frames": 3,
+  "best": {
+   "yaw": 160,
+   "ref_frame": 1,
+   "iou": 0.866,
+   "hue_corr": 0.597,
+   "lum_flat": 0.52,
+   "prop_sim": 0.964,
+   "score": 0.774
+  }
+ },
+ {
+  "id": "shadow_crown_duke",
+  "name": "Shadow Crown Duke",
+  "category": "head",
+  "folder": "Shadow Crown Duke",
+  "gif_frames": 3,
+  "best": {
+   "yaw": 160,
+   "ref_frame": 0,
+   "iou": 0.395,
+   "hue_corr": -0.097,
+   "lum_flat": 0.758,
+   "prop_sim": 0.426,
+   "score": 0.336
+  }
+ },
+ {
+  "id": "six_seven_wings",
+  "name": "Six Seven Wings",
+  "category": "back",
+  "folder": "Six Seven Wings",
+  "gif_frames": 3,
+  "best": {
+   "yaw": 160,
+   "ref_frame": 2,
+   "iou": 0.67,
+   "hue_corr": 0.462,
+   "lum_flat": 0.584,
+   "prop_sim": 0.996,
+   "score": 0.642
+  }
+ },
+ {
+  "id": "teddy_head",
+  "name": "Teddy Head",
+  "category": "head",
+  "folder": "Teddy Head",
+  "gif_frames": 3,
+  "best": {
+   "yaw": 160,
+   "ref_frame": 0,
+   "iou": 0.844,
+   "hue_corr": 0.266,
+   "lum_flat": 0.755,
+   "prop_sim": 0.969,
+   "score": 0.703
+  }
+ },
+ {
+  "id": "turkey_hat",
+  "name": "Turkey Hat",
+  "category": "head",
+  "folder": "Turkey Hat",
+  "gif_frames": 3,
+  "best": {
+   "yaw": 0,
+   "ref_frame": 1,
+   "iou": 0.861,
+   "hue_corr": 0.212,
+   "lum_flat": 0.751,
+   "prop_sim": 0.938,
+   "score": 0.695
+  }
+ },
+ {
+  "id": "vintage_black_jeans",
+  "name": "Vintage Black Jeans",
+  "category": "body",
+  "folder": "Vintage Black Jeans",
+  "gif_frames": 3,
+  "best": {
+   "yaw": 0,
+   "ref_frame": 2,
+   "iou": 0.729,
+   "hue_corr": -0.088,
+   "lum_flat": 0.776,
+   "prop_sim": 0.797,
+   "score": 0.558
+  }
+ },
+ {
+  "id": "wow_frog_hoodie",
+  "name": "Wow Frog Hoodie",
+  "category": "head",
+  "folder": "Wow Frog Hoodie",
+  "gif_frames": 3,
+  "best": {
+   "yaw": 160,
+   "ref_frame": 0,
+   "iou": 0.797,
+   "hue_corr": -0.069,
+   "lum_flat": 0.741,
+   "prop_sim": 0.999,
+   "score": 0.612
+  }
+ }
+]

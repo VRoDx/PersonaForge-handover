@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "persona:item/persona/samurai_outerwear/_icon"
+  }
+}

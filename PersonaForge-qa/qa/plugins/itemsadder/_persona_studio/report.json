@@ -1,0 +1,1247 @@
+{
+  "generator": "Persona Studio",
+  "target": {
+    "plugin": "itemsadder",
+    "pluginVersion": "4.0.18",
+    "mcVersion": "1.21.11",
+    "namespace": "persona",
+    "rotationMode": "multi_axis"
+  },
+  "cosmetics": [
+    {
+      "id": "arrow_head_hat",
+      "name": "Arrow Head Hat",
+      "sourceZip": "Arrow Head Hat (persona).zip",
+      "category": "head",
+      "wearMode": "head_slot",
+      "status": "wearable",
+      "dependencies": [],
+      "files": [
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/arrow_head_hat.json",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/arrow_head_hat/arrowhead.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/arrow_head_hat/arrowhead.png.mcmeta",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/arrow_head_hat/head.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/arrow_head_hat_icon.json",
+        "ItemsAdder/contents/persona/configs/persona_cosmetics.yml"
+      ],
+      "diagnostics": [
+        {
+          "level": "info",
+          "code": "convert.reconstructed",
+          "message": "Part of this model was reconstructed from texture layers, not converted from source geometry"
+        }
+      ]
+    },
+    {
+      "id": "ash_wings",
+      "name": "Ash Wings",
+      "sourceZip": "Ash Wings (persona).zip",
+      "category": "back",
+      "wearMode": "head_slot",
+      "status": "wearable",
+      "dependencies": [],
+      "files": [
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/ash_wings.json",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/ash_wings/texture.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/ash_wings/texture.png.mcmeta",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/ash_wings_icon.json",
+        "ItemsAdder/contents/persona/configs/persona_cosmetics.yml"
+      ],
+      "diagnostics": []
+    },
+    {
+      "id": "cursed_warning_red_x_entity_suit",
+      "name": "Cursed Warning Red X Entity Suit",
+      "sourceZip": "Cursed Warning Red X Entity Suit (persona).zip",
+      "category": "head",
+      "wearMode": "head_slot",
+      "status": "wearable",
+      "dependencies": [],
+      "files": [
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/cursed_warning_red_x_entity_suit.json",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/cursed_warning_red_x_entity_suit/cursed_warning_red_x_entity_suit.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/cursed_warning_red_x_entity_suit/cursed_warning_red_x_entity_suit.png.mcmeta",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/cursed_warning_red_x_entity_suit_icon.json",
+        "ItemsAdder/contents/persona/configs/persona_cosmetics.yml"
+      ],
+      "diagnostics": [
+        {
+          "level": "info",
+          "code": "wear.split_summary",
+          "message": "Multi-zone piece exported as 2 wearable items: cursed_warning_red_x_entity_suit, cursed_warning_red_x_entity_suit_top. Wear them together for the complete outfit."
+        }
+      ]
+    },
+    {
+      "id": "cursed_warning_red_x_entity_suit_top",
+      "name": "Cursed Warning Red X Entity Suit — Top",
+      "sourceZip": "Cursed Warning Red X Entity Suit (persona).zip",
+      "category": "body",
+      "wearMode": "limb_slot",
+      "status": "wearable",
+      "dependencies": [],
+      "files": [
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/cursed_warning_red_x_entity_suit_top.json",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/cursed_warning_red_x_entity_suit/cursed_warning_red_x_entity_suit.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/cursed_warning_red_x_entity_suit/cursed_warning_red_x_entity_suit.png.mcmeta",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/cursed_warning_red_x_entity_suit_top_icon.json",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/armor/cursed_warning_red_x_entity_suit_top/layer_1.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/armor/cursed_warning_red_x_entity_suit_top/layer_2.png",
+        "ItemsAdder/contents/persona/configs/persona_cosmetics.yml"
+      ],
+      "diagnostics": [
+        {
+          "level": "info",
+          "code": "wear.split",
+          "message": "Torso + arms part of Cursed Warning Red X Entity Suit; worn together with its sibling items."
+        },
+        {
+          "level": "warning",
+          "code": "equipment.bake",
+          "message": "Rotated 3D parts (skirt flaps, straps) are projected flat onto the armour layer; the 3D display model keeps their shape when the item is held or shown."
+        },
+        {
+          "level": "warning",
+          "code": "equipment.bake",
+          "message": "The source texture animates 16 frames; Java armour layers cannot animate, so the worn layer shows frame 0. The 3D display model and the site preview keep the full animation."
+        }
+      ]
+    },
+    {
+      "id": "derpy_warden_head",
+      "name": "Derpy Warden Head",
+      "sourceZip": "Derpy Warden Head (persona).zip",
+      "category": "head",
+      "wearMode": "head_slot",
+      "status": "wearable",
+      "dependencies": [],
+      "files": [
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/derpy_warden_head.json",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/derpy_warden_head/texture.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/derpy_warden_head/texture.png.mcmeta",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/derpy_warden_head_icon.json",
+        "ItemsAdder/contents/persona/configs/persona_cosmetics.yml"
+      ],
+      "diagnostics": []
+    },
+    {
+      "id": "end_pyro_pants",
+      "name": "End Pyro Pants",
+      "sourceZip": "End Pyro Pants (persona).zip",
+      "category": "legs",
+      "wearMode": "limb_slot",
+      "status": "wearable",
+      "dependencies": [],
+      "files": [
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/end_pyro_pants.json",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/end_pyro_pants/texture.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/end_pyro_pants/texture.png.mcmeta",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/end_pyro_pants_icon.json",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/armor/end_pyro_pants/layer_1.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/armor/end_pyro_pants/layer_2.png",
+        "ItemsAdder/contents/persona/configs/persona_cosmetics.yml"
+      ],
+      "diagnostics": [
+        {
+          "level": "info",
+          "code": "wear.limb_slot",
+          "message": "Worn on the legs (trousers) through a 1.21.4+ equipment layer baked from the source texture and geometry."
+        },
+        {
+          "level": "warning",
+          "code": "equipment.bake",
+          "message": "Rotated 3D parts (skirt flaps, straps) are projected flat onto the armour layer; the 3D display model keeps their shape when the item is held or shown."
+        },
+        {
+          "level": "warning",
+          "code": "equipment.bake",
+          "message": "The source texture animates 8 frames; Java armour layers cannot animate, so the worn layer shows frame 0. The 3D display model and the site preview keep the full animation."
+        },
+        {
+          "level": "info",
+          "code": "equipment.animation_limit",
+          "message": "The source texture animates 8 frames. The legs armour layer Minecraft draws while worn cannot animate (vanilla limit), so it shows frame 0; the animated texture ships with the item model, so the icon and the item in hand keep the full animation."
+        }
+      ]
+    },
+    {
+      "id": "gentle_golem",
+      "name": "Gentle Golem",
+      "sourceZip": "Gentle Golem (persona).zip",
+      "category": "head",
+      "wearMode": "head_slot",
+      "status": "wearable",
+      "dependencies": [],
+      "files": [
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/gentle_golem.json",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/gentle_golem/gentle_golem.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/gentle_golem/gentle_golem.png.mcmeta",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/gentle_golem_icon.json",
+        "ItemsAdder/contents/persona/configs/persona_cosmetics.yml"
+      ],
+      "diagnostics": []
+    },
+    {
+      "id": "golden_king",
+      "name": "Golden King",
+      "sourceZip": "Golden King (persona).zip",
+      "category": "full_body",
+      "wearMode": "head_slot",
+      "status": "wearable",
+      "dependencies": [],
+      "files": [
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/golden_king.json",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/golden_king/cube.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/golden_king/cube.png.mcmeta",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/golden_king/head.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/golden_king/head.png.mcmeta",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/golden_king_icon.json",
+        "ItemsAdder/contents/persona/configs/persona_cosmetics.yml"
+      ],
+      "diagnostics": [
+        {
+          "level": "info",
+          "code": "convert.reconstructed",
+          "message": "Part of this model was reconstructed from texture layers, not converted from source geometry"
+        },
+        {
+          "level": "info",
+          "code": "wear.split_summary",
+          "message": "Multi-zone piece exported as 2 wearable items: golden_king, golden_king_top. Wear them together for the complete outfit."
+        }
+      ]
+    },
+    {
+      "id": "golden_king_top",
+      "name": "Golden King — Top",
+      "sourceZip": "Golden King (persona).zip",
+      "category": "body",
+      "wearMode": "limb_slot",
+      "status": "wearable",
+      "dependencies": [],
+      "files": [
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/golden_king_top.json",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/golden_king/cube.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/golden_king/cube.png.mcmeta",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/golden_king/head.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/golden_king/head.png.mcmeta",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/golden_king_top_icon.json",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/armor/golden_king_top/layer_1.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/armor/golden_king_top/layer_2.png",
+        "ItemsAdder/contents/persona/configs/persona_cosmetics.yml"
+      ],
+      "diagnostics": [
+        {
+          "level": "info",
+          "code": "wear.split",
+          "message": "Torso + arms part of Golden King; worn together with its sibling items."
+        },
+        {
+          "level": "warning",
+          "code": "equipment.bake",
+          "message": "Rotated 3D parts (skirt flaps, straps) are projected flat onto the armour layer; the 3D display model keeps their shape when the item is held or shown."
+        },
+        {
+          "level": "warning",
+          "code": "equipment.bake",
+          "message": "The source texture animates 8 frames; Java armour layers cannot animate, so the worn layer shows frame 0. The 3D display model and the site preview keep the full animation."
+        }
+      ]
+    },
+    {
+      "id": "hazmat_boots",
+      "name": "Hazmat Boots",
+      "sourceZip": "Hazmat Boots (persona).zip",
+      "category": "feet",
+      "wearMode": "limb_slot",
+      "status": "wearable",
+      "dependencies": [],
+      "files": [
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/hazmat_boots.json",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/hazmat_boots/hazmat_boots.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/hazmat_boots/_icon.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/hazmat_boots_icon.json",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/armor/hazmat_boots/layer_1.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/armor/hazmat_boots/layer_2.png",
+        "ItemsAdder/contents/persona/configs/persona_cosmetics.yml"
+      ],
+      "diagnostics": [
+        {
+          "level": "info",
+          "code": "wear.limb_slot",
+          "message": "Worn on the feet (boots) through a 1.21.4+ equipment layer baked from the source texture and geometry."
+        }
+      ]
+    },
+    {
+      "id": "magic_butterfly_wings",
+      "name": "Magic Butterfly Wings",
+      "sourceZip": "Magic Butterfly Wings (persona).zip",
+      "category": "back",
+      "wearMode": "head_slot",
+      "status": "wearable",
+      "dependencies": [],
+      "files": [
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/magic_butterfly_wings.json",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/magic_butterfly_wings/texture.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/magic_butterfly_wings/texture.png.mcmeta",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/magic_butterfly_wings_icon.json",
+        "ItemsAdder/contents/persona/configs/persona_cosmetics.yml"
+      ],
+      "diagnostics": []
+    },
+    {
+      "id": "mecha_knight",
+      "name": "Mecha Knight",
+      "sourceZip": "Mecha Knight (persona).zip",
+      "category": "arms",
+      "wearMode": "head_slot",
+      "status": "wearable",
+      "dependencies": [],
+      "files": [
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/mecha_knight.json",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/mecha_knight/cubess.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/mecha_knight/cubess.png.mcmeta",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/mecha_knight/head.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/mecha_knight_icon.json",
+        "ItemsAdder/contents/persona/configs/persona_cosmetics.yml"
+      ],
+      "diagnostics": [
+        {
+          "level": "info",
+          "code": "convert.reconstructed",
+          "message": "Part of this model was reconstructed from texture layers, not converted from source geometry"
+        },
+        {
+          "level": "info",
+          "code": "wear.split_summary",
+          "message": "Multi-zone piece exported as 2 wearable items: mecha_knight, mecha_knight_top. Wear them together for the complete outfit."
+        }
+      ]
+    },
+    {
+      "id": "mecha_knight_top",
+      "name": "Mecha Knight — Top",
+      "sourceZip": "Mecha Knight (persona).zip",
+      "category": "body",
+      "wearMode": "limb_slot",
+      "status": "wearable",
+      "dependencies": [],
+      "files": [
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/mecha_knight_top.json",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/mecha_knight/cubess.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/mecha_knight/cubess.png.mcmeta",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/mecha_knight/head.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/mecha_knight_top_icon.json",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/armor/mecha_knight_top/layer_1.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/armor/mecha_knight_top/layer_2.png",
+        "ItemsAdder/contents/persona/configs/persona_cosmetics.yml"
+      ],
+      "diagnostics": [
+        {
+          "level": "info",
+          "code": "wear.split",
+          "message": "Torso + arms part of Mecha Knight; worn together with its sibling items."
+        },
+        {
+          "level": "warning",
+          "code": "equipment.bake",
+          "message": "Rotated 3D parts (skirt flaps, straps) are projected flat onto the armour layer; the 3D display model keeps their shape when the item is held or shown."
+        },
+        {
+          "level": "warning",
+          "code": "equipment.bake",
+          "message": "The source texture animates 8 frames; Java armour layers cannot animate, so the worn layer shows frame 0. The 3D display model and the site preview keep the full animation."
+        }
+      ]
+    },
+    {
+      "id": "mermaid_tail",
+      "name": "Mermaid Tail",
+      "sourceZip": "Mermaid Tail (persona).zip",
+      "category": "back",
+      "wearMode": "head_slot",
+      "status": "wearable",
+      "dependencies": [],
+      "files": [
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/mermaid_tail.json",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/mermaid_tail/texture.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/mermaid_tail/texture.png.mcmeta",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/mermaid_tail_icon.json",
+        "ItemsAdder/contents/persona/configs/persona_cosmetics.yml"
+      ],
+      "diagnostics": []
+    },
+    {
+      "id": "mirror_of_secrets",
+      "name": "Mirror of Secrets",
+      "sourceZip": "Mirror of Secrets (persona).zip",
+      "category": "back",
+      "wearMode": "head_slot",
+      "status": "wearable",
+      "dependencies": [],
+      "files": [
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/mirror_of_secrets.json",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/mirror_of_secrets/texture.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/mirror_of_secrets/texture.png.mcmeta",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/mirror_of_secrets_icon.json",
+        "ItemsAdder/contents/persona/configs/persona_cosmetics.yml"
+      ],
+      "diagnostics": []
+    },
+    {
+      "id": "og_green_helmet",
+      "name": "OG Green — Head",
+      "sourceZip": "OG Green (persona).zip",
+      "category": "full_body",
+      "wearMode": "head_slot",
+      "status": "wearable",
+      "dependencies": [],
+      "files": [
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/og_green_helmet.json",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/og_green/skin_xbox_head.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/og_green/skin_xbox_body.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/og_green_helmet/_icon.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/og_green_helmet_icon.json",
+        "ItemsAdder/contents/persona/configs/persona_cosmetics.yml"
+      ],
+      "diagnostics": [
+        {
+          "level": "info",
+          "code": "wear.split",
+          "message": "Head part of OG Green; worn together with its sibling items."
+        }
+      ]
+    },
+    {
+      "id": "og_green_top",
+      "name": "OG Green — Top",
+      "sourceZip": "OG Green (persona).zip",
+      "category": "body",
+      "wearMode": "limb_slot",
+      "status": "wearable",
+      "dependencies": [],
+      "files": [
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/og_green_top.json",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/og_green/skin_xbox_head.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/og_green/skin_xbox_body.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/og_green_top/_icon.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/og_green_top_icon.json",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/armor/og_green_top/layer_1.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/armor/og_green_top/layer_2.png",
+        "ItemsAdder/contents/persona/configs/persona_cosmetics.yml"
+      ],
+      "diagnostics": [
+        {
+          "level": "info",
+          "code": "wear.split",
+          "message": "Torso + arms part of OG Green; worn together with its sibling items."
+        }
+      ]
+    },
+    {
+      "id": "og_green",
+      "name": "OG Green",
+      "sourceZip": "OG Green (persona).zip",
+      "category": "legs",
+      "wearMode": "limb_slot",
+      "status": "wearable",
+      "dependencies": [],
+      "files": [
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/og_green.json",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/og_green/skin_xbox_head.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/og_green/skin_xbox_body.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/og_green/_icon.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/og_green_icon.json",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/armor/og_green/layer_1.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/armor/og_green/layer_2.png",
+        "ItemsAdder/contents/persona/configs/persona_cosmetics.yml"
+      ],
+      "diagnostics": [
+        {
+          "level": "info",
+          "code": "wear.split",
+          "message": "Legs part of OG Green; worn together with its sibling items."
+        },
+        {
+          "level": "info",
+          "code": "wear.split_summary",
+          "message": "Multi-zone piece exported as 3 wearable items: og_green_helmet, og_green_top, og_green. Wear them together for the complete outfit."
+        }
+      ]
+    },
+    {
+      "id": "oni_swordsmen_outfit",
+      "name": "Oni Swordsmen Outfit",
+      "sourceZip": "Oni Swordsmen Outfit (persona).zip",
+      "category": "body",
+      "wearMode": "limb_slot",
+      "status": "wearable",
+      "dependencies": [],
+      "files": [
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/oni_swordsmen_outfit.json",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/oni_swordsmen_outfit/body.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/oni_swordsmen_outfit/_icon.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/oni_swordsmen_outfit_icon.json",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/armor/oni_swordsmen_outfit/layer_1.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/armor/oni_swordsmen_outfit/layer_2.png",
+        "ItemsAdder/contents/persona/configs/persona_cosmetics.yml"
+      ],
+      "diagnostics": [
+        {
+          "level": "info",
+          "code": "wear.split",
+          "message": "Torso + arms part of Oni Swordsmen Outfit; worn together with its sibling items."
+        },
+        {
+          "level": "info",
+          "code": "wear.split_summary",
+          "message": "Multi-zone piece exported as 2 wearable items: oni_swordsmen_outfit, oni_swordsmen_outfit_legs. Wear them together for the complete outfit."
+        }
+      ]
+    },
+    {
+      "id": "oni_swordsmen_outfit_legs",
+      "name": "Oni Swordsmen Outfit — Legs",
+      "sourceZip": "Oni Swordsmen Outfit (persona).zip",
+      "category": "legs",
+      "wearMode": "limb_slot",
+      "status": "wearable",
+      "dependencies": [],
+      "files": [
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/oni_swordsmen_outfit_legs.json",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/oni_swordsmen_outfit/body.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/oni_swordsmen_outfit_legs/_icon.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/oni_swordsmen_outfit_legs_icon.json",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/armor/oni_swordsmen_outfit_legs/layer_1.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/armor/oni_swordsmen_outfit_legs/layer_2.png",
+        "ItemsAdder/contents/persona/configs/persona_cosmetics.yml"
+      ],
+      "diagnostics": [
+        {
+          "level": "info",
+          "code": "wear.split",
+          "message": "Legs part of Oni Swordsmen Outfit; worn together with its sibling items."
+        }
+      ]
+    },
+    {
+      "id": "piercing_aura",
+      "name": "Piercing Aura",
+      "sourceZip": "Piercing Aura (persona).zip",
+      "category": "face",
+      "wearMode": "head_slot",
+      "status": "wearable",
+      "dependencies": [],
+      "files": [
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/piercing_aura.json",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/piercing_aura/texture_sheet.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/piercing_aura/texture_sheet.png.mcmeta",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/piercing_aura/head_sheet.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/piercing_aura/head_sheet.png.mcmeta",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/piercing_aura_icon.json",
+        "ItemsAdder/contents/persona/configs/persona_cosmetics.yml"
+      ],
+      "diagnostics": [
+        {
+          "level": "info",
+          "code": "convert.reconstructed",
+          "message": "Part of this model was reconstructed from texture layers, not converted from source geometry"
+        }
+      ]
+    },
+    {
+      "id": "plague_doctor_coat",
+      "name": "Plague Doctor Coat",
+      "sourceZip": "Plague Doctor Coat (persona).zip",
+      "category": "head",
+      "wearMode": "head_slot",
+      "status": "wearable",
+      "dependencies": [],
+      "files": [
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/plague_doctor_coat.json",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/plague_doctor_coat/texture_plague_doctor_c.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/plague_doctor_coat/texture_plague_doctor_c.png.mcmeta",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/plague_doctor_coat/head_plague_doctor_c.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/plague_doctor_coat/head_plague_doctor_c.png.mcmeta",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/plague_doctor_coat_icon.json",
+        "ItemsAdder/contents/persona/configs/persona_cosmetics.yml"
+      ],
+      "diagnostics": [
+        {
+          "level": "info",
+          "code": "convert.reconstructed",
+          "message": "Part of this model was reconstructed from texture layers, not converted from source geometry"
+        }
+      ]
+    },
+    {
+      "id": "plague_doctor_coat_body",
+      "name": "Plague Doctor Coat — Body",
+      "sourceZip": "Plague Doctor Coat (persona).zip",
+      "category": "body",
+      "wearMode": "limb_slot",
+      "status": "wearable",
+      "dependencies": [],
+      "files": [
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/plague_doctor_coat_body.json",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/plague_doctor_coat/texture_plague_doctor_c.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/plague_doctor_coat/texture_plague_doctor_c.png.mcmeta",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/plague_doctor_coat/head_plague_doctor_c.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/plague_doctor_coat/head_plague_doctor_c.png.mcmeta",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/plague_doctor_coat_body_icon.json",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/armor/plague_doctor_coat_body/layer_1.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/armor/plague_doctor_coat_body/layer_2.png",
+        "ItemsAdder/contents/persona/configs/persona_cosmetics.yml"
+      ],
+      "diagnostics": [
+        {
+          "level": "info",
+          "code": "wear.split",
+          "message": "Body paint of Plague Doctor Coat (from body_plague_doctor_c.png); worn together with the head part."
+        },
+        {
+          "level": "warning",
+          "code": "equipment.bake",
+          "message": "Parts hanging off bones this slot cannot render (head, face_layer) were not painted onto the armour layer; they stay on the 3D display model."
+        },
+        {
+          "level": "warning",
+          "code": "equipment.bake",
+          "message": "Rotated 3D parts (skirt flaps, straps) are projected flat onto the armour layer; the 3D display model keeps their shape when the item is held or shown."
+        },
+        {
+          "level": "warning",
+          "code": "equipment.bake",
+          "message": "The source texture animates 32 frames; Java armour layers cannot animate, so the worn layer shows frame 0. The 3D display model and the site preview keep the full animation."
+        }
+      ]
+    },
+    {
+      "id": "pro_rgb_creeper",
+      "name": "Pro RGB Creeper",
+      "sourceZip": "Pro RGB Creeper (persona).zip",
+      "category": "head",
+      "wearMode": "head_slot",
+      "status": "wearable",
+      "dependencies": [],
+      "files": [
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/pro_rgb_creeper.json",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/pro_rgb_creeper/texture.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/pro_rgb_creeper/texture.png.mcmeta",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/pro_rgb_creeper_icon.json",
+        "ItemsAdder/contents/persona/configs/persona_cosmetics.yml"
+      ],
+      "diagnostics": []
+    },
+    {
+      "id": "puffy_pine_parka",
+      "name": "Puffy Pine Parka",
+      "sourceZip": "Puffy Pine Parka (persona).zip",
+      "category": "head",
+      "wearMode": "head_slot",
+      "status": "wearable",
+      "dependencies": [],
+      "files": [
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/puffy_pine_parka.json",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/puffy_pine_parka/puffy_pine_parka_geo.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/puffy_pine_parka/puffy_pine_parka_head.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/puffy_pine_parka/_icon.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/puffy_pine_parka_icon.json",
+        "ItemsAdder/contents/persona/configs/persona_cosmetics.yml"
+      ],
+      "diagnostics": [
+        {
+          "level": "info",
+          "code": "convert.reconstructed",
+          "message": "Part of this model was reconstructed from texture layers, not converted from source geometry"
+        },
+        {
+          "level": "info",
+          "code": "wear.split_summary",
+          "message": "Multi-zone piece exported as 2 wearable items: puffy_pine_parka, puffy_pine_parka_top. Wear them together for the complete outfit."
+        }
+      ]
+    },
+    {
+      "id": "puffy_pine_parka_top",
+      "name": "Puffy Pine Parka — Top",
+      "sourceZip": "Puffy Pine Parka (persona).zip",
+      "category": "body",
+      "wearMode": "limb_slot",
+      "status": "wearable",
+      "dependencies": [],
+      "files": [
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/puffy_pine_parka_top.json",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/puffy_pine_parka/puffy_pine_parka_geo.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/puffy_pine_parka/puffy_pine_parka_head.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/puffy_pine_parka_top/_icon.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/puffy_pine_parka_top_icon.json",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/armor/puffy_pine_parka_top/layer_1.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/armor/puffy_pine_parka_top/layer_2.png",
+        "ItemsAdder/contents/persona/configs/persona_cosmetics.yml"
+      ],
+      "diagnostics": [
+        {
+          "level": "info",
+          "code": "wear.split",
+          "message": "Torso + arms part of Puffy Pine Parka; worn together with its sibling items."
+        }
+      ]
+    },
+    {
+      "id": "rgb_spectral_top",
+      "name": "RGB Spectral Top",
+      "sourceZip": "RGB Spectral Top (persona).zip",
+      "category": "body",
+      "wearMode": "limb_slot",
+      "status": "wearable",
+      "dependencies": [],
+      "files": [
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/rgb_spectral_top.json",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/rgb_spectral_top/texture.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/rgb_spectral_top/texture.png.mcmeta",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/rgb_spectral_top_icon.json",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/armor/rgb_spectral_top/layer_1.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/armor/rgb_spectral_top/layer_2.png",
+        "ItemsAdder/contents/persona/configs/persona_cosmetics.yml"
+      ],
+      "diagnostics": [
+        {
+          "level": "info",
+          "code": "wear.limb_slot",
+          "message": "Worn on the chest (shirt) through a 1.21.4+ equipment layer baked from the source texture and geometry."
+        },
+        {
+          "level": "warning",
+          "code": "equipment.bake",
+          "message": "The source texture animates 16 frames; Java armour layers cannot animate, so the worn layer shows frame 0. The 3D display model and the site preview keep the full animation."
+        },
+        {
+          "level": "info",
+          "code": "equipment.animation_limit",
+          "message": "The source texture animates 16 frames. The chest armour layer Minecraft draws while worn cannot animate (vanilla limit), so it shows frame 0; the animated texture ships with the item model, so the icon and the item in hand keep the full animation."
+        }
+      ]
+    },
+    {
+      "id": "rgb_tattoo",
+      "name": "RGB Tattoo",
+      "sourceZip": "RGB Tattoo (persona).zip",
+      "category": "body",
+      "wearMode": "limb_slot",
+      "status": "wearable",
+      "dependencies": [],
+      "files": [
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/rgb_tattoo.json",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/rgb_tattoo/body.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/rgb_tattoo/body.png.mcmeta",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/rgb_tattoo_icon.json",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/armor/rgb_tattoo/layer_1.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/armor/rgb_tattoo/layer_2.png",
+        "ItemsAdder/contents/persona/configs/persona_cosmetics.yml"
+      ],
+      "diagnostics": [
+        {
+          "level": "info",
+          "code": "wear.split",
+          "message": "Torso + arms part of RGB Tattoo; worn together with its sibling items."
+        },
+        {
+          "level": "warning",
+          "code": "equipment.bake",
+          "message": "The source texture animates 8 frames; Java armour layers cannot animate, so the worn layer shows frame 0. The 3D display model and the site preview keep the full animation."
+        },
+        {
+          "level": "info",
+          "code": "wear.split_summary",
+          "message": "Multi-zone piece exported as 2 wearable items: rgb_tattoo, rgb_tattoo_legs. Wear them together for the complete outfit."
+        }
+      ]
+    },
+    {
+      "id": "rgb_tattoo_legs",
+      "name": "RGB Tattoo — Legs",
+      "sourceZip": "RGB Tattoo (persona).zip",
+      "category": "legs",
+      "wearMode": "limb_slot",
+      "status": "wearable",
+      "dependencies": [],
+      "files": [
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/rgb_tattoo_legs.json",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/rgb_tattoo/body.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/rgb_tattoo/body.png.mcmeta",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/rgb_tattoo_legs_icon.json",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/armor/rgb_tattoo_legs/layer_1.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/armor/rgb_tattoo_legs/layer_2.png",
+        "ItemsAdder/contents/persona/configs/persona_cosmetics.yml"
+      ],
+      "diagnostics": [
+        {
+          "level": "info",
+          "code": "wear.split",
+          "message": "Legs part of RGB Tattoo; worn together with its sibling items."
+        },
+        {
+          "level": "warning",
+          "code": "equipment.bake",
+          "message": "The source texture animates 8 frames; Java armour layers cannot animate, so the worn layer shows frame 0. The 3D display model and the site preview keep the full animation."
+        }
+      ]
+    },
+    {
+      "id": "ribbit",
+      "name": "Ribbit",
+      "sourceZip": "Ribbit (persona).zip",
+      "category": "head",
+      "wearMode": "head_slot",
+      "status": "wearable",
+      "dependencies": [],
+      "files": [
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/ribbit.json",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/ribbit/texture.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/ribbit/head.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/ribbit/head.png.mcmeta",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/ribbit_icon.json",
+        "ItemsAdder/contents/persona/configs/persona_cosmetics.yml"
+      ],
+      "diagnostics": [
+        {
+          "level": "info",
+          "code": "convert.reconstructed",
+          "message": "Part of this model was reconstructed from texture layers, not converted from source geometry"
+        }
+      ]
+    },
+    {
+      "id": "ribbit_body",
+      "name": "Ribbit — Body",
+      "sourceZip": "Ribbit (persona).zip",
+      "category": "body",
+      "wearMode": "limb_slot",
+      "status": "wearable",
+      "dependencies": [],
+      "files": [
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/ribbit_body.json",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/ribbit/texture.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/ribbit/head.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/ribbit/head.png.mcmeta",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/ribbit_body_icon.json",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/armor/ribbit_body/layer_1.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/armor/ribbit_body/layer_2.png",
+        "ItemsAdder/contents/persona/configs/persona_cosmetics.yml"
+      ],
+      "diagnostics": [
+        {
+          "level": "info",
+          "code": "wear.split",
+          "message": "Body paint of Ribbit (from body.png); worn together with the head part."
+        },
+        {
+          "level": "warning",
+          "code": "equipment.bake",
+          "message": "Parts hanging off bones this slot cannot render (helmet, face_layer) were not painted onto the armour layer; they stay on the 3D display model."
+        },
+        {
+          "level": "warning",
+          "code": "equipment.bake",
+          "message": "The source texture animates 8 frames; Java armour layers cannot animate, so the worn layer shows frame 0. The 3D display model and the site preview keep the full animation."
+        }
+      ]
+    },
+    {
+      "id": "robot_gloves",
+      "name": "Robot Gloves",
+      "sourceZip": "Robot Gloves (persona).zip",
+      "category": "arms",
+      "wearMode": "limb_slot",
+      "status": "wearable",
+      "dependencies": [],
+      "files": [
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/robot_gloves.json",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/robot_gloves/texture.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/robot_gloves/texture.png.mcmeta",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/robot_gloves_icon.json",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/armor/robot_gloves/layer_1.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/armor/robot_gloves/layer_2.png",
+        "ItemsAdder/contents/persona/configs/persona_cosmetics.yml"
+      ],
+      "diagnostics": [
+        {
+          "level": "info",
+          "code": "wear.limb_slot",
+          "message": "Worn on the chest (shirt) through a 1.21.4+ equipment layer baked from the source geometry."
+        },
+        {
+          "level": "warning",
+          "code": "equipment.bake",
+          "message": "The source texture animates 16 frames; Java armour layers cannot animate, so the worn layer shows frame 0. The 3D display model and the site preview keep the full animation."
+        },
+        {
+          "level": "info",
+          "code": "equipment.animation_limit",
+          "message": "The source texture animates 16 frames. The chest armour layer Minecraft draws while worn cannot animate (vanilla limit), so it shows frame 0; the animated texture ships with the item model, so the icon and the item in hand keep the full animation."
+        }
+      ]
+    },
+    {
+      "id": "samurai_outerwear",
+      "name": "Samurai Outerwear",
+      "sourceZip": "Samurai Outerwear (persona).zip",
+      "category": "body",
+      "wearMode": "limb_slot",
+      "status": "wearable",
+      "dependencies": [],
+      "files": [
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/samurai_outerwear.json",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/samurai_outerwear/texture.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/samurai_outerwear/_icon.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/samurai_outerwear_icon.json",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/armor/samurai_outerwear/layer_1.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/armor/samurai_outerwear/layer_2.png",
+        "ItemsAdder/contents/persona/configs/persona_cosmetics.yml"
+      ],
+      "diagnostics": [
+        {
+          "level": "info",
+          "code": "wear.split",
+          "message": "Torso + arms part of Samurai Outerwear; worn together with its sibling items."
+        },
+        {
+          "level": "info",
+          "code": "wear.split_summary",
+          "message": "Multi-zone piece exported as 2 wearable items: samurai_outerwear, samurai_outerwear_legs. Wear them together for the complete outfit."
+        }
+      ]
+    },
+    {
+      "id": "samurai_outerwear_legs",
+      "name": "Samurai Outerwear — Legs",
+      "sourceZip": "Samurai Outerwear (persona).zip",
+      "category": "legs",
+      "wearMode": "limb_slot",
+      "status": "wearable",
+      "dependencies": [],
+      "files": [
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/samurai_outerwear_legs.json",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/samurai_outerwear/texture.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/samurai_outerwear_legs/_icon.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/samurai_outerwear_legs_icon.json",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/armor/samurai_outerwear_legs/layer_1.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/armor/samurai_outerwear_legs/layer_2.png",
+        "ItemsAdder/contents/persona/configs/persona_cosmetics.yml"
+      ],
+      "diagnostics": [
+        {
+          "level": "info",
+          "code": "wear.split",
+          "message": "Legs part of Samurai Outerwear; worn together with its sibling items."
+        }
+      ]
+    },
+    {
+      "id": "shadow_crown_duke",
+      "name": "Shadow Crown Duke",
+      "sourceZip": "Shadow Crown Duke (persona).zip",
+      "category": "full_body",
+      "wearMode": "head_slot",
+      "status": "wearable",
+      "dependencies": [],
+      "files": [
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/shadow_crown_duke.json",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/shadow_crown_duke/head.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/shadow_crown_duke/head.png.mcmeta",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/shadow_crown_duke/body.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/shadow_crown_duke/body.png.mcmeta",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/shadow_crown_duke_icon.json",
+        "ItemsAdder/contents/persona/configs/persona_cosmetics.yml"
+      ],
+      "diagnostics": [
+        {
+          "level": "info",
+          "code": "convert.reconstructed",
+          "message": "Part of this model was reconstructed from texture layers, not converted from source geometry"
+        },
+        {
+          "level": "info",
+          "code": "wear.split_summary",
+          "message": "Multi-zone piece exported as 3 wearable items: shadow_crown_duke, shadow_crown_duke_top, shadow_crown_duke_legs. Wear them together for the complete outfit."
+        }
+      ]
+    },
+    {
+      "id": "shadow_crown_duke_top",
+      "name": "Shadow Crown Duke — Top",
+      "sourceZip": "Shadow Crown Duke (persona).zip",
+      "category": "body",
+      "wearMode": "limb_slot",
+      "status": "wearable",
+      "dependencies": [],
+      "files": [
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/shadow_crown_duke_top.json",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/shadow_crown_duke/head.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/shadow_crown_duke/head.png.mcmeta",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/shadow_crown_duke/body.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/shadow_crown_duke/body.png.mcmeta",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/shadow_crown_duke_top_icon.json",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/armor/shadow_crown_duke_top/layer_1.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/armor/shadow_crown_duke_top/layer_2.png",
+        "ItemsAdder/contents/persona/configs/persona_cosmetics.yml"
+      ],
+      "diagnostics": [
+        {
+          "level": "info",
+          "code": "wear.split",
+          "message": "Torso + arms part of Shadow Crown Duke; worn together with its sibling items."
+        },
+        {
+          "level": "warning",
+          "code": "equipment.bake",
+          "message": "The source texture animates 16 frames; Java armour layers cannot animate, so the worn layer shows frame 0. The 3D display model and the site preview keep the full animation."
+        }
+      ]
+    },
+    {
+      "id": "shadow_crown_duke_legs",
+      "name": "Shadow Crown Duke — Legs",
+      "sourceZip": "Shadow Crown Duke (persona).zip",
+      "category": "legs",
+      "wearMode": "limb_slot",
+      "status": "wearable",
+      "dependencies": [],
+      "files": [
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/shadow_crown_duke_legs.json",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/shadow_crown_duke/head.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/shadow_crown_duke/head.png.mcmeta",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/shadow_crown_duke/body.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/shadow_crown_duke/body.png.mcmeta",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/shadow_crown_duke_legs_icon.json",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/armor/shadow_crown_duke_legs/layer_1.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/armor/shadow_crown_duke_legs/layer_2.png",
+        "ItemsAdder/contents/persona/configs/persona_cosmetics.yml"
+      ],
+      "diagnostics": [
+        {
+          "level": "info",
+          "code": "wear.split",
+          "message": "Legs part of Shadow Crown Duke; worn together with its sibling items."
+        },
+        {
+          "level": "warning",
+          "code": "equipment.bake",
+          "message": "The source texture animates 16 frames; Java armour layers cannot animate, so the worn layer shows frame 0. The 3D display model and the site preview keep the full animation."
+        }
+      ]
+    },
+    {
+      "id": "six_seven_wings",
+      "name": "Six Seven Wings",
+      "sourceZip": "Six Seven Wings (persona).zip",
+      "category": "back",
+      "wearMode": "head_slot",
+      "status": "wearable",
+      "dependencies": [],
+      "files": [
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/six_seven_wings.json",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/six_seven_wings/texture.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/six_seven_wings/texture.png.mcmeta",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/six_seven_wings_icon.json",
+        "ItemsAdder/contents/persona/configs/persona_cosmetics.yml"
+      ],
+      "diagnostics": []
+    },
+    {
+      "id": "teddy_head",
+      "name": "Teddy Head",
+      "sourceZip": "Teddy Head (persona).zip",
+      "category": "head",
+      "wearMode": "head_slot",
+      "status": "wearable",
+      "dependencies": [],
+      "files": [
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/teddy_head.json",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/teddy_head/teddyhead.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/teddy_head/teddyhead.png.mcmeta",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/teddy_head_icon.json",
+        "ItemsAdder/contents/persona/configs/persona_cosmetics.yml"
+      ],
+      "diagnostics": []
+    },
+    {
+      "id": "turkey_hat",
+      "name": "Turkey Hat",
+      "sourceZip": "Turkey Hat (persona).zip",
+      "category": "head",
+      "wearMode": "head_slot",
+      "status": "wearable",
+      "dependencies": [],
+      "files": [
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/turkey_hat.json",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/turkey_hat/texture.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/turkey_hat/texture.png.mcmeta",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/turkey_hat_icon.json",
+        "ItemsAdder/contents/persona/configs/persona_cosmetics.yml"
+      ],
+      "diagnostics": []
+    },
+    {
+      "id": "vintage_black_jeans",
+      "name": "Vintage Black Jeans",
+      "sourceZip": "Vintage Black Jeans (persona).zip",
+      "category": "legs",
+      "wearMode": "limb_slot",
+      "status": "wearable",
+      "dependencies": [],
+      "files": [
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/vintage_black_jeans.json",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/vintage_black_jeans/body.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/vintage_black_jeans/_icon.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/vintage_black_jeans_icon.json",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/armor/vintage_black_jeans/layer_1.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/armor/vintage_black_jeans/layer_2.png",
+        "ItemsAdder/contents/persona/configs/persona_cosmetics.yml"
+      ],
+      "diagnostics": [
+        {
+          "level": "info",
+          "code": "wear.split",
+          "message": "Legs part of Vintage Black Jeans; worn together with its sibling items."
+        },
+        {
+          "level": "info",
+          "code": "wear.zone_dropped",
+          "message": "61% of the geometry (bodyArmor) is too small for its own armour slot; it stays on the 3D display model and the icon."
+        },
+        {
+          "level": "info",
+          "code": "wear.split_summary",
+          "message": "Multi-zone piece exported as 1 wearable items: vintage_black_jeans. Wear them together for the complete outfit."
+        }
+      ]
+    },
+    {
+      "id": "wow_frog_hoodie_helmet",
+      "name": "Wow Frog Hoodie — Head",
+      "sourceZip": "Wow Frog Hoodie (persona).zip",
+      "category": "full_body",
+      "wearMode": "head_slot",
+      "status": "wearable",
+      "dependencies": [],
+      "files": [
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/wow_frog_hoodie_helmet.json",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/wow_frog_hoodie/head.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/wow_frog_hoodie/body.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/wow_frog_hoodie/body.png.mcmeta",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/wow_frog_hoodie_helmet_icon.json",
+        "ItemsAdder/contents/persona/configs/persona_cosmetics.yml"
+      ],
+      "diagnostics": [
+        {
+          "level": "info",
+          "code": "wear.split",
+          "message": "Head part of Wow Frog Hoodie; worn together with its sibling items."
+        }
+      ]
+    },
+    {
+      "id": "wow_frog_hoodie",
+      "name": "Wow Frog Hoodie",
+      "sourceZip": "Wow Frog Hoodie (persona).zip",
+      "category": "body",
+      "wearMode": "limb_slot",
+      "status": "wearable",
+      "dependencies": [],
+      "files": [
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/wow_frog_hoodie.json",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/wow_frog_hoodie/head.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/wow_frog_hoodie/body.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/wow_frog_hoodie/body.png.mcmeta",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/wow_frog_hoodie_icon.json",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/armor/wow_frog_hoodie/layer_1.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/armor/wow_frog_hoodie/layer_2.png",
+        "ItemsAdder/contents/persona/configs/persona_cosmetics.yml"
+      ],
+      "diagnostics": [
+        {
+          "level": "info",
+          "code": "wear.split",
+          "message": "Torso + arms part of Wow Frog Hoodie; worn together with its sibling items."
+        },
+        {
+          "level": "warning",
+          "code": "equipment.bake",
+          "message": "The source texture animates 4 frames; Java armour layers cannot animate, so the worn layer shows frame 0. The 3D display model and the site preview keep the full animation."
+        },
+        {
+          "level": "info",
+          "code": "wear.split_summary",
+          "message": "Multi-zone piece exported as 3 wearable items: wow_frog_hoodie_helmet, wow_frog_hoodie, wow_frog_hoodie_legs. Wear them together for the complete outfit."
+        }
+      ]
+    },
+    {
+      "id": "wow_frog_hoodie_legs",
+      "name": "Wow Frog Hoodie — Legs",
+      "sourceZip": "Wow Frog Hoodie (persona).zip",
+      "category": "legs",
+      "wearMode": "limb_slot",
+      "status": "wearable",
+      "dependencies": [],
+      "files": [
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/wow_frog_hoodie_legs.json",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/wow_frog_hoodie/head.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/wow_frog_hoodie/body.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/wow_frog_hoodie/body.png.mcmeta",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/wow_frog_hoodie_legs_icon.json",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/armor/wow_frog_hoodie_legs/layer_1.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/armor/wow_frog_hoodie_legs/layer_2.png",
+        "ItemsAdder/contents/persona/configs/persona_cosmetics.yml"
+      ],
+      "diagnostics": [
+        {
+          "level": "info",
+          "code": "wear.split",
+          "message": "Legs part of Wow Frog Hoodie; worn together with its sibling items."
+        },
+        {
+          "level": "warning",
+          "code": "equipment.bake",
+          "message": "The source texture animates 4 frames; Java armour layers cannot animate, so the worn layer shows frame 0. The 3D display model and the site preview keep the full animation."
+        }
+      ]
+    }
+  ],
+  "diagnostics": [
+    {
+      "level": "info",
+      "code": "animation.artifact",
+      "message": "ash_wings: 1 bone animation(s) [ambient_flap] shipped as _persona_studio/animations/ash_wings.animation.json"
+    },
+    {
+      "level": "info",
+      "code": "animation.artifact",
+      "message": "magic_butterfly_wings: 1 bone animation(s) [ambient_flap] shipped as _persona_studio/animations/magic_butterfly_wings.animation.json"
+    },
+    {
+      "level": "info",
+      "code": "animation.artifact",
+      "message": "mermaid_tail: 1 bone animation(s) [ambient_flap] shipped as _persona_studio/animations/mermaid_tail.animation.json"
+    },
+    {
+      "level": "info",
+      "code": "animation.artifact",
+      "message": "mirror_of_secrets: 1 bone animation(s) [ambient_flap] shipped as _persona_studio/animations/mirror_of_secrets.animation.json"
+    },
+    {
+      "level": "info",
+      "code": "animation.artifact",
+      "message": "six_seven_wings: 1 bone animation(s) [ambient_flap] shipped as _persona_studio/animations/six_seven_wings.animation.json"
+    }
+  ],
+  "validation": {
+    "ok": true,
+    "checks": 3080,
+    "summary": "3080 structural checks, 0 error(s), 0 warning(s). Structural validation does not replace in-game testing.",
+    "issues": []
+  }
+}

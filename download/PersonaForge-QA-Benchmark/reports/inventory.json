@@ -1,0 +1,7027 @@
+[
+ {
+  "folder": "Arrow Head Hat",
+  "cosmeticName": "Arrow Head Hat",
+  "zip": "Arrow Head Hat (persona).zip",
+  "gif": "SmartSelect_20261128_192847.gif",
+  "status": "OK",
+  "zipFacts": {
+   "files": [
+    "arrow.head.geometry.json",
+    "arrow.head.meta.json",
+    "manifest.json",
+    "head.png",
+    "arrowhead.png",
+    "texts/en_US.lang",
+    "texts/languages.json"
+   ],
+   "geometryVariants": [
+    {
+     "id": "geometry.arrow.head.tall",
+     "bones": [
+      "helmet"
+     ],
+     "cubeCount": 5
+    },
+    {
+     "id": "geometry.arrow.head.medium",
+     "bones": [
+      "helmet"
+     ],
+     "cubeCount": 5
+    },
+    {
+     "id": "geometry.arrow.head.small",
+     "bones": [
+      "helmet"
+     ],
+     "cubeCount": 5
+    },
+    {
+     "id": "geometry.arrow.head.smaller",
+     "bones": [
+      "helmet"
+     ],
+     "cubeCount": 5
+    }
+   ],
+   "textures": [
+    {
+     "file": "head.png",
+     "size": [
+      32,
+      32
+     ]
+    },
+    {
+     "file": "arrowhead.png",
+     "size": [
+      128,
+      1024
+     ]
+    }
+   ],
+   "animations": [],
+   "meta": {
+    "piece_id": "0871c16e-710f-7626-ea77-da6bcb0da04f",
+    "piece_name": "arrow.head",
+    "piece_type": "persona_head",
+    "texture_sources": [
+     {
+      "texture": "head.png",
+      "use_face_uv": true
+     }
+    ],
+    "geometry_sources": [
+     {
+      "body_size": "tall",
+      "geometry": "geometry.arrow.head.tall",
+      "texture": "arrowhead.png",
+      "animated": true,
+      "frames": 8
+     },
+     {
+      "body_size": "medium",
+      "geometry": "geometry.arrow.head.medium",
+      "texture": "arrowhead.png",
+      "animated": true,
+      "frames": 8
+     },
+     {
+      "body_size": "small",
+      "geometry": "geometry.arrow.head.small",
+      "texture": "arrowhead.png",
+      "animated": true,
+      "frames": 8
+     },
+     {
+      "body_size": "smaller",
+      "geometry": "geometry.arrow.head.smaller",
+      "texture": "arrowhead.png",
+      "animated": true,
+      "frames": 8
+     }
+    ]
+   }
+  },
+  "pieceType": "persona_head",
+  "bodySizes": [
+   "tall",
+   "medium",
+   "small",
+   "smaller"
+  ],
+  "animatedTexture": true,
+  "textureFrames": 8,
+  "gifFacts": {
+   "frames": 52,
+   "uniqueFrames": 52,
+   "frameDurationsMs": [
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70
+   ],
+   "totalDurationMs": 3800,
+   "loop": 0,
+   "size": [
+    365,
+    640
+   ]
+  }
+ },
+ {
+  "folder": "Ash Wings",
+  "cosmeticName": "Ash Wings",
+  "zip": "Ash Wings (persona).zip",
+  "gif": "SmartSelect_20261128_191220.gif",
+  "status": "OK",
+  "zipFacts": {
+   "files": [
+    "ash_wings.geometry.json",
+    "ash_wings.meta.json",
+    "manifest.json",
+    "texture.png",
+    "texts/en_US.lang",
+    "texts/languages.json"
+   ],
+   "geometryVariants": [
+    {
+     "id": "geometry.ash_wings.smaller",
+     "bones": [
+      "bodyArmor"
+     ],
+     "cubeCount": 15
+    },
+    {
+     "id": "geometry.ash_wings.small",
+     "bones": [
+      "bodyArmor"
+     ],
+     "cubeCount": 15
+    },
+    {
+     "id": "geometry.ash_wings.medium",
+     "bones": [
+      "bodyArmor"
+     ],
+     "cubeCount": 15
+    },
+    {
+     "id": "geometry.ash_wings.tall",
+     "bones": [
+      "bodyArmor"
+     ],
+     "cubeCount": 15
+    }
+   ],
+   "textures": [
+    {
+     "file": "texture.png",
+     "size": [
+      128,
+      2048
+     ]
+    }
+   ],
+   "animations": [],
+   "meta": {
+    "piece_id": "284083f7-ef7a-9602-e264-cfff767d2a24",
+    "piece_name": "ash_wings",
+    "piece_type": "persona_back",
+    "geometry_sources": [
+     {
+      "body_size": "smaller",
+      "geometry": "geometry.ash_wings.smaller",
+      "texture": "texture.png",
+      "animated": true,
+      "frames": 16
+     },
+     {
+      "body_size": "small",
+      "geometry": "geometry.ash_wings.small",
+      "texture": "texture.png",
+      "animated": true,
+      "frames": 16
+     },
+     {
+      "body_size": "medium",
+      "geometry": "geometry.ash_wings.medium",
+      "texture": "texture.png",
+      "animated": true,
+      "frames": 16
+     },
+     {
+      "body_size": "tall",
+      "geometry": "geometry.ash_wings.tall",
+      "texture": "texture.png",
+      "animated": true,
+      "frames": 16
+     }
+    ]
+   }
+  },
+  "pieceType": "persona_back",
+  "bodySizes": [
+   "smaller",
+   "small",
+   "medium",
+   "tall"
+  ],
+  "animatedTexture": true,
+  "textureFrames": 16,
+  "gifFacts": {
+   "frames": 74,
+   "uniqueFrames": 74,
+   "frameDurationsMs": [
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    90,
+    90
+   ],
+   "totalDurationMs": 5860,
+   "loop": 0,
+   "size": [
+    610,
+    640
+   ]
+  }
+ },
+ {
+  "folder": "Cursed Warning Red X Entity Suit",
+  "cosmeticName": "Cursed Warning Red X Entity Suit",
+  "zip": "Cursed Warning Red X Entity Suit (persona).zip",
+  "gif": "SmartSelect_20261128_191451.gif",
+  "status": "OK",
+  "zipFacts": {
+   "files": [
+    "Cursed_Warning_Red_X_Entity_Suit_outerwear.geometry.json",
+    "Cursed_Warning_Red_X_Entity_Suit_outerwear.meta.json",
+    "manifest.json",
+    "cursed warning red x entity suit body.png",
+    "cursed warning red x entity suit.png",
+    "texts/en_US.lang",
+    "texts/languages.json"
+   ],
+   "geometryVariants": [
+    {
+     "id": "geometry.Cursed_Warning_Red_X_Entity_Suit_outerwear.tall.wide",
+     "bones": [
+      "head",
+      "helmet",
+      "rightArmArmor",
+      "leftArmArmor",
+      "belt"
+     ],
+     "cubeCount": 283
+    },
+    {
+     "id": "geometry.Cursed_Warning_Red_X_Entity_Suit_outerwear.medium.wide",
+     "bones": [
+      "head",
+      "helmet",
+      "rightArmArmor",
+      "leftArmArmor",
+      "belt"
+     ],
+     "cubeCount": 283
+    },
+    {
+     "id": "geometry.Cursed_Warning_Red_X_Entity_Suit_outerwear.small.wide",
+     "bones": [
+      "head",
+      "helmet",
+      "rightArmArmor",
+      "leftArmArmor",
+      "belt"
+     ],
+     "cubeCount": 283
+    },
+    {
+     "id": "geometry.Cursed_Warning_Red_X_Entity_Suit_outerwear.smaller.wide",
+     "bones": [
+      "head",
+      "helmet",
+      "rightArmArmor",
+      "leftArmArmor",
+      "belt"
+     ],
+     "cubeCount": 283
+    },
+    {
+     "id": "geometry.Cursed_Warning_Red_X_Entity_Suit_outerwear.tall.slim",
+     "bones": [
+      "head",
+      "helmet",
+      "rightArmArmor",
+      "leftArmArmor",
+      "belt"
+     ],
+     "cubeCount": 283
+    },
+    {
+     "id": "geometry.Cursed_Warning_Red_X_Entity_Suit_outerwear.medium.slim",
+     "bones": [
+      "head",
+      "helmet",
+      "rightArmArmor",
+      "leftArmArmor",
+      "belt"
+     ],
+     "cubeCount": 283
+    },
+    {
+     "id": "geometry.Cursed_Warning_Red_X_Entity_Suit_outerwear.small.slim",
+     "bones": [
+      "head",
+      "helmet",
+      "rightArmArmor",
+      "leftArmArmor",
+      "belt"
+     ],
+     "cubeCount": 283
+    },
+    {
+     "id": "geometry.Cursed_Warning_Red_X_Entity_Suit_outerwear.smaller.slim",
+     "bones": [
+      "head",
+      "helmet",
+      "rightArmArmor",
+      "leftArmArmor",
+      "belt"
+     ],
+     "cubeCount": 283
+    }
+   ],
+   "textures": [
+    {
+     "file": "cursed warning red x entity suit body.png",
+     "size": [
+      128,
+      128
+     ]
+    },
+    {
+     "file": "cursed warning red x entity suit.png",
+     "size": [
+      128,
+      2048
+     ]
+    }
+   ],
+   "animations": [],
+   "meta": {
+    "piece_id": "f242d4ef-c0a7-d8c1-62e2-b5881e530eb1",
+    "piece_name": "Cursed_Warning_Red_X_Entity_Suit_outerwear",
+    "piece_type": "persona_hood",
+    "zone": [
+     "head",
+     "head_clothing"
+    ],
+    "texture_sources": [
+     {
+      "texture": "cursed warning red x entity suit body.png"
+     }
+    ],
+    "geometry_sources": [
+     {
+      "arm_size": "wide",
+      "body_size": "tall",
+      "geometry": "geometry.Cursed_Warning_Red_X_Entity_Suit_outerwear.tall.wide",
+      "texture": "cursed warning red x entity suit.png",
+      "animated": true,
+      "frames": 16
+     },
+     {
+      "arm_size": "wide",
+      "body_size": "medium",
+      "geometry": "geometry.Cursed_Warning_Red_X_Entity_Suit_outerwear.medium.wide",
+      "texture": "cursed warning red x entity suit.png",
+      "animated": true,
+      "frames": 16
+     },
+     {
+      "arm_size": "wide",
+      "body_size": "small",
+      "geometry": "geometry.Cursed_Warning_Red_X_Entity_Suit_outerwear.small.wide",
+      "texture": "cursed warning red x entity suit.png",
+      "animated": true,
+      "frames": 16
+     },
+     {
+      "arm_size": "wide",
+      "body_size": "smaller",
+      "geometry": "geometry.Cursed_Warning_Red_X_Entity_Suit_outerwear.smaller.wide",
+      "texture": "cursed warning red x entity suit.png",
+      "animated": true,
+      "frames": 16
+     },
+     {
+      "arm_size": "slim",
+      "body_size": "tall",
+      "geometry": "geometry.Cursed_Warning_Red_X_Entity_Suit_outerwear.tall.slim",
+      "texture": "cursed warning red x entity suit.png",
+      "animated": true,
+      "frames": 16
+     },
+     {
+      "arm_size": "slim",
+      "body_size": "medium",
+      "geometry": "geometry.Cursed_Warning_Red_X_Entity_Suit_outerwear.medium.slim",
+      "texture": "cursed warning red x entity suit.png",
+      "animated": true,
+      "frames": 16
+     },
+     {
+      "arm_size": "slim",
+      "body_size": "small",
+      "geometry": "geometry.Cursed_Warning_Red_X_Entity_Suit_outerwear.small.slim",
+      "texture": "cursed warning red x entity suit.png",
+      "animated": true,
+      "frames": 16
+     },
+     {
+      "arm_size": "slim",
+      "body_size": "smaller",
+      "geometry": "geometry.Cursed_Warning_Red_X_Entity_Suit_outerwear.smaller.slim",
+      "texture": "cursed warning red x entity suit.png",
+      "animated": true,
+      "frames": 16
+     }
+    ]
+   }
+  },
+  "pieceType": "persona_hood",
+  "bodySizes": [
+   "tall",
+   "medium",
+   "small",
+   "smaller",
+   "tall",
+   "medium",
+   "small",
+   "smaller"
+  ],
+  "animatedTexture": true,
+  "textureFrames": 16,
+  "gifFacts": {
+   "frames": 79,
+   "uniqueFrames": 79,
+   "frameDurationsMs": [
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90
+   ],
+   "totalDurationMs": 6230,
+   "loop": 0,
+   "size": [
+    516,
+    640
+   ]
+  }
+ },
+ {
+  "folder": "Derpy Warden Head",
+  "cosmeticName": "Derpy Warden Head",
+  "zip": "Derpy Warden Head (persona).zip",
+  "gif": "SmartSelect_20261128_191317.gif",
+  "status": "OK",
+  "zipFacts": {
+   "files": [
+    "derpy_warden_head.geometry.json",
+    "derpy_warden_head.meta.json",
+    "manifest.json",
+    "texture.png",
+    "texts/en_US.lang",
+    "texts/languages.json"
+   ],
+   "geometryVariants": [
+    {
+     "id": "geometry.derpy_warden_head.medium",
+     "bones": [
+      "helmet"
+     ],
+     "cubeCount": 3
+    },
+    {
+     "id": "geometry.derpy_warden_head.tall",
+     "bones": [
+      "helmet"
+     ],
+     "cubeCount": 3
+    },
+    {
+     "id": "geometry.derpy_warden_head.small",
+     "bones": [
+      "helmet"
+     ],
+     "cubeCount": 3
+    },
+    {
+     "id": "geometry.derpy_warden_head.smaller",
+     "bones": [
+      "helmet"
+     ],
+     "cubeCount": 3
+    }
+   ],
+   "textures": [
+    {
+     "file": "texture.png",
+     "size": [
+      128,
+      2048
+     ]
+    }
+   ],
+   "animations": [],
+   "meta": {
+    "piece_id": "27e528b6-3fde-d486-2fde-ffcb40c79a21",
+    "piece_name": "derpy_warden_head",
+    "piece_type": "persona_head",
+    "geometry_sources": [
+     {
+      "body_size": "medium",
+      "geometry": "geometry.derpy_warden_head.medium",
+      "texture": "texture.png",
+      "animated": true,
+      "frames": 16
+     },
+     {
+      "body_size": "tall",
+      "geometry": "geometry.derpy_warden_head.tall",
+      "texture": "texture.png",
+      "animated": true,
+      "frames": 16
+     },
+     {
+      "body_size": "small",
+      "geometry": "geometry.derpy_warden_head.small",
+      "texture": "texture.png",
+      "animated": true,
+      "frames": 16
+     },
+     {
+      "body_size": "smaller",
+      "geometry": "geometry.derpy_warden_head.smaller",
+      "texture": "texture.png",
+      "animated": true,
+      "frames": 16
+     }
+    ]
+   }
+  },
+  "pieceType": "persona_head",
+  "bodySizes": [
+   "medium",
+   "tall",
+   "small",
+   "smaller"
+  ],
+  "animatedTexture": true,
+  "textureFrames": 16,
+  "gifFacts": {
+   "frames": 79,
+   "uniqueFrames": 79,
+   "frameDurationsMs": [
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80
+   ],
+   "totalDurationMs": 5840,
+   "loop": 0,
+   "size": [
+    460,
+    640
+   ]
+  }
+ },
+ {
+  "folder": "End Pyro Pants",
+  "cosmeticName": "End Pyro Pants",
+  "zip": "End Pyro Pants (persona).zip",
+  "gif": "SmartSelect_20261128_192310.gif",
+  "status": "OK",
+  "zipFacts": {
+   "files": [
+    "end_pyro_pants.geometry.json",
+    "end_pyro_pants.meta.json",
+    "manifest.json",
+    "body.png",
+    "texture.png",
+    "texts/en_US.lang",
+    "texts/languages.json"
+   ],
+   "geometryVariants": [
+    {
+     "id": "geometry.end_pyro_pants.medium",
+     "bones": [
+      "rightBoot",
+      "leftBoot"
+     ],
+     "cubeCount": 12
+    },
+    {
+     "id": "geometry.end_pyro_pants.tall",
+     "bones": [
+      "rightBoot",
+      "leftBoot"
+     ],
+     "cubeCount": 12
+    },
+    {
+     "id": "geometry.end_pyro_pants.small",
+     "bones": [
+      "rightBoot",
+      "leftBoot"
+     ],
+     "cubeCount": 12
+    },
+    {
+     "id": "geometry.end_pyro_pants.smaller",
+     "bones": [
+      "rightBoot",
+      "leftBoot"
+     ],
+     "cubeCount": 12
+    }
+   ],
+   "textures": [
+    {
+     "file": "body.png",
+     "size": [
+      128,
+      1024
+     ]
+    },
+    {
+     "file": "texture.png",
+     "size": [
+      128,
+      1024
+     ]
+    }
+   ],
+   "animations": [],
+   "meta": {
+    "piece_id": "1ae954dc-8b02-f786-7a1f-cd0d655ea5c3",
+    "piece_name": "end_pyro_pants",
+    "piece_type": "persona_bottom",
+    "texture_sources": [
+     {
+      "texture": "body.png",
+      "animated": true,
+      "frames": 8
+     }
+    ],
+    "geometry_sources": [
+     {
+      "body_size": "medium",
+      "geometry": "geometry.end_pyro_pants.medium",
+      "texture": "texture.png",
+      "animated": true,
+      "frames": 8
+     },
+     {
+      "body_size": "tall",
+      "geometry": "geometry.end_pyro_pants.tall",
+      "texture": "texture.png",
+      "animated": true,
+      "frames": 8
+     },
+     {
+      "body_size": "small",
+      "geometry": "geometry.end_pyro_pants.small",
+      "texture": "texture.png",
+      "animated": true,
+      "frames": 8
+     },
+     {
+      "body_size": "smaller",
+      "geometry": "geometry.end_pyro_pants.smaller",
+      "texture": "texture.png",
+      "animated": true,
+      "frames": 8
+     }
+    ]
+   }
+  },
+  "pieceType": "persona_bottom",
+  "bodySizes": [
+   "medium",
+   "tall",
+   "small",
+   "smaller"
+  ],
+  "animatedTexture": true,
+  "textureFrames": 8,
+  "gifFacts": {
+   "frames": 76,
+   "uniqueFrames": 76,
+   "frameDurationsMs": [
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    90,
+    90,
+    90,
+    90
+   ],
+   "totalDurationMs": 5560,
+   "loop": 0,
+   "size": [
+    428,
+    640
+   ]
+  }
+ },
+ {
+  "folder": "Gentle Golem",
+  "cosmeticName": "Gentle Golem",
+  "zip": "Gentle Golem (persona).zip",
+  "gif": "SmartSelect_20261128_191130.gif",
+  "status": "OK",
+  "zipFacts": {
+   "files": [
+    "cc.persona_item.gentle_golem.geometry.json",
+    "cc.persona_item.gentle_golem.meta.json",
+    "manifest.json",
+    "gentle_golem.png",
+    "texts/en_US.lang",
+    "texts/languages.json"
+   ],
+   "geometryVariants": [
+    {
+     "id": "geometry.cc.persona_item.gentle_golem.tall.over_hair",
+     "bones": [
+      "helmet"
+     ],
+     "cubeCount": 5
+    },
+    {
+     "id": "geometry.cc.persona_item.gentle_golem.medium.over_hair",
+     "bones": [
+      "helmet"
+     ],
+     "cubeCount": 5
+    },
+    {
+     "id": "geometry.cc.persona_item.gentle_golem.small.over_hair",
+     "bones": [
+      "helmet"
+     ],
+     "cubeCount": 5
+    },
+    {
+     "id": "geometry.cc.persona_item.gentle_golem.smaller.over_hair",
+     "bones": [
+      "helmet"
+     ],
+     "cubeCount": 5
+    }
+   ],
+   "textures": [
+    {
+     "file": "gentle_golem.png",
+     "size": [
+      128,
+      2048
+     ]
+    }
+   ],
+   "animations": [],
+   "meta": {
+    "piece_id": "7d144fcb-a418-807d-4386-6b585a1146ff",
+    "piece_name": "cc.persona_item.gentle_golem",
+    "piece_type": "persona_head",
+    "geometry_sources": [
+     {
+      "body_size": "tall",
+      "geometry": "geometry.cc.persona_item.gentle_golem.tall.over_hair",
+      "zone": [
+       "over_hair"
+      ],
+      "texture": "gentle_golem.png",
+      "animated": true,
+      "frames": 16
+     },
+     {
+      "body_size": "medium",
+      "geometry": "geometry.cc.persona_item.gentle_golem.medium.over_hair",
+      "zone": [
+       "over_hair"
+      ],
+      "texture": "gentle_golem.png",
+      "animated": true,
+      "frames": 16
+     },
+     {
+      "body_size": "small",
+      "geometry": "geometry.cc.persona_item.gentle_golem.small.over_hair",
+      "zone": [
+       "over_hair"
+      ],
+      "texture": "gentle_golem.png",
+      "animated": true,
+      "frames": 16
+     },
+     {
+      "body_size": "smaller",
+      "geometry": "geometry.cc.persona_item.gentle_golem.smaller.over_hair",
+      "zone": [
+       "over_hair"
+      ],
+      "texture": "gentle_golem.png",
+      "animated": true,
+      "frames": 16
+     }
+    ]
+   }
+  },
+  "pieceType": "persona_head",
+  "bodySizes": [
+   "tall",
+   "medium",
+   "small",
+   "smaller"
+  ],
+  "animatedTexture": true,
+  "textureFrames": 16,
+  "gifFacts": {
+   "frames": 81,
+   "uniqueFrames": 81,
+   "frameDurationsMs": [
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70
+   ],
+   "totalDurationMs": 6060,
+   "loop": 0,
+   "size": [
+    283,
+    640
+   ]
+  }
+ },
+ {
+  "folder": "Golden King",
+  "cosmeticName": "Golden King",
+  "zip": "Golden King (persona).zip",
+  "gif": "SmartSelect_20261128_192626.gif",
+  "status": "OK",
+  "zipFacts": {
+   "files": [
+    "golden_king.geometry.json",
+    "golden_king.meta.json",
+    "manifest.json",
+    "head.png",
+    "body.png",
+    "cube.png",
+    "texts/en_US.lang",
+    "texts/languages.json"
+   ],
+   "geometryVariants": [
+    {
+     "id": "geometry.golden_king.medium.wide",
+     "bones": [
+      "head",
+      "helmet",
+      "rightArmArmor",
+      "leftArmArmor",
+      "bodyArmor"
+     ],
+     "cubeCount": 30
+    },
+    {
+     "id": "geometry.golden_king.medium.slim",
+     "bones": [
+      "head",
+      "helmet",
+      "rightArmArmor",
+      "leftArmArmor",
+      "bodyArmor"
+     ],
+     "cubeCount": 30
+    },
+    {
+     "id": "geometry.golden_king.tall.wide",
+     "bones": [
+      "head",
+      "helmet",
+      "rightArmArmor",
+      "leftArmArmor",
+      "bodyArmor"
+     ],
+     "cubeCount": 30
+    },
+    {
+     "id": "geometry.golden_king.small.wide",
+     "bones": [
+      "head",
+      "helmet",
+      "rightArmArmor",
+      "leftArmArmor",
+      "bodyArmor"
+     ],
+     "cubeCount": 30
+    },
+    {
+     "id": "geometry.golden_king.smaller.wide",
+     "bones": [
+      "head",
+      "helmet",
+      "rightArmArmor",
+      "leftArmArmor",
+      "bodyArmor"
+     ],
+     "cubeCount": 30
+    },
+    {
+     "id": "geometry.golden_king.tall.slim",
+     "bones": [
+      "head",
+      "helmet",
+      "rightArmArmor",
+      "leftArmArmor",
+      "bodyArmor"
+     ],
+     "cubeCount": 30
+    },
+    {
+     "id": "geometry.golden_king.small.slim",
+     "bones": [
+      "head",
+      "helmet",
+      "rightArmArmor",
+      "leftArmArmor",
+      "bodyArmor"
+     ],
+     "cubeCount": 30
+    },
+    {
+     "id": "geometry.golden_king.smaller.slim",
+     "bones": [
+      "head",
+      "helmet",
+      "rightArmArmor",
+      "leftArmArmor",
+      "bodyArmor"
+     ],
+     "cubeCount": 30
+    }
+   ],
+   "textures": [
+    {
+     "file": "head.png",
+     "size": [
+      32,
+      256
+     ]
+    },
+    {
+     "file": "body.png",
+     "size": [
+      128,
+      1024
+     ]
+    },
+    {
+     "file": "cube.png",
+     "size": [
+      128,
+      1024
+     ]
+    }
+   ],
+   "animations": [],
+   "meta": {
+    "piece_id": "93402a7a-334a-8b26-a313-483584299a53",
+    "piece_name": "golden_king",
+    "piece_type": "persona_hood",
+    "texture_sources": [
+     {
+      "texture": "head.png",
+      "use_face_uv": true,
+      "animated": true,
+      "frames": 8
+     },
+     {
+      "texture": "body.png",
+      "animated": true,
+      "frames": 8
+     }
+    ],
+    "geometry_sources": [
+     {
+      "arm_size": "wide",
+      "body_size": "medium",
+      "geometry": "geometry.golden_king.medium.wide",
+      "texture": "cube.png",
+      "animated": true,
+      "frames": 8
+     },
+     {
+      "arm_size": "slim",
+      "body_size": "medium",
+      "geometry": "geometry.golden_king.medium.slim",
+      "texture": "cube.png",
+      "animated": true,
+      "frames": 8
+     },
+     {
+      "arm_size": "wide",
+      "body_size": "tall",
+      "geometry": "geometry.golden_king.tall.wide",
+      "texture": "cube.png",
+      "animated": true,
+      "frames": 8
+     },
+     {
+      "arm_size": "wide",
+      "body_size": "small",
+      "geometry": "geometry.golden_king.small.wide",
+      "texture": "cube.png",
+      "animated": true,
+      "frames": 8
+     },
+     {
+      "arm_size": "wide",
+      "body_size": "smaller",
+      "geometry": "geometry.golden_king.smaller.wide",
+      "texture": "cube.png",
+      "animated": true,
+      "frames": 8
+     },
+     {
+      "arm_size": "slim",
+      "body_size": "tall",
+      "geometry": "geometry.golden_king.tall.slim",
+      "texture": "cube.png",
+      "animated": true,
+      "frames": 8
+     },
+     {
+      "arm_size": "slim",
+      "body_size": "small",
+      "geometry": "geometry.golden_king.small.slim",
+      "texture": "cube.png",
+      "animated": true,
+      "frames": 8
+     },
+     {
+      "arm_size": "slim",
+      "body_size": "smaller",
+      "geometry": "geometry.golden_king.smaller.slim",
+      "texture": "cube.png",
+      "animated": true,
+      "frames": 8
+     }
+    ]
+   }
+  },
+  "pieceType": "persona_hood",
+  "bodySizes": [
+   "medium",
+   "medium",
+   "tall",
+   "small",
+   "smaller",
+   "tall",
+   "small",
+   "smaller"
+  ],
+  "animatedTexture": true,
+  "textureFrames": 8,
+  "gifFacts": {
+   "frames": 72,
+   "uniqueFrames": 72,
+   "frameDurationsMs": [
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80
+   ],
+   "totalDurationMs": 5600,
+   "loop": 0,
+   "size": [
+    439,
+    640
+   ]
+  }
+ },
+ {
+  "folder": "Hazmat Boots",
+  "cosmeticName": "Hazmat Boots",
+  "zip": "Hazmat Boots (persona).zip",
+  "gif": "SmartSelect_20261128_192038.gif",
+  "status": "OK",
+  "zipFacts": {
+   "files": [
+    "hazmat_boots_persona_feet.geometry.json",
+    "hazmat_boots_persona_feet.meta.json",
+    "manifest.json",
+    "body.png",
+    "hazmat_boots.png",
+    "texts/en_US.lang",
+    "texts/languages.json"
+   ],
+   "geometryVariants": [
+    {
+     "id": "geometry.hazmat_boots_persona_feet.medium",
+     "bones": [
+      "rightBoot",
+      "leftBoot"
+     ],
+     "cubeCount": 2
+    },
+    {
+     "id": "geometry.hazmat_boots_persona_feet.tall",
+     "bones": [
+      "rightBoot",
+      "leftBoot"
+     ],
+     "cubeCount": 2
+    },
+    {
+     "id": "geometry.hazmat_boots_persona_feet.small",
+     "bones": [
+      "rightBoot",
+      "leftBoot"
+     ],
+     "cubeCount": 2
+    },
+    {
+     "id": "geometry.hazmat_boots_persona_feet.smaller",
+     "bones": [
+      "rightBoot",
+      "leftBoot"
+     ],
+     "cubeCount": 2
+    }
+   ],
+   "textures": [
+    {
+     "file": "body.png",
+     "size": [
+      128,
+      128
+     ]
+    },
+    {
+     "file": "hazmat_boots.png",
+     "size": [
+      16,
+      16
+     ]
+    }
+   ],
+   "animations": [],
+   "meta": {
+    "piece_id": "fec3c763-dd48-5be0-6b1b-cd0fe6a5c484",
+    "piece_name": "hazmat_boots_persona_feet",
+    "piece_type": "persona_feet",
+    "zone": [
+     "left_leg_lower",
+     "right_leg_lower"
+    ],
+    "texture_sources": [
+     {
+      "texture": "body.png"
+     }
+    ],
+    "geometry_sources": [
+     {
+      "body_size": "medium",
+      "geometry": "geometry.hazmat_boots_persona_feet.medium",
+      "texture": "hazmat_boots.png"
+     },
+     {
+      "body_size": "tall",
+      "geometry": "geometry.hazmat_boots_persona_feet.tall",
+      "texture": "hazmat_boots.png"
+     },
+     {
+      "body_size": "small",
+      "geometry": "geometry.hazmat_boots_persona_feet.small",
+      "texture": "hazmat_boots.png"
+     },
+     {
+      "body_size": "smaller",
+      "geometry": "geometry.hazmat_boots_persona_feet.smaller",
+      "texture": "hazmat_boots.png"
+     }
+    ]
+   }
+  },
+  "pieceType": "persona_feet",
+  "bodySizes": [
+   "medium",
+   "tall",
+   "small",
+   "smaller"
+  ],
+  "animatedTexture": false,
+  "textureFrames": null,
+  "gifFacts": {
+   "frames": 57,
+   "uniqueFrames": 57,
+   "frameDurationsMs": [
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70
+   ],
+   "totalDurationMs": 4230,
+   "loop": 0,
+   "size": [
+    326,
+    640
+   ]
+  }
+ },
+ {
+  "folder": "Magic Butterfly Wings",
+  "cosmeticName": "Magic Butterfly Wings",
+  "zip": "Magic Butterfly Wings (persona).zip",
+  "gif": "SmartSelect_20261128_191056.gif",
+  "status": "OK",
+  "zipFacts": {
+   "files": [
+    "Magic_Butterfly_Wings.geometry.json",
+    "Magic_Butterfly_Wings.meta.json",
+    "manifest.json",
+    "texture.png",
+    "texts/en_US.lang",
+    "texts/languages.json"
+   ],
+   "geometryVariants": [
+    {
+     "id": "geometry.Magic_Butterfly_Wings.medium",
+     "bones": [
+      "belt"
+     ],
+     "cubeCount": 13
+    },
+    {
+     "id": "geometry.Magic_Butterfly_Wings.tall",
+     "bones": [
+      "belt"
+     ],
+     "cubeCount": 13
+    },
+    {
+     "id": "geometry.Magic_Butterfly_Wings.small",
+     "bones": [
+      "belt"
+     ],
+     "cubeCount": 13
+    },
+    {
+     "id": "geometry.Magic_Butterfly_Wings.smaller",
+     "bones": [
+      "belt"
+     ],
+     "cubeCount": 13
+    }
+   ],
+   "textures": [
+    {
+     "file": "texture.png",
+     "size": [
+      128,
+      1024
+     ]
+    }
+   ],
+   "animations": [],
+   "meta": {
+    "piece_id": "0a792214-245b-537c-e8d1-2dab2c3e9f0f",
+    "piece_name": "Magic_Butterfly_Wings",
+    "piece_type": "persona_back",
+    "geometry_sources": [
+     {
+      "body_size": "medium",
+      "geometry": "geometry.Magic_Butterfly_Wings.medium",
+      "texture": "texture.png",
+      "animated": true,
+      "frames": 8
+     },
+     {
+      "body_size": "tall",
+      "geometry": "geometry.Magic_Butterfly_Wings.tall",
+      "texture": "texture.png",
+      "animated": true,
+      "frames": 8
+     },
+     {
+      "body_size": "small",
+      "geometry": "geometry.Magic_Butterfly_Wings.small",
+      "texture": "texture.png",
+      "animated": true,
+      "frames": 8
+     },
+     {
+      "body_size": "smaller",
+      "geometry": "geometry.Magic_Butterfly_Wings.smaller",
+      "texture": "texture.png",
+      "animated": true,
+      "frames": 8
+     }
+    ]
+   }
+  },
+  "pieceType": "persona_back",
+  "bodySizes": [
+   "medium",
+   "tall",
+   "small",
+   "smaller"
+  ],
+  "animatedTexture": true,
+  "textureFrames": 8,
+  "gifFacts": {
+   "frames": 84,
+   "uniqueFrames": 84,
+   "frameDurationsMs": [
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90
+   ],
+   "totalDurationMs": 6960,
+   "loop": 0,
+   "size": [
+    566,
+    640
+   ]
+  }
+ },
+ {
+  "folder": "Mecha Knight",
+  "cosmeticName": "Mecha Knight",
+  "zip": "Mecha Knight (persona).zip",
+  "gif": "SmartSelect_20261128_192527.gif",
+  "status": "OK",
+  "zipFacts": {
+   "files": [
+    "body.png",
+    "cubess.png",
+    "head.png",
+    "manifest.json",
+    "mecha_knight.geometry.json",
+    "mecha_knight.meta.json",
+    "texts/en_US.lang",
+    "texts/languages.json"
+   ],
+   "geometryVariants": [
+    {
+     "id": "geometry.mecha_knight.medium.wide",
+     "bones": [
+      "helmet",
+      "rightArmArmor",
+      "leftArmArmor"
+     ],
+     "cubeCount": 55
+    },
+    {
+     "id": "geometry.mecha_knight.medium.slim",
+     "bones": [
+      "helmet",
+      "rightArmArmor",
+      "leftArmArmor"
+     ],
+     "cubeCount": 55
+    },
+    {
+     "id": "geometry.mecha_knight.tall.wide",
+     "bones": [
+      "helmet",
+      "rightArmArmor",
+      "leftArmArmor"
+     ],
+     "cubeCount": 55
+    },
+    {
+     "id": "geometry.mecha_knight.tall.slim",
+     "bones": [
+      "helmet",
+      "rightArmArmor",
+      "leftArmArmor"
+     ],
+     "cubeCount": 55
+    },
+    {
+     "id": "geometry.mecha_knight.small.wide",
+     "bones": [
+      "helmet",
+      "rightArmArmor",
+      "leftArmArmor"
+     ],
+     "cubeCount": 55
+    },
+    {
+     "id": "geometry.mecha_knight.small.slim",
+     "bones": [
+      "helmet",
+      "rightArmArmor",
+      "leftArmArmor"
+     ],
+     "cubeCount": 55
+    },
+    {
+     "id": "geometry.mecha_knight.smaller.wide",
+     "bones": [
+      "helmet",
+      "rightArmArmor",
+      "leftArmArmor"
+     ],
+     "cubeCount": 55
+    },
+    {
+     "id": "geometry.mecha_knight.smaller.slim",
+     "bones": [
+      "helmet",
+      "rightArmArmor",
+      "leftArmArmor"
+     ],
+     "cubeCount": 55
+    }
+   ],
+   "textures": [
+    {
+     "file": "body.png",
+     "size": [
+      128,
+      128
+     ]
+    },
+    {
+     "file": "cubess.png",
+     "size": [
+      128,
+      1024
+     ]
+    },
+    {
+     "file": "head.png",
+     "size": [
+      32,
+      32
+     ]
+    }
+   ],
+   "animations": [],
+   "meta": {
+    "piece_id": "e7ec4076-a587-0464-daa6-5cbb2b43e27f",
+    "piece_name": "mecha_knight",
+    "piece_type": "persona_hood",
+    "texture_sources": [
+     {
+      "texture": "head.png",
+      "use_face_uv": true
+     },
+     {
+      "texture": "body.png"
+     }
+    ],
+    "geometry_sources": [
+     {
+      "arm_size": "wide",
+      "body_size": "medium",
+      "geometry": "geometry.mecha_knight.medium.wide",
+      "texture": "cubess.png",
+      "animated": true,
+      "frames": 8
+     },
+     {
+      "arm_size": "slim",
+      "body_size": "medium",
+      "geometry": "geometry.mecha_knight.medium.slim",
+      "texture": "cubess.png",
+      "animated": true,
+      "frames": 8
+     },
+     {
+      "arm_size": "wide",
+      "body_size": "tall",
+      "geometry": "geometry.mecha_knight.tall.wide",
+      "texture": "cubess.png",
+      "animated": true,
+      "frames": 8
+     },
+     {
+      "arm_size": "slim",
+      "body_size": "tall",
+      "geometry": "geometry.mecha_knight.tall.slim",
+      "texture": "cubess.png",
+      "animated": true,
+      "frames": 8
+     },
+     {
+      "arm_size": "wide",
+      "body_size": "small",
+      "geometry": "geometry.mecha_knight.small.wide",
+      "texture": "cubess.png",
+      "animated": true,
+      "frames": 8
+     },
+     {
+      "arm_size": "slim",
+      "body_size": "small",
+      "geometry": "geometry.mecha_knight.small.slim",
+      "texture": "cubess.png",
+      "animated": true,
+      "frames": 8
+     },
+     {
+      "arm_size": "wide",
+      "body_size": "smaller",
+      "geometry": "geometry.mecha_knight.smaller.wide",
+      "texture": "cubess.png",
+      "animated": true,
+      "frames": 8
+     },
+     {
+      "arm_size": "slim",
+      "body_size": "smaller",
+      "geometry": "geometry.mecha_knight.smaller.slim",
+      "texture": "cubess.png",
+      "animated": true,
+      "frames": 8
+     }
+    ]
+   }
+  },
+  "pieceType": "persona_hood",
+  "bodySizes": [
+   "medium",
+   "medium",
+   "tall",
+   "tall",
+   "small",
+   "small",
+   "smaller",
+   "smaller"
+  ],
+  "animatedTexture": true,
+  "textureFrames": 8,
+  "gifFacts": {
+   "frames": 82,
+   "uniqueFrames": 82,
+   "frameDurationsMs": [
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80
+   ],
+   "totalDurationMs": 6200,
+   "loop": 0,
+   "size": [
+    513,
+    640
+   ]
+  }
+ },
+ {
+  "folder": "Mermaid Tail",
+  "cosmeticName": "Mermaid Tail",
+  "zip": "Mermaid Tail (persona).zip",
+  "gif": "SmartSelect_20261128_192440.gif",
+  "status": "OK",
+  "zipFacts": {
+   "files": [
+    "mermaid_tail.geometry.json",
+    "mermaid_tail.meta.json",
+    "manifest.json",
+    "body.png",
+    "texture.png",
+    "texts/en_US.lang",
+    "texts/languages.json"
+   ],
+   "geometryVariants": [
+    {
+     "id": "geometry.mermaid_tail.medium",
+     "bones": [
+      "belt"
+     ],
+     "cubeCount": 3
+    },
+    {
+     "id": "geometry.mermaid_tail.tall",
+     "bones": [
+      "belt"
+     ],
+     "cubeCount": 3
+    },
+    {
+     "id": "geometry.mermaid_tail.small",
+     "bones": [
+      "belt"
+     ],
+     "cubeCount": 3
+    },
+    {
+     "id": "geometry.mermaid_tail.smaller",
+     "bones": [
+      "belt"
+     ],
+     "cubeCount": 3
+    }
+   ],
+   "textures": [
+    {
+     "file": "body.png",
+     "size": [
+      128,
+      128
+     ]
+    },
+    {
+     "file": "texture.png",
+     "size": [
+      128,
+      1024
+     ]
+    }
+   ],
+   "animations": [],
+   "meta": {
+    "piece_id": "2fd349fa-b161-3b35-8965-edba602a0326",
+    "piece_name": "mermaid_tail",
+    "piece_type": "persona_back",
+    "texture_sources": [
+     {
+      "texture": "body.png"
+     }
+    ],
+    "geometry_sources": [
+     {
+      "body_size": "medium",
+      "geometry": "geometry.mermaid_tail.medium",
+      "texture": "texture.png",
+      "animated": true,
+      "frames": 8
+     },
+     {
+      "body_size": "tall",
+      "geometry": "geometry.mermaid_tail.tall",
+      "texture": "texture.png",
+      "animated": true,
+      "frames": 8
+     },
+     {
+      "body_size": "small",
+      "geometry": "geometry.mermaid_tail.small",
+      "texture": "texture.png",
+      "animated": true,
+      "frames": 8
+     },
+     {
+      "body_size": "smaller",
+      "geometry": "geometry.mermaid_tail.smaller",
+      "texture": "texture.png",
+      "animated": true,
+      "frames": 8
+     }
+    ]
+   }
+  },
+  "pieceType": "persona_back",
+  "bodySizes": [
+   "medium",
+   "tall",
+   "small",
+   "smaller"
+  ],
+  "animatedTexture": true,
+  "textureFrames": 8,
+  "gifFacts": {
+   "frames": 78,
+   "uniqueFrames": 78,
+   "frameDurationsMs": [
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70
+   ],
+   "totalDurationMs": 6100,
+   "loop": 0,
+   "size": [
+    487,
+    640
+   ]
+  }
+ },
+ {
+  "folder": "Mirror of Secrets",
+  "cosmeticName": "Mirror of Secrets",
+  "zip": "Mirror of Secrets (persona).zip",
+  "gif": "SmartSelect_20261128_192817.gif",
+  "status": "OK",
+  "zipFacts": {
+   "files": [
+    "mirror_of_secrets.geometry.json",
+    "mirror_of_secrets.meta.json",
+    "manifest.json",
+    "texture.png",
+    "texts/en_US.lang",
+    "texts/languages.json"
+   ],
+   "geometryVariants": [
+    {
+     "id": "geometry.mirror_of_secrets.medium",
+     "bones": [
+      "bodyArmor"
+     ],
+     "cubeCount": 6
+    },
+    {
+     "id": "geometry.mirror_of_secrets.tall",
+     "bones": [
+      "bodyArmor"
+     ],
+     "cubeCount": 6
+    },
+    {
+     "id": "geometry.mirror_of_secrets.small",
+     "bones": [
+      "bodyArmor"
+     ],
+     "cubeCount": 6
+    },
+    {
+     "id": "geometry.mirror_of_secrets.smaller",
+     "bones": [
+      "bodyArmor"
+     ],
+     "cubeCount": 6
+    }
+   ],
+   "textures": [
+    {
+     "file": "texture.png",
+     "size": [
+      32,
+      512
+     ]
+    }
+   ],
+   "animations": [],
+   "meta": {
+    "piece_id": "22f83cd4-6107-50e1-c54f-73fb284ff3f2",
+    "piece_name": "mirror_of_secrets",
+    "piece_type": "persona_back",
+    "geometry_sources": [
+     {
+      "body_size": "medium",
+      "geometry": "geometry.mirror_of_secrets.medium",
+      "texture": "texture.png",
+      "animated": true,
+      "frames": 16
+     },
+     {
+      "body_size": "tall",
+      "geometry": "geometry.mirror_of_secrets.tall",
+      "texture": "texture.png",
+      "animated": true,
+      "frames": 16
+     },
+     {
+      "body_size": "small",
+      "geometry": "geometry.mirror_of_secrets.small",
+      "texture": "texture.png",
+      "animated": true,
+      "frames": 16
+     },
+     {
+      "body_size": "smaller",
+      "geometry": "geometry.mirror_of_secrets.smaller",
+      "texture": "texture.png",
+      "animated": true,
+      "frames": 16
+     }
+    ]
+   }
+  },
+  "pieceType": "persona_back",
+  "bodySizes": [
+   "medium",
+   "tall",
+   "small",
+   "smaller"
+  ],
+  "animatedTexture": true,
+  "textureFrames": 16,
+  "gifFacts": {
+   "frames": 49,
+   "uniqueFrames": 16,
+   "frameDurationsMs": [
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70
+   ],
+   "totalDurationMs": 3430,
+   "loop": 0,
+   "size": [
+    317,
+    640
+   ]
+  }
+ },
+ {
+  "folder": "OG Green",
+  "cosmeticName": "OG Green",
+  "zip": "OG Green (persona).zip",
+  "gif": "SmartSelect_20261128_191005.gif",
+  "status": "OK",
+  "zipFacts": {
+   "files": [
+    "xbox_base.meta.json",
+    "manifest.json",
+    "skin_xbox_head.png",
+    "skin_xbox_body.png",
+    "texts/en_US.lang",
+    "texts/languages.json"
+   ],
+   "geometryVariants": [],
+   "textures": [
+    {
+     "file": "skin_xbox_head.png",
+     "size": [
+      32,
+      32
+     ]
+    },
+    {
+     "file": "skin_xbox_body.png",
+     "size": [
+      128,
+      128
+     ]
+    }
+   ],
+   "animations": [],
+   "meta": {
+    "piece_id": "5ceed121-19b3-a024-09bd-90310cceff02",
+    "piece_name": "xbox_base",
+    "piece_type": "persona_skin",
+    "tint_base_color": {
+     "r_color": "#FF7F4A"
+    },
+    "texture_sources": [
+     {
+      "texture": "skin_xbox_head.png",
+      "use_face_uv": true
+     },
+     {
+      "texture": "skin_xbox_body.png"
+     }
+    ]
+   }
+  },
+  "pieceType": "persona_skin",
+  "bodySizes": [],
+  "animatedTexture": false,
+  "textureFrames": null,
+  "gifFacts": {
+   "frames": 77,
+   "uniqueFrames": 77,
+   "frameDurationsMs": [
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    90,
+    90,
+    90,
+    90,
+    90
+   ],
+   "totalDurationMs": 5570,
+   "loop": 0,
+   "size": [
+    263,
+    640
+   ]
+  }
+ },
+ {
+  "folder": "Oni Swordsmen Outfit",
+  "cosmeticName": "Oni Swordsmen Outfit",
+  "zip": "Oni Swordsmen Outfit (persona).zip",
+  "gif": "SmartSelect_20261128_192724.gif",
+  "status": "OK",
+  "zipFacts": {
+   "files": [
+    "sq_oniswordsmenoutfit.meta.json",
+    "manifest.json",
+    "body.png",
+    "texts/en_US.lang",
+    "texts/languages.json"
+   ],
+   "geometryVariants": [],
+   "textures": [
+    {
+     "file": "body.png",
+     "size": [
+      128,
+      128
+     ]
+    }
+   ],
+   "animations": [],
+   "meta": {
+    "piece_id": "6b01af13-c043-e145-05a0-71aebdf9d042",
+    "piece_name": "sq_oniswordsmenoutfit",
+    "piece_type": "persona_outerwear",
+    "texture_sources": [
+     {
+      "texture": "body.png"
+     }
+    ]
+   }
+  },
+  "pieceType": "persona_outerwear",
+  "bodySizes": [],
+  "animatedTexture": false,
+  "textureFrames": null,
+  "gifFacts": {
+   "frames": 72,
+   "uniqueFrames": 72,
+   "frameDurationsMs": [
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70
+   ],
+   "totalDurationMs": 5360,
+   "loop": 0,
+   "size": [
+    491,
+    640
+   ]
+  }
+ },
+ {
+  "folder": "Piercing Aura",
+  "cosmeticName": "Piercing Aura",
+  "zip": "Piercing Aura (persona).zip",
+  "gif": "SmartSelect_20261128_191255.gif",
+  "status": "OK",
+  "zipFacts": {
+   "files": [
+    "sq_piercingaura.geometry.json",
+    "sq_piercingaura.meta.json",
+    "manifest.json",
+    "head-sheet.png",
+    "texture-sheet.png",
+    "texts/en_US.lang",
+    "texts/languages.json"
+   ],
+   "geometryVariants": [
+    {
+     "id": "geometry.sq_piercingaura.medium",
+     "bones": [
+      "head",
+      "helmet"
+     ],
+     "cubeCount": 38
+    },
+    {
+     "id": "geometry.sq_piercingaura.tall",
+     "bones": [
+      "head",
+      "helmet"
+     ],
+     "cubeCount": 38
+    },
+    {
+     "id": "geometry.sq_piercingaura.small",
+     "bones": [
+      "head",
+      "helmet"
+     ],
+     "cubeCount": 38
+    },
+    {
+     "id": "geometry.sq_piercingaura.smaller",
+     "bones": [
+      "head",
+      "helmet"
+     ],
+     "cubeCount": 38
+    }
+   ],
+   "textures": [
+    {
+     "file": "head-sheet.png",
+     "size": [
+      32,
+      512
+     ]
+    },
+    {
+     "file": "texture-sheet.png",
+     "size": [
+      128,
+      2048
+     ]
+    }
+   ],
+   "animations": [],
+   "meta": {
+    "piece_id": "6a5a5f23-3620-5fea-66bf-97481e7f082d",
+    "piece_name": "sq_piercingaura",
+    "piece_type": "persona_face_accessory",
+    "texture_sources": [
+     {
+      "texture": "head-sheet.png",
+      "use_face_uv": true,
+      "animated": true,
+      "frames": 16
+     }
+    ],
+    "geometry_sources": [
+     {
+      "body_size": "medium",
+      "geometry": "geometry.sq_piercingaura.medium",
+      "texture": "texture-sheet.png",
+      "animated": true,
+      "frames": 16
+     },
+     {
+      "body_size": "tall",
+      "geometry": "geometry.sq_piercingaura.tall",
+      "texture": "texture-sheet.png",
+      "animated": true,
+      "frames": 16
+     },
+     {
+      "body_size": "small",
+      "geometry": "geometry.sq_piercingaura.small",
+      "texture": "texture-sheet.png",
+      "animated": true,
+      "frames": 16
+     },
+     {
+      "body_size": "smaller",
+      "geometry": "geometry.sq_piercingaura.smaller",
+      "texture": "texture-sheet.png",
+      "animated": true,
+      "frames": 16
+     }
+    ]
+   }
+  },
+  "pieceType": "persona_face_accessory",
+  "bodySizes": [
+   "medium",
+   "tall",
+   "small",
+   "smaller"
+  ],
+  "animatedTexture": true,
+  "textureFrames": 16,
+  "gifFacts": {
+   "frames": 80,
+   "uniqueFrames": 80,
+   "frameDurationsMs": [
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70
+   ],
+   "totalDurationMs": 5840,
+   "loop": 0,
+   "size": [
+    403,
+    640
+   ]
+  }
+ },
+ {
+  "folder": "Plague Doctor Coat",
+  "cosmeticName": "Plague Doctor Coat",
+  "zip": "Plague Doctor Coat (persona).zip",
+  "gif": "SmartSelect_20261128_192414.gif",
+  "status": "OK",
+  "zipFacts": {
+   "files": [
+    "texture_plague_doctor_c.geometry.json",
+    "texture_plague_doctor_c.meta.json",
+    "manifest.json",
+    "head_plague_doctor_c.png",
+    "body_plague_doctor_c.png",
+    "texture_plague_doctor_c.png",
+    "texts/en_US.lang",
+    "texts/languages.json"
+   ],
+   "geometryVariants": [
+    {
+     "id": "geometry.texture_plague_doctor_c.medium.wide",
+     "bones": [
+      "head"
+     ],
+     "cubeCount": 4
+    },
+    {
+     "id": "geometry.texture_plague_doctor_c.medium.slim",
+     "bones": [
+      "head"
+     ],
+     "cubeCount": 4
+    },
+    {
+     "id": "geometry.texture_plague_doctor_c.tall.wide",
+     "bones": [
+      "head"
+     ],
+     "cubeCount": 4
+    },
+    {
+     "id": "geometry.texture_plague_doctor_c.tall.slim",
+     "bones": [
+      "head"
+     ],
+     "cubeCount": 4
+    },
+    {
+     "id": "geometry.texture_plague_doctor_c.small.wide",
+     "bones": [
+      "head"
+     ],
+     "cubeCount": 4
+    },
+    {
+     "id": "geometry.texture_plague_doctor_c.small.slim",
+     "bones": [
+      "head"
+     ],
+     "cubeCount": 4
+    },
+    {
+     "id": "geometry.texture_plague_doctor_c.smaller.wide",
+     "bones": [
+      "head"
+     ],
+     "cubeCount": 4
+    },
+    {
+     "id": "geometry.texture_plague_doctor_c.smaller.slim",
+     "bones": [
+      "head"
+     ],
+     "cubeCount": 4
+    }
+   ],
+   "textures": [
+    {
+     "file": "head_plague_doctor_c.png",
+     "size": [
+      32,
+      1024
+     ]
+    },
+    {
+     "file": "body_plague_doctor_c.png",
+     "size": [
+      128,
+      128
+     ]
+    },
+    {
+     "file": "texture_plague_doctor_c.png",
+     "size": [
+      32,
+      1024
+     ]
+    }
+   ],
+   "animations": [],
+   "meta": {
+    "piece_id": "cb9c4489-2c6d-c648-2a17-c81b3b2f7efe",
+    "piece_name": "texture_plague_doctor_c",
+    "piece_type": "persona_hood",
+    "texture_sources": [
+     {
+      "texture": "head_plague_doctor_c.png",
+      "use_face_uv": true,
+      "animated": true,
+      "frames": 32
+     },
+     {
+      "texture": "body_plague_doctor_c.png"
+     }
+    ],
+    "geometry_sources": [
+     {
+      "arm_size": "wide",
+      "body_size": "medium",
+      "geometry": "geometry.texture_plague_doctor_c.medium.wide",
+      "texture": "texture_plague_doctor_c.png",
+      "animated": true,
+      "frames": 32
+     },
+     {
+      "arm_size": "slim",
+      "body_size": "medium",
+      "geometry": "geometry.texture_plague_doctor_c.medium.slim",
+      "texture": "texture_plague_doctor_c.png",
+      "animated": true,
+      "frames": 32
+     },
+     {
+      "arm_size": "wide",
+      "body_size": "tall",
+      "geometry": "geometry.texture_plague_doctor_c.tall.wide",
+      "texture": "texture_plague_doctor_c.png",
+      "animated": true,
+      "frames": 32
+     },
+     {
+      "arm_size": "slim",
+      "body_size": "tall",
+      "geometry": "geometry.texture_plague_doctor_c.tall.slim",
+      "texture": "texture_plague_doctor_c.png",
+      "animated": true,
+      "frames": 32
+     },
+     {
+      "arm_size": "wide",
+      "body_size": "small",
+      "geometry": "geometry.texture_plague_doctor_c.small.wide",
+      "texture": "texture_plague_doctor_c.png",
+      "animated": true,
+      "frames": 32
+     },
+     {
+      "arm_size": "slim",
+      "body_size": "small",
+      "geometry": "geometry.texture_plague_doctor_c.small.slim",
+      "texture": "texture_plague_doctor_c.png",
+      "animated": true,
+      "frames": 32
+     },
+     {
+      "arm_size": "wide",
+      "body_size": "smaller",
+      "geometry": "geometry.texture_plague_doctor_c.smaller.wide",
+      "texture": "texture_plague_doctor_c.png",
+      "animated": true,
+      "frames": 32
+     },
+     {
+      "arm_size": "slim",
+      "body_size": "smaller",
+      "geometry": "geometry.texture_plague_doctor_c.smaller.slim",
+      "texture": "texture_plague_doctor_c.png",
+      "animated": true,
+      "frames": 32
+     }
+    ]
+   }
+  },
+  "pieceType": "persona_hood",
+  "bodySizes": [
+   "medium",
+   "medium",
+   "tall",
+   "tall",
+   "small",
+   "small",
+   "smaller",
+   "smaller"
+  ],
+  "animatedTexture": true,
+  "textureFrames": 32,
+  "gifFacts": {
+   "frames": 58,
+   "uniqueFrames": 58,
+   "frameDurationsMs": [
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    60,
+    60
+   ],
+   "totalDurationMs": 4600,
+   "loop": 0,
+   "size": [
+    491,
+    640
+   ]
+  }
+ },
+ {
+  "folder": "Pro RGB Creeper",
+  "cosmeticName": "Pro RGB Creeper",
+  "zip": "Pro RGB Creeper (persona).zip",
+  "gif": "SmartSelect_20261128_192757.gif",
+  "status": "OK",
+  "zipFacts": {
+   "files": [
+    "rgb_gamer_mob_head.geometry.json",
+    "rgb_gamer_mob_head.meta.json",
+    "manifest.json",
+    "texture.png",
+    "texts/en_US.lang",
+    "texts/languages.json"
+   ],
+   "geometryVariants": [
+    {
+     "id": "geometry.rgb_gamer_mob_head.medium",
+     "bones": [
+      "head",
+      "helmet"
+     ],
+     "cubeCount": 14
+    },
+    {
+     "id": "geometry.rgb_gamer_mob_head.tall",
+     "bones": [
+      "head",
+      "helmet"
+     ],
+     "cubeCount": 14
+    },
+    {
+     "id": "geometry.rgb_gamer_mob_head.small",
+     "bones": [
+      "head",
+      "helmet"
+     ],
+     "cubeCount": 14
+    },
+    {
+     "id": "geometry.rgb_gamer_mob_head.smaller",
+     "bones": [
+      "head",
+      "helmet"
+     ],
+     "cubeCount": 14
+    }
+   ],
+   "textures": [
+    {
+     "file": "texture.png",
+     "size": [
+      128,
+      1024
+     ]
+    }
+   ],
+   "animations": [],
+   "meta": {
+    "piece_id": "5fd59de7-2d4d-7664-2221-2546f8c46b42",
+    "piece_name": "rgb_gamer_mob_head",
+    "piece_type": "persona_head",
+    "geometry_sources": [
+     {
+      "body_size": "medium",
+      "geometry": "geometry.rgb_gamer_mob_head.medium",
+      "zone": [
+       "head",
+       "head_clothing"
+      ],
+      "texture": "texture.png",
+      "animated": true,
+      "frames": 8
+     },
+     {
+      "body_size": "tall",
+      "geometry": "geometry.rgb_gamer_mob_head.tall",
+      "zone": [
+       "head",
+       "head_clothing"
+      ],
+      "texture": "texture.png",
+      "animated": true,
+      "frames": 8
+     },
+     {
+      "body_size": "small",
+      "geometry": "geometry.rgb_gamer_mob_head.small",
+      "zone": [
+       "head",
+       "head_clothing"
+      ],
+      "texture": "texture.png",
+      "animated": true,
+      "frames": 8
+     },
+     {
+      "body_size": "smaller",
+      "geometry": "geometry.rgb_gamer_mob_head.smaller",
+      "zone": [
+       "head",
+       "head_clothing"
+      ],
+      "texture": "texture.png",
+      "animated": true,
+      "frames": 8
+     }
+    ]
+   }
+  },
+  "pieceType": "persona_head",
+  "bodySizes": [
+   "medium",
+   "tall",
+   "small",
+   "smaller"
+  ],
+  "animatedTexture": true,
+  "textureFrames": 8,
+  "gifFacts": {
+   "frames": 66,
+   "uniqueFrames": 66,
+   "frameDurationsMs": [
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    60,
+    60
+   ],
+   "totalDurationMs": 5160,
+   "loop": 0,
+   "size": [
+    468,
+    640
+   ]
+  }
+ },
+ {
+  "folder": "Puffy Pine Parka",
+  "cosmeticName": "Puffy Pine Parka",
+  "zip": "Puffy Pine Parka (persona).zip",
+  "gif": "SmartSelect_20261128_190915.gif",
+  "status": "OK",
+  "zipFacts": {
+   "files": [
+    "puffy_pine_parka.geometry.json",
+    "puffy_pine_parka.meta.json",
+    "manifest.json",
+    "puffy_pine_parka_head.png",
+    "puffy_pine_parka_body.png",
+    "puffy_pine_parka_geo.png",
+    "texts/en_US.lang",
+    "texts/languages.json"
+   ],
+   "geometryVariants": [
+    {
+     "id": "geometry.puffy_pine_parka.medium.wide",
+     "bones": [
+      "belt"
+     ],
+     "cubeCount": 1
+    },
+    {
+     "id": "geometry.puffy_pine_parka.medium.wide.head_top",
+     "bones": [
+      "helmet"
+     ],
+     "cubeCount": 2
+    },
+    {
+     "id": "geometry.puffy_pine_parka.medium.wide.body_front_upper",
+     "bones": [
+      "belt"
+     ],
+     "cubeCount": 1
+    },
+    {
+     "id": "geometry.puffy_pine_parka.medium.wide.right_arm_middle",
+     "bones": [
+      "rightArmArmor"
+     ],
+     "cubeCount": 2
+    },
+    {
+     "id": "geometry.puffy_pine_parka.medium.wide.left_arm_middle",
+     "bones": [
+      "leftArmArmor"
+     ],
+     "cubeCount": 2
+    },
+    {
+     "id": "geometry.puffy_pine_parka.medium.wide.right_leg_upper",
+     "bones": [
+      "belt"
+     ],
+     "cubeCount": 1
+    },
+    {
+     "id": "geometry.puffy_pine_parka.small.wide",
+     "bones": [
+      "belt"
+     ],
+     "cubeCount": 1
+    },
+    {
+     "id": "geometry.puffy_pine_parka.small.wide.head_top",
+     "bones": [
+      "helmet"
+     ],
+     "cubeCount": 2
+    },
+    {
+     "id": "geometry.puffy_pine_parka.small.wide.body_front_upper",
+     "bones": [
+      "belt"
+     ],
+     "cubeCount": 1
+    },
+    {
+     "id": "geometry.puffy_pine_parka.small.wide.right_arm_middle",
+     "bones": [
+      "rightArmArmor"
+     ],
+     "cubeCount": 2
+    },
+    {
+     "id": "geometry.puffy_pine_parka.small.wide.left_arm_middle",
+     "bones": [
+      "leftArmArmor"
+     ],
+     "cubeCount": 2
+    },
+    {
+     "id": "geometry.puffy_pine_parka.small.wide.right_leg_upper",
+     "bones": [
+      "belt"
+     ],
+     "cubeCount": 1
+    },
+    {
+     "id": "geometry.puffy_pine_parka.smaller.wide",
+     "bones": [
+      "belt"
+     ],
+     "cubeCount": 1
+    },
+    {
+     "id": "geometry.puffy_pine_parka.smaller.wide.head_top",
+     "bones": [
+      "helmet"
+     ],
+     "cubeCount": 2
+    },
+    {
+     "id": "geometry.puffy_pine_parka.smaller.wide.body_front_upper",
+     "bones": [
+      "belt"
+     ],
+     "cubeCount": 1
+    },
+    {
+     "id": "geometry.puffy_pine_parka.smaller.wide.right_arm_middle",
+     "bones": [
+      "rightArmArmor"
+     ],
+     "cubeCount": 2
+    },
+    {
+     "id": "geometry.puffy_pine_parka.smaller.wide.left_arm_middle",
+     "bones": [
+      "leftArmArmor"
+     ],
+     "cubeCount": 2
+    },
+    {
+     "id": "geometry.puffy_pine_parka.smaller.wide.right_leg_upper",
+     "bones": [
+      "belt"
+     ],
+     "cubeCount": 1
+    },
+    {
+     "id": "geometry.puffy_pine_parka.tall.wide",
+     "bones": [
+      "belt"
+     ],
+     "cubeCount": 1
+    },
+    {
+     "id": "geometry.puffy_pine_parka.tall.wide.head_top",
+     "bones": [
+      "helmet"
+     ],
+     "cubeCount": 2
+    },
+    {
+     "id": "geometry.puffy_pine_parka.tall.wide.body_front_upper",
+     "bones": [
+      "belt"
+     ],
+     "cubeCount": 1
+    },
+    {
+     "id": "geometry.puffy_pine_parka.tall.wide.right_arm_middle",
+     "bones": [
+      "rightArmArmor"
+     ],
+     "cubeCount": 2
+    },
+    {
+     "id": "geometry.puffy_pine_parka.tall.wide.left_arm_middle",
+     "bones": [
+      "leftArmArmor"
+     ],
+     "cubeCount": 2
+    },
+    {
+     "id": "geometry.puffy_pine_parka.tall.wide.right_leg_upper",
+     "bones": [
+      "belt"
+     ],
+     "cubeCount": 1
+    },
+    {
+     "id": "geometry.puffy_pine_parka.medium.slim",
+     "bones": [
+      "belt"
+     ],
+     "cubeCount": 1
+    },
+    {
+     "id": "geometry.puffy_pine_parka.medium.slim.head_top",
+     "bones": [
+      "helmet"
+     ],
+     "cubeCount": 2
+    },
+    {
+     "id": "geometry.puffy_pine_parka.medium.slim.body_front_upper",
+     "bones": [
+      "belt"
+     ],
+     "cubeCount": 1
+    },
+    {
+     "id": "geometry.puffy_pine_parka.medium.slim.right_arm_middle",
+     "bones": [
+      "rightArmArmor"
+     ],
+     "cubeCount": 2
+    },
+    {
+     "id": "geometry.puffy_pine_parka.medium.slim.left_arm_middle",
+     "bones": [
+      "leftArmArmor"
+     ],
+     "cubeCount": 2
+    },
+    {
+     "id": "geometry.puffy_pine_parka.medium.slim.right_leg_upper",
+     "bones": [
+      "belt"
+     ],
+     "cubeCount": 1
+    },
+    {
+     "id": "geometry.puffy_pine_parka.small.slim",
+     "bones": [
+      "belt"
+     ],
+     "cubeCount": 1
+    },
+    {
+     "id": "geometry.puffy_pine_parka.small.slim.head_top",
+     "bones": [
+      "helmet"
+     ],
+     "cubeCount": 2
+    },
+    {
+     "id": "geometry.puffy_pine_parka.small.slim.body_front_upper",
+     "bones": [
+      "belt"
+     ],
+     "cubeCount": 1
+    },
+    {
+     "id": "geometry.puffy_pine_parka.small.slim.right_arm_middle",
+     "bones": [
+      "rightArmArmor"
+     ],
+     "cubeCount": 2
+    },
+    {
+     "id": "geometry.puffy_pine_parka.small.slim.left_arm_middle",
+     "bones": [
+      "leftArmArmor"
+     ],
+     "cubeCount": 2
+    },
+    {
+     "id": "geometry.puffy_pine_parka.small.slim.right_leg_upper",
+     "bones": [
+      "belt"
+     ],
+     "cubeCount": 1
+    },
+    {
+     "id": "geometry.puffy_pine_parka.smaller.slim",
+     "bones": [
+      "belt"
+     ],
+     "cubeCount": 1
+    },
+    {
+     "id": "geometry.puffy_pine_parka.smaller.slim.head_top",
+     "bones": [
+      "helmet"
+     ],
+     "cubeCount": 2
+    },
+    {
+     "id": "geometry.puffy_pine_parka.smaller.slim.body_front_upper",
+     "bones": [
+      "belt"
+     ],
+     "cubeCount": 1
+    },
+    {
+     "id": "geometry.puffy_pine_parka.smaller.slim.right_arm_middle",
+     "bones": [
+      "rightArmArmor"
+     ],
+     "cubeCount": 2
+    },
+    {
+     "id": "geometry.puffy_pine_parka.smaller.slim.left_arm_middle",
+     "bones": [
+      "leftArmArmor"
+     ],
+     "cubeCount": 2
+    },
+    {
+     "id": "geometry.puffy_pine_parka.smaller.slim.right_leg_upper",
+     "bones": [
+      "belt"
+     ],
+     "cubeCount": 1
+    },
+    {
+     "id": "geometry.puffy_pine_parka.tall.slim",
+     "bones": [
+      "belt"
+     ],
+     "cubeCount": 1
+    },
+    {
+     "id": "geometry.puffy_pine_parka.tall.slim.head_top",
+     "bones": [
+      "helmet"
+     ],
+     "cubeCount": 2
+    },
+    {
+     "id": "geometry.puffy_pine_parka.tall.slim.body_front_upper",
+     "bones": [
+      "belt"
+     ],
+     "cubeCount": 1
+    },
+    {
+     "id": "geometry.puffy_pine_parka.tall.slim.right_arm_middle",
+     "bones": [
+      "rightArmArmor"
+     ],
+     "cubeCount": 2
+    },
+    {
+     "id": "geometry.puffy_pine_parka.tall.slim.left_arm_middle",
+     "bones": [
+      "leftArmArmor"
+     ],
+     "cubeCount": 2
+    },
+    {
+     "id": "geometry.puffy_pine_parka.tall.slim.right_leg_upper",
+     "bones": [
+      "belt"
+     ],
+     "cubeCount": 1
+    }
+   ],
+   "textures": [
+    {
+     "file": "puffy_pine_parka_head.png",
+     "size": [
+      32,
+      32
+     ]
+    },
+    {
+     "file": "puffy_pine_parka_body.png",
+     "size": [
+      128,
+      128
+     ]
+    },
+    {
+     "file": "puffy_pine_parka_geo.png",
+     "size": [
+      64,
+      64
+     ]
+    }
+   ],
+   "animations": [],
+   "meta": {
+    "piece_id": "21ab0447-fd5b-cf71-56fe-644842b78c5c",
+    "piece_name": "puffy_pine_parka",
+    "piece_type": "persona_hood",
+    "zone": [
+     "body_front_lower",
+     "body_back_upper",
+     "body_back_lower",
+     "left_leg_upper",
+     "right_arm_upper",
+     "left_arm_upper"
+    ],
+    "texture_sources": [
+     {
+      "texture": "puffy_pine_parka_head.png",
+      "use_face_uv": true
+     },
+     {
+      "texture": "puffy_pine_parka_body.png"
+     }
+    ],
+    "geometry_sources": [
+     {
+      "arm_size": "wide",
+      "body_size": "medium",
+      "geometry": "geometry.puffy_pine_parka.medium.wide",
+      "texture": "puffy_pine_parka_geo.png"
+     },
+     {
+      "arm_size": "wide",
+      "body_size": "medium",
+      "geometry": "geometry.puffy_pine_parka.medium.wide.head_top",
+      "zone": [
+       "head_top"
+      ],
+      "texture": "puffy_pine_parka_geo.png"
+     },
+     {
+      "arm_size": "wide",
+      "body_size": "medium",
+      "geometry": "geometry.puffy_pine_parka.medium.wide.body_front_upper",
+      "zone": [
+       "body_front_upper"
+      ],
+      "texture": "puffy_pine_parka_geo.png"
+     },
+     {
+      "arm_size": "wide",
+      "body_size": "medium",
+      "geometry": "geometry.puffy_pine_parka.medium.wide.right_arm_middle",
+      "zone": [
+       "right_arm_middle"
+      ],
+      "texture": "puffy_pine_parka_geo.png"
+     },
+     {
+      "arm_size": "wide",
+      "body_size": "medium",
+      "geometry": "geometry.puffy_pine_parka.medium.wide.left_arm_middle",
+      "zone": [
+       "left_arm_middle"
+      ],
+      "texture": "puffy_pine_parka_geo.png"
+     },
+     {
+      "arm_size": "wide",
+      "body_size": "medium",
+      "geometry": "geometry.puffy_pine_parka.medium.wide.right_leg_upper",
+      "zone": [
+       "right_leg_upper"
+      ],
+      "texture": "puffy_pine_parka_geo.png"
+     },
+     {
+      "arm_size": "wide",
+      "body_size": "small",
+      "geometry": "geometry.puffy_pine_parka.small.wide",
+      "texture": "puffy_pine_parka_geo.png"
+     },
+     {
+      "arm_size": "wide",
+      "body_size": "small",
+      "geometry": "geometry.puffy_pine_parka.small.wide.head_top",
+      "zone": [
+       "head_top"
+      ],
+      "texture": "puffy_pine_parka_geo.png"
+     },
+     {
+      "arm_size": "wide",
+      "body_size": "small",
+      "geometry": "geometry.puffy_pine_parka.small.wide.body_front_upper",
+      "zone": [
+       "body_front_upper"
+      ],
+      "texture": "puffy_pine_parka_geo.png"
+     },
+     {
+      "arm_size": "wide",
+      "body_size": "small",
+      "geometry": "geometry.puffy_pine_parka.small.wide.right_arm_middle",
+      "zone": [
+       "right_arm_middle"
+      ],
+      "texture": "puffy_pine_parka_geo.png"
+     },
+     {
+      "arm_size": "wide",
+      "body_size": "small",
+      "geometry": "geometry.puffy_pine_parka.small.wide.left_arm_middle",
+      "zone": [
+       "left_arm_middle"
+      ],
+      "texture": "puffy_pine_parka_geo.png"
+     },
+     {
+      "arm_size": "wide",
+      "body_size": "small",
+      "geometry": "geometry.puffy_pine_parka.small.wide.right_leg_upper",
+      "zone": [
+       "right_leg_upper"
+      ],
+      "texture": "puffy_pine_parka_geo.png"
+     },
+     {
+      "arm_size": "wide",
+      "body_size": "smaller",
+      "geometry": "geometry.puffy_pine_parka.smaller.wide",
+      "texture": "puffy_pine_parka_geo.png"
+     },
+     {
+      "arm_size": "wide",
+      "body_size": "smaller",
+      "geometry": "geometry.puffy_pine_parka.smaller.wide.head_top",
+      "zone": [
+       "head_top"
+      ],
+      "texture": "puffy_pine_parka_geo.png"
+     },
+     {
+      "arm_size": "wide",
+      "body_size": "smaller",
+      "geometry": "geometry.puffy_pine_parka.smaller.wide.body_front_upper",
+      "zone": [
+       "body_front_upper"
+      ],
+      "texture": "puffy_pine_parka_geo.png"
+     },
+     {
+      "arm_size": "wide",
+      "body_size": "smaller",
+      "geometry": "geometry.puffy_pine_parka.smaller.wide.right_arm_middle",
+      "zone": [
+       "right_arm_middle"
+      ],
+      "texture": "puffy_pine_parka_geo.png"
+     },
+     {
+      "arm_size": "wide",
+      "body_size": "smaller",
+      "geometry": "geometry.puffy_pine_parka.smaller.wide.left_arm_middle",
+      "zone": [
+       "left_arm_middle"
+      ],
+      "texture": "puffy_pine_parka_geo.png"
+     },
+     {
+      "arm_size": "wide",
+      "body_size": "smaller",
+      "geometry": "geometry.puffy_pine_parka.smaller.wide.right_leg_upper",
+      "zone": [
+       "right_leg_upper"
+      ],
+      "texture": "puffy_pine_parka_geo.png"
+     },
+     {
+      "arm_size": "wide",
+      "body_size": "tall",
+      "geometry": "geometry.puffy_pine_parka.tall.wide",
+      "texture": "puffy_pine_parka_geo.png"
+     },
+     {
+      "arm_size": "wide",
+      "body_size": "tall",
+      "geometry": "geometry.puffy_pine_parka.tall.wide.head_top",
+      "zone": [
+       "head_top"
+      ],
+      "texture": "puffy_pine_parka_geo.png"
+     },
+     {
+      "arm_size": "wide",
+      "body_size": "tall",
+      "geometry": "geometry.puffy_pine_parka.tall.wide.body_front_upper",
+      "zone": [
+       "body_front_upper"
+      ],
+      "texture": "puffy_pine_parka_geo.png"
+     },
+     {
+      "arm_size": "wide",
+      "body_size": "tall",
+      "geometry": "geometry.puffy_pine_parka.tall.wide.right_arm_middle",
+      "zone": [
+       "right_arm_middle"
+      ],
+      "texture": "puffy_pine_parka_geo.png"
+     },
+     {
+      "arm_size": "wide",
+      "body_size": "tall",
+      "geometry": "geometry.puffy_pine_parka.tall.wide.left_arm_middle",
+      "zone": [
+       "left_arm_middle"
+      ],
+      "texture": "puffy_pine_parka_geo.png"
+     },
+     {
+      "arm_size": "wide",
+      "body_size": "tall",
+      "geometry": "geometry.puffy_pine_parka.tall.wide.right_leg_upper",
+      "zone": [
+       "right_leg_upper"
+      ],
+      "texture": "puffy_pine_parka_geo.png"
+     },
+     {
+      "arm_size": "slim",
+      "body_size": "medium",
+      "geometry": "geometry.puffy_pine_parka.medium.slim",
+      "texture": "puffy_pine_parka_geo.png"
+     },
+     {
+      "arm_size": "slim",
+      "body_size": "medium",
+      "geometry": "geometry.puffy_pine_parka.medium.slim.head_top",
+      "zone": [
+       "head_top"
+      ],
+      "texture": "puffy_pine_parka_geo.png"
+     },
+     {
+      "arm_size": "slim",
+      "body_size": "medium",
+      "geometry": "geometry.puffy_pine_parka.medium.slim.body_front_upper",
+      "zone": [
+       "body_front_upper"
+      ],
+      "texture": "puffy_pine_parka_geo.png"
+     },
+     {
+      "arm_size": "slim",
+      "body_size": "medium",
+      "geometry": "geometry.puffy_pine_parka.medium.slim.right_arm_middle",
+      "zone": [
+       "right_arm_middle"
+      ],
+      "texture": "puffy_pine_parka_geo.png"
+     },
+     {
+      "arm_size": "slim",
+      "body_size": "medium",
+      "geometry": "geometry.puffy_pine_parka.medium.slim.left_arm_middle",
+      "zone": [
+       "left_arm_middle"
+      ],
+      "texture": "puffy_pine_parka_geo.png"
+     },
+     {
+      "arm_size": "slim",
+      "body_size": "medium",
+      "geometry": "geometry.puffy_pine_parka.medium.slim.right_leg_upper",
+      "zone": [
+       "right_leg_upper"
+      ],
+      "texture": "puffy_pine_parka_geo.png"
+     },
+     {
+      "arm_size": "slim",
+      "body_size": "small",
+      "geometry": "geometry.puffy_pine_parka.small.slim",
+      "texture": "puffy_pine_parka_geo.png"
+     },
+     {
+      "arm_size": "slim",
+      "body_size": "small",
+      "geometry": "geometry.puffy_pine_parka.small.slim.head_top",
+      "zone": [
+       "head_top"
+      ],
+      "texture": "puffy_pine_parka_geo.png"
+     },
+     {
+      "arm_size": "slim",
+      "body_size": "small",
+      "geometry": "geometry.puffy_pine_parka.small.slim.body_front_upper",
+      "zone": [
+       "body_front_upper"
+      ],
+      "texture": "puffy_pine_parka_geo.png"
+     },
+     {
+      "arm_size": "slim",
+      "body_size": "small",
+      "geometry": "geometry.puffy_pine_parka.small.slim.right_arm_middle",
+      "zone": [
+       "right_arm_middle"
+      ],
+      "texture": "puffy_pine_parka_geo.png"
+     },
+     {
+      "arm_size": "slim",
+      "body_size": "small",
+      "geometry": "geometry.puffy_pine_parka.small.slim.left_arm_middle",
+      "zone": [
+       "left_arm_middle"
+      ],
+      "texture": "puffy_pine_parka_geo.png"
+     },
+     {
+      "arm_size": "slim",
+      "body_size": "small",
+      "geometry": "geometry.puffy_pine_parka.small.slim.right_leg_upper",
+      "zone": [
+       "right_leg_upper"
+      ],
+      "texture": "puffy_pine_parka_geo.png"
+     },
+     {
+      "arm_size": "slim",
+      "body_size": "smaller",
+      "geometry": "geometry.puffy_pine_parka.smaller.slim",
+      "texture": "puffy_pine_parka_geo.png"
+     },
+     {
+      "arm_size": "slim",
+      "body_size": "smaller",
+      "geometry": "geometry.puffy_pine_parka.smaller.slim.head_top",
+      "zone": [
+       "head_top"
+      ],
+      "texture": "puffy_pine_parka_geo.png"
+     },
+     {
+      "arm_size": "slim",
+      "body_size": "smaller",
+      "geometry": "geometry.puffy_pine_parka.smaller.slim.body_front_upper",
+      "zone": [
+       "body_front_upper"
+      ],
+      "texture": "puffy_pine_parka_geo.png"
+     },
+     {
+      "arm_size": "slim",
+      "body_size": "smaller",
+      "geometry": "geometry.puffy_pine_parka.smaller.slim.right_arm_middle",
+      "zone": [
+       "right_arm_middle"
+      ],
+      "texture": "puffy_pine_parka_geo.png"
+     },
+     {
+      "arm_size": "slim",
+      "body_size": "smaller",
+      "geometry": "geometry.puffy_pine_parka.smaller.slim.left_arm_middle",
+      "zone": [
+       "left_arm_middle"
+      ],
+      "texture": "puffy_pine_parka_geo.png"
+     },
+     {
+      "arm_size": "slim",
+      "body_size": "smaller",
+      "geometry": "geometry.puffy_pine_parka.smaller.slim.right_leg_upper",
+      "zone": [
+       "right_leg_upper"
+      ],
+      "texture": "puffy_pine_parka_geo.png"
+     },
+     {
+      "arm_size": "slim",
+      "body_size": "tall",
+      "geometry": "geometry.puffy_pine_parka.tall.slim",
+      "texture": "puffy_pine_parka_geo.png"
+     },
+     {
+      "arm_size": "slim",
+      "body_size": "tall",
+      "geometry": "geometry.puffy_pine_parka.tall.slim.head_top",
+      "zone": [
+       "head_top"
+      ],
+      "texture": "puffy_pine_parka_geo.png"
+     },
+     {
+      "arm_size": "slim",
+      "body_size": "tall",
+      "geometry": "geometry.puffy_pine_parka.tall.slim.body_front_upper",
+      "zone": [
+       "body_front_upper"
+      ],
+      "texture": "puffy_pine_parka_geo.png"
+     },
+     {
+      "arm_size": "slim",
+      "body_size": "tall",
+      "geometry": "geometry.puffy_pine_parka.tall.slim.right_arm_middle",
+      "zone": [
+       "right_arm_middle"
+      ],
+      "texture": "puffy_pine_parka_geo.png"
+     },
+     {
+      "arm_size": "slim",
+      "body_size": "tall",
+      "geometry": "geometry.puffy_pine_parka.tall.slim.left_arm_middle",
+      "zone": [
+       "left_arm_middle"
+      ],
+      "texture": "puffy_pine_parka_geo.png"
+     },
+     {
+      "arm_size": "slim",
+      "body_size": "tall",
+      "geometry": "geometry.puffy_pine_parka.tall.slim.right_leg_upper",
+      "zone": [
+       "right_leg_upper"
+      ],
+      "texture": "puffy_pine_parka_geo.png"
+     }
+    ]
+   }
+  },
+  "pieceType": "persona_hood",
+  "bodySizes": [
+   "medium",
+   "medium",
+   "medium",
+   "medium",
+   "medium",
+   "medium",
+   "small",
+   "small",
+   "small",
+   "small",
+   "small",
+   "small",
+   "smaller",
+   "smaller",
+   "smaller",
+   "smaller",
+   "smaller",
+   "smaller",
+   "tall",
+   "tall",
+   "tall",
+   "tall",
+   "tall",
+   "tall",
+   "medium",
+   "medium",
+   "medium",
+   "medium",
+   "medium",
+   "medium",
+   "small",
+   "small",
+   "small",
+   "small",
+   "small",
+   "small",
+   "smaller",
+   "smaller",
+   "smaller",
+   "smaller",
+   "smaller",
+   "smaller",
+   "tall",
+   "tall",
+   "tall",
+   "tall",
+   "tall",
+   "tall"
+  ],
+  "animatedTexture": false,
+  "textureFrames": null,
+  "gifFacts": {
+   "frames": 74,
+   "uniqueFrames": 74,
+   "frameDurationsMs": [
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    60,
+    60
+   ],
+   "totalDurationMs": 5720,
+   "loop": 0,
+   "size": [
+    466,
+    640
+   ]
+  }
+ },
+ {
+  "folder": "RGB Spectral Top",
+  "cosmeticName": "RGB Spectral Top",
+  "zip": "RGB Spectral Top (persona).zip",
+  "gif": "SmartSelect_20261128_191153.gif",
+  "status": "OK",
+  "zipFacts": {
+   "files": [
+    "RGB_Spectral_Top.geometry.json",
+    "RGB_Spectral_Top.meta.json",
+    "manifest.json",
+    "body.png",
+    "texture.png",
+    "texts/en_US.lang",
+    "texts/languages.json"
+   ],
+   "geometryVariants": [
+    {
+     "id": "geometry.RGB_Spectral_Top.tall.wide",
+     "bones": [
+      "body"
+     ],
+     "cubeCount": 17
+    },
+    {
+     "id": "geometry.RGB_Spectral_Top.tall.wide.right_arm_lower",
+     "bones": [
+      "rightArmArmor"
+     ],
+     "cubeCount": 3
+    },
+    {
+     "id": "geometry.RGB_Spectral_Top.tall.wide.left_arm_lower",
+     "bones": [
+      "leftArmArmor"
+     ],
+     "cubeCount": 3
+    },
+    {
+     "id": "geometry.RGB_Spectral_Top.tall.slim",
+     "bones": [
+      "body"
+     ],
+     "cubeCount": 17
+    },
+    {
+     "id": "geometry.RGB_Spectral_Top.tall.slim.right_arm_lower",
+     "bones": [
+      "rightArmArmor"
+     ],
+     "cubeCount": 3
+    },
+    {
+     "id": "geometry.RGB_Spectral_Top.tall.slim.left_arm_lower",
+     "bones": [
+      "leftArmArmor"
+     ],
+     "cubeCount": 3
+    },
+    {
+     "id": "geometry.RGB_Spectral_Top.medium.wide",
+     "bones": [
+      "body"
+     ],
+     "cubeCount": 17
+    },
+    {
+     "id": "geometry.RGB_Spectral_Top.medium.wide.right_arm_lower",
+     "bones": [
+      "rightArmArmor"
+     ],
+     "cubeCount": 3
+    },
+    {
+     "id": "geometry.RGB_Spectral_Top.medium.wide.left_arm_lower",
+     "bones": [
+      "leftArmArmor"
+     ],
+     "cubeCount": 3
+    },
+    {
+     "id": "geometry.RGB_Spectral_Top.medium.slim",
+     "bones": [
+      "body"
+     ],
+     "cubeCount": 17
+    },
+    {
+     "id": "geometry.RGB_Spectral_Top.medium.slim.right_arm_lower",
+     "bones": [
+      "rightArmArmor"
+     ],
+     "cubeCount": 3
+    },
+    {
+     "id": "geometry.RGB_Spectral_Top.medium.slim.left_arm_lower",
+     "bones": [
+      "leftArmArmor"
+     ],
+     "cubeCount": 3
+    },
+    {
+     "id": "geometry.RGB_Spectral_Top.small.wide",
+     "bones": [
+      "body"
+     ],
+     "cubeCount": 17
+    },
+    {
+     "id": "geometry.RGB_Spectral_Top.small.wide.right_arm_lower",
+     "bones": [
+      "rightArmArmor"
+     ],
+     "cubeCount": 3
+    },
+    {
+     "id": "geometry.RGB_Spectral_Top.small.wide.left_arm_lower",
+     "bones": [
+      "leftArmArmor"
+     ],
+     "cubeCount": 3
+    },
+    {
+     "id": "geometry.RGB_Spectral_Top.small.slim",
+     "bones": [
+      "body"
+     ],
+     "cubeCount": 17
+    },
+    {
+     "id": "geometry.RGB_Spectral_Top.small.slim.right_arm_lower",
+     "bones": [
+      "rightArmArmor"
+     ],
+     "cubeCount": 3
+    },
+    {
+     "id": "geometry.RGB_Spectral_Top.small.slim.left_arm_lower",
+     "bones": [
+      "leftArmArmor"
+     ],
+     "cubeCount": 3
+    },
+    {
+     "id": "geometry.RGB_Spectral_Top.smaller.wide",
+     "bones": [
+      "body"
+     ],
+     "cubeCount": 17
+    },
+    {
+     "id": "geometry.RGB_Spectral_Top.smaller.wide.right_arm_lower",
+     "bones": [
+      "rightArmArmor"
+     ],
+     "cubeCount": 3
+    },
+    {
+     "id": "geometry.RGB_Spectral_Top.smaller.wide.left_arm_lower",
+     "bones": [
+      "leftArmArmor"
+     ],
+     "cubeCount": 3
+    },
+    {
+     "id": "geometry.RGB_Spectral_Top.smaller.slim",
+     "bones": [
+      "body"
+     ],
+     "cubeCount": 17
+    },
+    {
+     "id": "geometry.RGB_Spectral_Top.smaller.slim.right_arm_lower",
+     "bones": [
+      "rightArmArmor"
+     ],
+     "cubeCount": 3
+    },
+    {
+     "id": "geometry.RGB_Spectral_Top.smaller.slim.left_arm_lower",
+     "bones": [
+      "leftArmArmor"
+     ],
+     "cubeCount": 3
+    }
+   ],
+   "textures": [
+    {
+     "file": "body.png",
+     "size": [
+      128,
+      2048
+     ]
+    },
+    {
+     "file": "texture.png",
+     "size": [
+      128,
+      2048
+     ]
+    }
+   ],
+   "animations": [],
+   "meta": {
+    "piece_id": "f3d4d633-cb64-f3e9-83fb-911dea04c2b6",
+    "piece_name": "RGB_Spectral_Top",
+    "piece_type": "persona_top",
+    "zone": [
+     "body",
+     "body_clothing"
+    ],
+    "texture_sources": [
+     {
+      "texture": "body.png",
+      "animated": true,
+      "frames": 16
+     }
+    ],
+    "geometry_sources": [
+     {
+      "arm_size": "wide",
+      "body_size": "tall",
+      "geometry": "geometry.RGB_Spectral_Top.tall.wide",
+      "texture": "texture.png",
+      "animated": true,
+      "frames": 16
+     },
+     {
+      "arm_size": "wide",
+      "body_size": "tall",
+      "geometry": "geometry.RGB_Spectral_Top.tall.wide.right_arm_lower",
+      "zone": [
+       "right_arm_lower"
+      ],
+      "texture": "texture.png",
+      "animated": true,
+      "frames": 16
+     },
+     {
+      "arm_size": "wide",
+      "body_size": "tall",
+      "geometry": "geometry.RGB_Spectral_Top.tall.wide.left_arm_lower",
+      "zone": [
+       "left_arm_lower"
+      ],
+      "texture": "texture.png",
+      "animated": true,
+      "frames": 16
+     },
+     {
+      "arm_size": "slim",
+      "body_size": "tall",
+      "geometry": "geometry.RGB_Spectral_Top.tall.slim",
+      "texture": "texture.png",
+      "animated": true,
+      "frames": 16
+     },
+     {
+      "arm_size": "slim",
+      "body_size": "tall",
+      "geometry": "geometry.RGB_Spectral_Top.tall.slim.right_arm_lower",
+      "zone": [
+       "right_arm_lower"
+      ],
+      "texture": "texture.png",
+      "animated": true,
+      "frames": 16
+     },
+     {
+      "arm_size": "slim",
+      "body_size": "tall",
+      "geometry": "geometry.RGB_Spectral_Top.tall.slim.left_arm_lower",
+      "zone": [
+       "left_arm_lower"
+      ],
+      "texture": "texture.png",
+      "animated": true,
+      "frames": 16
+     },
+     {
+      "arm_size": "wide",
+      "body_size": "medium",
+      "geometry": "geometry.RGB_Spectral_Top.medium.wide",
+      "texture": "texture.png",
+      "animated": true,
+      "frames": 16
+     },
+     {
+      "arm_size": "wide",
+      "body_size": "medium",
+      "geometry": "geometry.RGB_Spectral_Top.medium.wide.right_arm_lower",
+      "zone": [
+       "right_arm_lower"
+      ],
+      "texture": "texture.png",
+      "animated": true,
+      "frames": 16
+     },
+     {
+      "arm_size": "wide",
+      "body_size": "medium",
+      "geometry": "geometry.RGB_Spectral_Top.medium.wide.left_arm_lower",
+      "zone": [
+       "left_arm_lower"
+      ],
+      "texture": "texture.png",
+      "animated": true,
+      "frames": 16
+     },
+     {
+      "arm_size": "slim",
+      "body_size": "medium",
+      "geometry": "geometry.RGB_Spectral_Top.medium.slim",
+      "texture": "texture.png",
+      "animated": true,
+      "frames": 16
+     },
+     {
+      "arm_size": "slim",
+      "body_size": "medium",
+      "geometry": "geometry.RGB_Spectral_Top.medium.slim.right_arm_lower",
+      "zone": [
+       "right_arm_lower"
+      ],
+      "texture": "texture.png",
+      "animated": true,
+      "frames": 16
+     },
+     {
+      "arm_size": "slim",
+      "body_size": "medium",
+      "geometry": "geometry.RGB_Spectral_Top.medium.slim.left_arm_lower",
+      "zone": [
+       "left_arm_lower"
+      ],
+      "texture": "texture.png",
+      "animated": true,
+      "frames": 16
+     },
+     {
+      "arm_size": "wide",
+      "body_size": "small",
+      "geometry": "geometry.RGB_Spectral_Top.small.wide",
+      "texture": "texture.png",
+      "animated": true,
+      "frames": 16
+     },
+     {
+      "arm_size": "wide",
+      "body_size": "small",
+      "geometry": "geometry.RGB_Spectral_Top.small.wide.right_arm_lower",
+      "zone": [
+       "right_arm_lower"
+      ],
+      "texture": "texture.png",
+      "animated": true,
+      "frames": 16
+     },
+     {
+      "arm_size": "wide",
+      "body_size": "small",
+      "geometry": "geometry.RGB_Spectral_Top.small.wide.left_arm_lower",
+      "zone": [
+       "left_arm_lower"
+      ],
+      "texture": "texture.png",
+      "animated": true,
+      "frames": 16
+     },
+     {
+      "arm_size": "slim",
+      "body_size": "small",
+      "geometry": "geometry.RGB_Spectral_Top.small.slim",
+      "texture": "texture.png",
+      "animated": true,
+      "frames": 16
+     },
+     {
+      "arm_size": "slim",
+      "body_size": "small",
+      "geometry": "geometry.RGB_Spectral_Top.small.slim.right_arm_lower",
+      "zone": [
+       "right_arm_lower"
+      ],
+      "texture": "texture.png",
+      "animated": true,
+      "frames": 16
+     },
+     {
+      "arm_size": "slim",
+      "body_size": "small",
+      "geometry": "geometry.RGB_Spectral_Top.small.slim.left_arm_lower",
+      "zone": [
+       "left_arm_lower"
+      ],
+      "texture": "texture.png",
+      "animated": true,
+      "frames": 16
+     },
+     {
+      "arm_size": "wide",
+      "body_size": "smaller",
+      "geometry": "geometry.RGB_Spectral_Top.smaller.wide",
+      "texture": "texture.png",
+      "animated": true,
+      "frames": 16
+     },
+     {
+      "arm_size": "wide",
+      "body_size": "smaller",
+      "geometry": "geometry.RGB_Spectral_Top.smaller.wide.right_arm_lower",
+      "zone": [
+       "right_arm_lower"
+      ],
+      "texture": "texture.png",
+      "animated": true,
+      "frames": 16
+     },
+     {
+      "arm_size": "wide",
+      "body_size": "smaller",
+      "geometry": "geometry.RGB_Spectral_Top.smaller.wide.left_arm_lower",
+      "zone": [
+       "left_arm_lower"
+      ],
+      "texture": "texture.png",
+      "animated": true,
+      "frames": 16
+     },
+     {
+      "arm_size": "slim",
+      "body_size": "smaller",
+      "geometry": "geometry.RGB_Spectral_Top.smaller.slim",
+      "texture": "texture.png",
+      "animated": true,
+      "frames": 16
+     },
+     {
+      "arm_size": "slim",
+      "body_size": "smaller",
+      "geometry": "geometry.RGB_Spectral_Top.smaller.slim.right_arm_lower",
+      "zone": [
+       "right_arm_lower"
+      ],
+      "texture": "texture.png",
+      "animated": true,
+      "frames": 16
+     },
+     {
+      "arm_size": "slim",
+      "body_size": "smaller",
+      "geometry": "geometry.RGB_Spectral_Top.smaller.slim.left_arm_lower",
+      "zone": [
+       "left_arm_lower"
+      ],
+      "texture": "texture.png",
+      "animated": true,
+      "frames": 16
+     }
+    ]
+   }
+  },
+  "pieceType": "persona_top",
+  "bodySizes": [
+   "tall",
+   "tall",
+   "tall",
+   "tall",
+   "tall",
+   "tall",
+   "medium",
+   "medium",
+   "medium",
+   "medium",
+   "medium",
+   "medium",
+   "small",
+   "small",
+   "small",
+   "small",
+   "small",
+   "small",
+   "smaller",
+   "smaller",
+   "smaller",
+   "smaller",
+   "smaller",
+   "smaller"
+  ],
+  "animatedTexture": true,
+  "textureFrames": 16,
+  "gifFacts": {
+   "frames": 72,
+   "uniqueFrames": 72,
+   "frameDurationsMs": [
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80
+   ],
+   "totalDurationMs": 5360,
+   "loop": 0,
+   "size": [
+    410,
+    640
+   ]
+  }
+ },
+ {
+  "folder": "RGB Tattoo",
+  "cosmeticName": "RGB Tattoo",
+  "zip": "RGB Tattoo (persona).zip",
+  "gif": "SmartSelect_20261128_192248.gif",
+  "status": "OK",
+  "zipFacts": {
+   "files": [
+    "rgb.tattoo.meta.json",
+    "manifest.json",
+    "body.png",
+    "texts/en_US.lang",
+    "texts/languages.json"
+   ],
+   "geometryVariants": [],
+   "textures": [
+    {
+     "file": "body.png",
+     "size": [
+      128,
+      1024
+     ]
+    }
+   ],
+   "animations": [],
+   "meta": {
+    "piece_id": "01277741-11bf-2969-8827-443606fa76ac",
+    "piece_name": "rgb.tattoo",
+    "piece_type": "persona_arms",
+    "texture_sources": [
+     {
+      "texture": "body.png",
+      "animated": true,
+      "frames": 8
+     }
+    ]
+   }
+  },
+  "pieceType": "persona_arms",
+  "bodySizes": [],
+  "animatedTexture": false,
+  "textureFrames": null,
+  "gifFacts": {
+   "frames": 59,
+   "uniqueFrames": 59,
+   "frameDurationsMs": [
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    60,
+    60,
+    60
+   ],
+   "totalDurationMs": 4340,
+   "loop": 0,
+   "size": [
+    313,
+    640
+   ]
+  }
+ },
+ {
+  "folder": "Ribbit",
+  "cosmeticName": "Ribbit",
+  "zip": "Ribbit (persona).zip",
+  "gif": "SmartSelect_20261128_192146.gif",
+  "status": "OK",
+  "zipFacts": {
+   "files": [
+    "froggie_rgb_hoodie.geometry.json",
+    "froggie_rgb_hoodie.meta.json",
+    "manifest.json",
+    "head.png",
+    "body.png",
+    "texture.png",
+    "texts/en_US.lang",
+    "texts/languages.json"
+   ],
+   "geometryVariants": [
+    {
+     "id": "geometry.froggie_rgb_hoodie.medium.wide",
+     "bones": [
+      "helmet"
+     ],
+     "cubeCount": 2
+    },
+    {
+     "id": "geometry.froggie_rgb_hoodie.medium.slim",
+     "bones": [
+      "helmet"
+     ],
+     "cubeCount": 2
+    },
+    {
+     "id": "geometry.froggie_rgb_hoodie.tall.wide",
+     "bones": [
+      "helmet"
+     ],
+     "cubeCount": 2
+    },
+    {
+     "id": "geometry.froggie_rgb_hoodie.tall.slim",
+     "bones": [
+      "helmet"
+     ],
+     "cubeCount": 2
+    },
+    {
+     "id": "geometry.froggie_rgb_hoodie.small.wide",
+     "bones": [
+      "helmet"
+     ],
+     "cubeCount": 2
+    },
+    {
+     "id": "geometry.froggie_rgb_hoodie.small.slim",
+     "bones": [
+      "helmet"
+     ],
+     "cubeCount": 2
+    },
+    {
+     "id": "geometry.froggie_rgb_hoodie.smaller.wide",
+     "bones": [
+      "helmet"
+     ],
+     "cubeCount": 2
+    },
+    {
+     "id": "geometry.froggie_rgb_hoodie.smaller.slim",
+     "bones": [
+      "helmet"
+     ],
+     "cubeCount": 2
+    }
+   ],
+   "textures": [
+    {
+     "file": "head.png",
+     "size": [
+      32,
+      256
+     ]
+    },
+    {
+     "file": "body.png",
+     "size": [
+      128,
+      1024
+     ]
+    },
+    {
+     "file": "texture.png",
+     "size": [
+      16,
+      16
+     ]
+    }
+   ],
+   "animations": [],
+   "meta": {
+    "piece_id": "62716313-156a-86f3-eb20-b1c80ea1b941",
+    "piece_name": "froggie_rgb_hoodie",
+    "piece_type": "persona_hood",
+    "texture_sources": [
+     {
+      "texture": "head.png",
+      "use_face_uv": true,
+      "animated": true,
+      "frames": 8
+     },
+     {
+      "texture": "body.png",
+      "animated": true,
+      "frames": 8
+     }
+    ],
+    "geometry_sources": [
+     {
+      "arm_size": "wide",
+      "body_size": "medium",
+      "geometry": "geometry.froggie_rgb_hoodie.medium.wide",
+      "texture": "texture.png"
+     },
+     {
+      "arm_size": "slim",
+      "body_size": "medium",
+      "geometry": "geometry.froggie_rgb_hoodie.medium.slim",
+      "texture": "texture.png"
+     },
+     {
+      "arm_size": "wide",
+      "body_size": "tall",
+      "geometry": "geometry.froggie_rgb_hoodie.tall.wide",
+      "texture": "texture.png"
+     },
+     {
+      "arm_size": "slim",
+      "body_size": "tall",
+      "geometry": "geometry.froggie_rgb_hoodie.tall.slim",
+      "texture": "texture.png"
+     },
+     {
+      "arm_size": "wide",
+      "body_size": "small",
+      "geometry": "geometry.froggie_rgb_hoodie.small.wide",
+      "texture": "texture.png"
+     },
+     {
+      "arm_size": "slim",
+      "body_size": "small",
+      "geometry": "geometry.froggie_rgb_hoodie.small.slim",
+      "texture": "texture.png"
+     },
+     {
+      "arm_size": "wide",
+      "body_size": "smaller",
+      "geometry": "geometry.froggie_rgb_hoodie.smaller.wide",
+      "texture": "texture.png"
+     },
+     {
+      "arm_size": "slim",
+      "body_size": "smaller",
+      "geometry": "geometry.froggie_rgb_hoodie.smaller.slim",
+      "texture": "texture.png"
+     }
+    ]
+   }
+  },
+  "pieceType": "persona_hood",
+  "bodySizes": [
+   "medium",
+   "medium",
+   "tall",
+   "tall",
+   "small",
+   "small",
+   "smaller",
+   "smaller"
+  ],
+  "animatedTexture": false,
+  "textureFrames": null,
+  "gifFacts": {
+   "frames": 78,
+   "uniqueFrames": 78,
+   "frameDurationsMs": [
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80
+   ],
+   "totalDurationMs": 5920,
+   "loop": 0,
+   "size": [
+    317,
+    640
+   ]
+  }
+ },
+ {
+  "folder": "Robot Gloves",
+  "cosmeticName": "Robot Gloves",
+  "zip": "Robot Gloves (persona).zip",
+  "gif": "SmartSelect_20261128_192501.gif",
+  "status": "OK",
+  "zipFacts": {
+   "files": [
+    "robot_gloves.geometry.json",
+    "robot_gloves.meta.json",
+    "manifest.json",
+    "texture.png",
+    "texts/en_US.lang",
+    "texts/languages.json"
+   ],
+   "geometryVariants": [
+    {
+     "id": "geometry.robot_gloves.medium.wide",
+     "bones": [
+      "rightArmArmor",
+      "leftArmArmor"
+     ],
+     "cubeCount": 16
+    },
+    {
+     "id": "geometry.robot_gloves.medium.slim",
+     "bones": [
+      "rightArmArmor",
+      "leftArmArmor"
+     ],
+     "cubeCount": 16
+    },
+    {
+     "id": "geometry.robot_gloves.tall.wide",
+     "bones": [
+      "rightArmArmor",
+      "leftArmArmor"
+     ],
+     "cubeCount": 16
+    },
+    {
+     "id": "geometry.robot_gloves.tall.slim",
+     "bones": [
+      "rightArmArmor",
+      "leftArmArmor"
+     ],
+     "cubeCount": 16
+    },
+    {
+     "id": "geometry.robot_gloves.small.wide",
+     "bones": [
+      "rightArmArmor",
+      "leftArmArmor"
+     ],
+     "cubeCount": 16
+    },
+    {
+     "id": "geometry.robot_gloves.small.slim",
+     "bones": [
+      "rightArmArmor",
+      "leftArmArmor"
+     ],
+     "cubeCount": 16
+    },
+    {
+     "id": "geometry.robot_gloves.smaller.wide",
+     "bones": [
+      "rightArmArmor",
+      "leftArmArmor"
+     ],
+     "cubeCount": 16
+    },
+    {
+     "id": "geometry.robot_gloves.smaller.slim",
+     "bones": [
+      "rightArmArmor",
+      "leftArmArmor"
+     ],
+     "cubeCount": 16
+    }
+   ],
+   "textures": [
+    {
+     "file": "texture.png",
+     "size": [
+      128,
+      2048
+     ]
+    }
+   ],
+   "animations": [],
+   "meta": {
+    "piece_id": "980a06b3-0a06-6058-5e8f-b58864e26a1c",
+    "piece_name": "robot_gloves",
+    "piece_type": "persona_hand",
+    "geometry_sources": [
+     {
+      "arm_size": "wide",
+      "body_size": "medium",
+      "geometry": "geometry.robot_gloves.medium.wide",
+      "texture": "texture.png",
+      "animated": true,
+      "frames": 16
+     },
+     {
+      "arm_size": "slim",
+      "body_size": "medium",
+      "geometry": "geometry.robot_gloves.medium.slim",
+      "texture": "texture.png",
+      "animated": true,
+      "frames": 16
+     },
+     {
+      "arm_size": "wide",
+      "body_size": "tall",
+      "geometry": "geometry.robot_gloves.tall.wide",
+      "texture": "texture.png",
+      "animated": true,
+      "frames": 16
+     },
+     {
+      "arm_size": "slim",
+      "body_size": "tall",
+      "geometry": "geometry.robot_gloves.tall.slim",
+      "texture": "texture.png",
+      "animated": true,
+      "frames": 16
+     },
+     {
+      "arm_size": "wide",
+      "body_size": "small",
+      "geometry": "geometry.robot_gloves.small.wide",
+      "texture": "texture.png",
+      "animated": true,
+      "frames": 16
+     },
+     {
+      "arm_size": "slim",
+      "body_size": "small",
+      "geometry": "geometry.robot_gloves.small.slim",
+      "texture": "texture.png",
+      "animated": true,
+      "frames": 16
+     },
+     {
+      "arm_size": "wide",
+      "body_size": "smaller",
+      "geometry": "geometry.robot_gloves.smaller.wide",
+      "texture": "texture.png",
+      "animated": true,
+      "frames": 16
+     },
+     {
+      "arm_size": "slim",
+      "body_size": "smaller",
+      "geometry": "geometry.robot_gloves.smaller.slim",
+      "texture": "texture.png",
+      "animated": true,
+      "frames": 16
+     }
+    ]
+   }
+  },
+  "pieceType": "persona_hand",
+  "bodySizes": [
+   "medium",
+   "medium",
+   "tall",
+   "tall",
+   "small",
+   "small",
+   "smaller",
+   "smaller"
+  ],
+  "animatedTexture": true,
+  "textureFrames": 16,
+  "gifFacts": {
+   "frames": 73,
+   "uniqueFrames": 73,
+   "frameDurationsMs": [
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    60
+   ],
+   "totalDurationMs": 5740,
+   "loop": 0,
+   "size": [
+    563,
+    640
+   ]
+  }
+ },
+ {
+  "folder": "Samurai Outerwear",
+  "cosmeticName": "Samurai Outerwear",
+  "zip": "Samurai Outerwear (persona).zip",
+  "gif": "SmartSelect_20261128_191423.gif",
+  "status": "OK",
+  "zipFacts": {
+   "files": [
+    "samurai_outerwear.geometry.json",
+    "samurai_outerwear.meta.json",
+    "manifest.json",
+    "body.png",
+    "texture.png",
+    "texts/en_US.lang",
+    "texts/languages.json"
+   ],
+   "geometryVariants": [
+    {
+     "id": "geometry.samurai_outerwear.medium.wide",
+     "bones": [
+      "rightArmArmor",
+      "leftArmArmor",
+      "bodyArmor",
+      "rightLegging",
+      "leftLegging"
+     ],
+     "cubeCount": 16
+    },
+    {
+     "id": "geometry.samurai_outerwear.medium.slim",
+     "bones": [
+      "rightArmArmor",
+      "leftArmArmor",
+      "bodyArmor",
+      "rightLegging",
+      "leftLegging"
+     ],
+     "cubeCount": 16
+    },
+    {
+     "id": "geometry.samurai_outerwear.tall.wide",
+     "bones": [
+      "rightArmArmor",
+      "leftArmArmor",
+      "bodyArmor",
+      "rightLegging",
+      "leftLegging"
+     ],
+     "cubeCount": 16
+    },
+    {
+     "id": "geometry.samurai_outerwear.tall.slim",
+     "bones": [
+      "rightArmArmor",
+      "leftArmArmor",
+      "bodyArmor",
+      "rightLegging",
+      "leftLegging"
+     ],
+     "cubeCount": 16
+    },
+    {
+     "id": "geometry.samurai_outerwear.small.wide",
+     "bones": [
+      "rightArmArmor",
+      "leftArmArmor",
+      "bodyArmor",
+      "rightLegging",
+      "leftLegging"
+     ],
+     "cubeCount": 16
+    },
+    {
+     "id": "geometry.samurai_outerwear.small.slim",
+     "bones": [
+      "rightArmArmor",
+      "leftArmArmor",
+      "bodyArmor",
+      "rightLegging",
+      "leftLegging"
+     ],
+     "cubeCount": 16
+    },
+    {
+     "id": "geometry.samurai_outerwear.smaller.wide",
+     "bones": [
+      "rightArmArmor",
+      "leftArmArmor",
+      "bodyArmor",
+      "rightLegging",
+      "leftLegging"
+     ],
+     "cubeCount": 16
+    },
+    {
+     "id": "geometry.samurai_outerwear.smaller.slim",
+     "bones": [
+      "rightArmArmor",
+      "leftArmArmor",
+      "bodyArmor",
+      "rightLegging",
+      "leftLegging"
+     ],
+     "cubeCount": 16
+    }
+   ],
+   "textures": [
+    {
+     "file": "body.png",
+     "size": [
+      128,
+      128
+     ]
+    },
+    {
+     "file": "texture.png",
+     "size": [
+      128,
+      128
+     ]
+    }
+   ],
+   "animations": [],
+   "meta": {
+    "piece_id": "45dae576-4294-49eb-4dbb-b08dc5ffa4a0",
+    "piece_name": "samurai_outerwear",
+    "piece_type": "persona_outerwear",
+    "texture_sources": [
+     {
+      "texture": "body.png"
+     }
+    ],
+    "geometry_sources": [
+     {
+      "arm_size": "wide",
+      "body_size": "medium",
+      "geometry": "geometry.samurai_outerwear.medium.wide",
+      "texture": "texture.png"
+     },
+     {
+      "arm_size": "slim",
+      "body_size": "medium",
+      "geometry": "geometry.samurai_outerwear.medium.slim",
+      "texture": "texture.png"
+     },
+     {
+      "arm_size": "wide",
+      "body_size": "tall",
+      "geometry": "geometry.samurai_outerwear.tall.wide",
+      "texture": "texture.png"
+     },
+     {
+      "arm_size": "slim",
+      "body_size": "tall",
+      "geometry": "geometry.samurai_outerwear.tall.slim",
+      "texture": "texture.png"
+     },
+     {
+      "arm_size": "wide",
+      "body_size": "small",
+      "geometry": "geometry.samurai_outerwear.small.wide",
+      "texture": "texture.png"
+     },
+     {
+      "arm_size": "slim",
+      "body_size": "small",
+      "geometry": "geometry.samurai_outerwear.small.slim",
+      "texture": "texture.png"
+     },
+     {
+      "arm_size": "wide",
+      "body_size": "smaller",
+      "geometry": "geometry.samurai_outerwear.smaller.wide",
+      "texture": "texture.png"
+     },
+     {
+      "arm_size": "slim",
+      "body_size": "smaller",
+      "geometry": "geometry.samurai_outerwear.smaller.slim",
+      "texture": "texture.png"
+     }
+    ]
+   }
+  },
+  "pieceType": "persona_outerwear",
+  "bodySizes": [
+   "medium",
+   "medium",
+   "tall",
+   "tall",
+   "small",
+   "small",
+   "smaller",
+   "smaller"
+  ],
+  "animatedTexture": false,
+  "textureFrames": null,
+  "gifFacts": {
+   "frames": 82,
+   "uniqueFrames": 82,
+   "frameDurationsMs": [
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70
+   ],
+   "totalDurationMs": 5580,
+   "loop": 0,
+   "size": [
+    483,
+    640
+   ]
+  }
+ },
+ {
+  "folder": "Shadow Crown Duke",
+  "cosmeticName": "Shadow Crown Duke",
+  "zip": "Shadow Crown Duke (persona).zip",
+  "gif": "SmartSelect_20261128_192556.gif",
+  "status": "OK",
+  "zipFacts": {
+   "files": [
+    "shadow_crown_duke.meta.json",
+    "manifest.json",
+    "head.png",
+    "body.png",
+    "texts/en_US.lang",
+    "texts/languages.json"
+   ],
+   "geometryVariants": [],
+   "textures": [
+    {
+     "file": "head.png",
+     "size": [
+      32,
+      512
+     ]
+    },
+    {
+     "file": "body.png",
+     "size": [
+      128,
+      2048
+     ]
+    }
+   ],
+   "animations": [],
+   "meta": {
+    "piece_id": "375e2899-127b-a045-be5a-2a2bb0d241bf",
+    "piece_name": "shadow_crown_duke",
+    "piece_type": "persona_hood",
+    "texture_sources": [
+     {
+      "texture": "head.png",
+      "use_face_uv": true,
+      "animated": true,
+      "frames": 16
+     },
+     {
+      "texture": "body.png",
+      "animated": true,
+      "frames": 16
+     }
+    ]
+   }
+  },
+  "pieceType": "persona_hood",
+  "bodySizes": [],
+  "animatedTexture": false,
+  "textureFrames": null,
+  "gifFacts": {
+   "frames": 74,
+   "uniqueFrames": 74,
+   "frameDurationsMs": [
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    70,
+    70
+   ],
+   "totalDurationMs": 5500,
+   "loop": 0,
+   "size": [
+    443,
+    640
+   ]
+  }
+ },
+ {
+  "folder": "Six Seven Wings",
+  "cosmeticName": "Six Seven Wings",
+  "zip": "Six Seven Wings (persona).zip",
+  "gif": "SmartSelect_20261128_192354.gif",
+  "status": "OK",
+  "zipFacts": {
+   "files": [
+    "six_seven_wings.geometry.json",
+    "six_seven_wings.meta.json",
+    "manifest.json",
+    "texture.png",
+    "texts/en_US.lang",
+    "texts/languages.json"
+   ],
+   "geometryVariants": [
+    {
+     "id": "geometry.six_seven_wings.medium",
+     "bones": [
+      "bodyArmor"
+     ],
+     "cubeCount": 14
+    },
+    {
+     "id": "geometry.six_seven_wings.tall",
+     "bones": [
+      "bodyArmor"
+     ],
+     "cubeCount": 14
+    },
+    {
+     "id": "geometry.six_seven_wings.small",
+     "bones": [
+      "bodyArmor"
+     ],
+     "cubeCount": 14
+    },
+    {
+     "id": "geometry.six_seven_wings.smaller",
+     "bones": [
+      "bodyArmor"
+     ],
+     "cubeCount": 14
+    }
+   ],
+   "textures": [
+    {
+     "file": "texture.png",
+     "size": [
+      128,
+      2048
+     ]
+    }
+   ],
+   "animations": [],
+   "meta": {
+    "piece_id": "eec02838-741a-74c7-d460-0f8cc28e91b9",
+    "piece_name": "six_seven_wings",
+    "piece_type": "persona_back",
+    "geometry_sources": [
+     {
+      "body_size": "medium",
+      "geometry": "geometry.six_seven_wings.medium",
+      "texture": "texture.png",
+      "animated": true,
+      "frames": 16
+     },
+     {
+      "body_size": "tall",
+      "geometry": "geometry.six_seven_wings.tall",
+      "texture": "texture.png",
+      "animated": true,
+      "frames": 16
+     },
+     {
+      "body_size": "small",
+      "geometry": "geometry.six_seven_wings.small",
+      "texture": "texture.png",
+      "animated": true,
+      "frames": 16
+     },
+     {
+      "body_size": "smaller",
+      "geometry": "geometry.six_seven_wings.smaller",
+      "texture": "texture.png",
+      "animated": true,
+      "frames": 16
+     }
+    ]
+   }
+  },
+  "pieceType": "persona_back",
+  "bodySizes": [
+   "medium",
+   "tall",
+   "small",
+   "smaller"
+  ],
+  "animatedTexture": true,
+  "textureFrames": 16,
+  "gifFacts": {
+   "frames": 72,
+   "uniqueFrames": 72,
+   "frameDurationsMs": [
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    110,
+    110,
+    110,
+    110,
+    110,
+    110,
+    110,
+    110,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70
+   ],
+   "totalDurationMs": 5680,
+   "loop": 0,
+   "size": [
+    534,
+    640
+   ]
+  }
+ },
+ {
+  "folder": "Teddy Head",
+  "cosmeticName": "Teddy Head",
+  "zip": "Teddy Head (persona).zip",
+  "gif": "SmartSelect_20261128_192651.gif",
+  "status": "OK",
+  "zipFacts": {
+   "files": [
+    "teddy.head.geometry.json",
+    "teddy.head.meta.json",
+    "manifest.json",
+    "teddyhead.png",
+    "texts/en_US.lang",
+    "texts/languages.json"
+   ],
+   "geometryVariants": [
+    {
+     "id": "geometry.teddy.head.tall",
+     "bones": [
+      "helmet"
+     ],
+     "cubeCount": 6
+    },
+    {
+     "id": "geometry.teddy.head.medium",
+     "bones": [
+      "helmet"
+     ],
+     "cubeCount": 6
+    },
+    {
+     "id": "geometry.teddy.head.small",
+     "bones": [
+      "helmet"
+     ],
+     "cubeCount": 6
+    },
+    {
+     "id": "geometry.teddy.head.smaller",
+     "bones": [
+      "helmet"
+     ],
+     "cubeCount": 6
+    }
+   ],
+   "textures": [
+    {
+     "file": "teddyhead.png",
+     "size": [
+      128,
+      1024
+     ]
+    }
+   ],
+   "animations": [],
+   "meta": {
+    "piece_id": "9690bfa1-297f-e597-6092-362f375fa269",
+    "piece_name": "teddy.head",
+    "piece_type": "persona_head",
+    "geometry_sources": [
+     {
+      "body_size": "tall",
+      "geometry": "geometry.teddy.head.tall",
+      "texture": "teddyhead.png",
+      "animated": true,
+      "frames": 8
+     },
+     {
+      "body_size": "medium",
+      "geometry": "geometry.teddy.head.medium",
+      "texture": "teddyhead.png",
+      "animated": true,
+      "frames": 8
+     },
+     {
+      "body_size": "small",
+      "geometry": "geometry.teddy.head.small",
+      "texture": "teddyhead.png",
+      "animated": true,
+      "frames": 8
+     },
+     {
+      "body_size": "smaller",
+      "geometry": "geometry.teddy.head.smaller",
+      "texture": "teddyhead.png",
+      "animated": true,
+      "frames": 8
+     }
+    ]
+   }
+  },
+  "pieceType": "persona_head",
+  "bodySizes": [
+   "tall",
+   "medium",
+   "small",
+   "smaller"
+  ],
+  "animatedTexture": true,
+  "textureFrames": 8,
+  "gifFacts": {
+   "frames": 78,
+   "uniqueFrames": 78,
+   "frameDurationsMs": [
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80
+   ],
+   "totalDurationMs": 5760,
+   "loop": 0,
+   "size": [
+    350,
+    640
+   ]
+  }
+ },
+ {
+  "folder": "Turkey Hat",
+  "cosmeticName": "Turkey Hat",
+  "zip": "Turkey Hat (persona).zip",
+  "gif": "SmartSelect_20261128_192223.gif",
+  "status": "OK",
+  "zipFacts": {
+   "files": [
+    "thanksgiving_hat.geometry.json",
+    "thanksgiving_hat.meta.json",
+    "manifest.json",
+    "texture.png",
+    "texts/en_US.lang",
+    "texts/languages.json"
+   ],
+   "geometryVariants": [
+    {
+     "id": "geometry.thanksgiving_hat.medium",
+     "bones": [
+      "helmet"
+     ],
+     "cubeCount": 4
+    },
+    {
+     "id": "geometry.thanksgiving_hat.tall",
+     "bones": [
+      "helmet"
+     ],
+     "cubeCount": 4
+    },
+    {
+     "id": "geometry.thanksgiving_hat.small",
+     "bones": [
+      "helmet"
+     ],
+     "cubeCount": 4
+    },
+    {
+     "id": "geometry.thanksgiving_hat.smaller",
+     "bones": [
+      "helmet"
+     ],
+     "cubeCount": 4
+    }
+   ],
+   "textures": [
+    {
+     "file": "texture.png",
+     "size": [
+      128,
+      1024
+     ]
+    }
+   ],
+   "animations": [],
+   "meta": {
+    "piece_id": "6ac00114-34c3-00ed-1fda-6fe769ab6708",
+    "piece_name": "thanksgiving_hat",
+    "piece_type": "persona_head",
+    "geometry_sources": [
+     {
+      "body_size": "medium",
+      "geometry": "geometry.thanksgiving_hat.medium",
+      "texture": "texture.png",
+      "animated": true,
+      "frames": 8
+     },
+     {
+      "body_size": "tall",
+      "geometry": "geometry.thanksgiving_hat.tall",
+      "texture": "texture.png",
+      "animated": true,
+      "frames": 8
+     },
+     {
+      "body_size": "small",
+      "geometry": "geometry.thanksgiving_hat.small",
+      "texture": "texture.png",
+      "animated": true,
+      "frames": 8
+     },
+     {
+      "body_size": "smaller",
+      "geometry": "geometry.thanksgiving_hat.smaller",
+      "texture": "texture.png",
+      "animated": true,
+      "frames": 8
+     }
+    ]
+   }
+  },
+  "pieceType": "persona_head",
+  "bodySizes": [
+   "medium",
+   "tall",
+   "small",
+   "smaller"
+  ],
+  "animatedTexture": true,
+  "textureFrames": 8,
+  "gifFacts": {
+   "frames": 74,
+   "uniqueFrames": 74,
+   "frameDurationsMs": [
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "totalDurationMs": 5320,
+   "loop": 0,
+   "size": [
+    387,
+    640
+   ]
+  }
+ },
+ {
+  "folder": "Vintage Black Jeans",
+  "cosmeticName": "Vintage Black Jeans",
+  "zip": "Vintage Black Jeans (persona).zip",
+  "gif": "SmartSelect_20261128_191030.gif",
+  "status": "OK",
+  "zipFacts": {
+   "files": [
+    "body.png",
+    "manifest.json",
+    "texts/en_US.lang",
+    "texts/languages.json",
+    "vintage_black_jeans.meta.json"
+   ],
+   "geometryVariants": [],
+   "textures": [
+    {
+     "file": "body.png",
+     "size": [
+      128,
+      128
+     ]
+    }
+   ],
+   "animations": [],
+   "meta": {
+    "piece_id": "862d0289-7f1b-0e13-babc-84aef10150a2",
+    "piece_name": "vintage_black_jeans",
+    "piece_type": "persona_high_pants",
+    "texture_sources": [
+     {
+      "texture": "body.png"
+     }
+    ]
+   }
+  },
+  "pieceType": "persona_high_pants",
+  "bodySizes": [],
+  "animatedTexture": false,
+  "textureFrames": null,
+  "gifFacts": {
+   "frames": 77,
+   "uniqueFrames": 77,
+   "frameDurationsMs": [
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    90,
+    90,
+    90,
+    90,
+    90
+   ],
+   "totalDurationMs": 5570,
+   "loop": 0,
+   "size": [
+    359,
+    640
+   ]
+  }
+ },
+ {
+  "folder": "Wow Frog Hoodie",
+  "cosmeticName": "Wow Frog Hoodie",
+  "zip": "Wow Frog Hoodie (persona).zip",
+  "gif": "SmartSelect_20261128_190943.gif",
+  "status": "OK",
+  "zipFacts": {
+   "files": [
+    "wow_frog_hoodie.meta.json",
+    "manifest.json",
+    "head.png",
+    "body.png",
+    "texts/en_US.lang",
+    "texts/languages.json"
+   ],
+   "geometryVariants": [],
+   "textures": [
+    {
+     "file": "head.png",
+     "size": [
+      32,
+      32
+     ]
+    },
+    {
+     "file": "body.png",
+     "size": [
+      128,
+      512
+     ]
+    }
+   ],
+   "animations": [],
+   "meta": {
+    "piece_id": "6f0a2166-07ab-5925-2eae-04eeaa14dacb",
+    "piece_name": "wow_frog_hoodie",
+    "piece_type": "persona_outerwear",
+    "texture_sources": [
+     {
+      "texture": "head.png",
+      "use_face_uv": true
+     },
+     {
+      "texture": "body.png",
+      "animated": true,
+      "frames": 4
+     }
+    ]
+   }
+  },
+  "pieceType": "persona_outerwear",
+  "bodySizes": [],
+  "animatedTexture": false,
+  "textureFrames": null,
+  "gifFacts": {
+   "frames": 70,
+   "uniqueFrames": 70,
+   "frameDurationsMs": [
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90
+   ],
+   "totalDurationMs": 5740,
+   "loop": 0,
+   "size": [
+    496,
+    640
+   ]
+  }
+ }
+]

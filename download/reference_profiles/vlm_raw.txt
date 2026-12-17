@@ -1,0 +1,203 @@
+=== Arrow_Head_Hat ===
+MOVEMENT: The blue blocky cap stays rigid, but the grey blade/propeller pieces on top visibly change angle and orientation between frames, indicating the rotor blades physically rotate (spin) around a hub rather than the model being static; the colored blocks on the cap itself do not move.
+PLAYER: Walking (legs alternate stride, arms swing in a walking gait throughout most frames).
+POSITION: On top of the head, like a beanie/propeller hat; it sits flat on the head and extends slightly beyond the head's width and a couple of pixels upward with the blade assembly.
+VISIBILITY: Visible from all angles shown (front, side, and three-quarter views); the hat crowns the head and its blades extend outward in multiple directions, so it reads from front, back, and sides, though it does not wrap down the body.
+ANIMATION: The propeller blades rotate continuously around the top hub, producing a spinning-loop animation (likely tied to a repeating cycle of roughly 1–2 seconds per revolution); colors on the cap blocks appear constant, so animation is model movement, not texture cycling or glow pulsing.
+---
+=== Ash_Wings ===
+MOVEMENT: The tentacle-like appendages change pose between frames (curling/swaying), but since the player camera also rotates around the model, most variation comes from viewpoint; the tentacles themselves appear to gently sway/undulate rather than rigidly flap.
+PLAYER: Standing still (idle pose throughout; the apparent rotation is the camera orbiting the character).
+POSITION: Attached to the upper back/shoulders, extending well behind and to the sides of the body — tentacles reach roughly one body-length outward and downward past the torso and legs.
+VISIBILITY: Primarily visible from the back and sides; from the front only the curling tips peek out around the shoulders and sides, so it partially wraps around but is mainly a back piece.
+ANIMATION: Tentacle sway/undulation (procedural movement) plus subtle red glowing streaks in the tentacle texture that vary; some frames show glowing red spots/clusters pulsing on the back — a continuous repeating loop, likely a few seconds per sway cycle.
+---
+=== Cursed_Warning_Red_X_Entity_Suit ===
+MOVEMENT: The black wing/limb-like appendages physically move between frames — they flap/rotate and change orientation (sometimes spread wide, sometimes folded up beside the head), while the yellow/black speckled texture pattern also shifts.
+PLAYER: Standing still (no walking pose change; legs/body static across frames).
+POSITION: Worn around the head/upper torso — sits atop and behind the head/shoulders, extending well beyond the body silhouette with wings spanning roughly 2–3x the player width, plus a red element rising above the head.
+VISIBILITY: Visible from all angles (front, back, sides) — the wings and speckled body wrap around the whole upper body, and the red top piece is visible from every direction.
+ANIMATION: Primarily movement-based: wings flap/swing in a repeating loop (appears to cycle over ~8–16 frames, roughly 0.5–1 second), with the dark/red upper piece also shifting shape; texture color pattern stays constant (no glow or color cycling).
+---
+=== Derpy_Warden_Head ===
+MOVEMENT: The cosmetic model parts (antennae/hat brim) stay rigid across all frames; only the glowing texture pixels shimmer/change brightness — the geometry itself is static.
+PLAYER: Standing still — the 16 frames are a turntable rotation around the character, not a walk cycle.
+POSITION: On the head — a wide flat hat-like piece covering the top of the head and hanging over the forehead like a brim, with two small antennae extending up/forward roughly one block; it does not extend down the body.
+VISIBILITY: Visible from all angles since it wraps around the whole head like a hat — front shows a glowing visor/goggle band, sides and back show the dark hat body and antennae tips.
+ANIMATION: Texture-only animation — the cyan/teal glow pixels cycle and pulse along the brim, visor, and antennae while the model holds still; it reads as a repeating shimmer loop of roughly 1–2 seconds.
+---
+=== End_Pyro_Pants ===
+MOVEMENT: The model parts appear static (no flap/swing/rotate of rigid geometry); the purple particle/flame-like texture shifts and flickers in shape and brightness between frames, giving a swirling, unstable appearance rather than physical part movement.
+PLAYER: Standing still (static pose; slight perspective/turntable rotation across frames for viewing angles).
+POSITION: Cosmetic covers the legs/lower body from roughly the waist down to the feet, extending outward around the legs with an aura-like flare of ~half a block beyond the leg silhouette, especially near the ground.
+VISIBILITY: Visible from all angles — front, back, left, and right — as it wraps fully around the legs like a skirt/aura; contact sheet includes front, side, and rear views all showing the effect.
+ANIMATION: Texture-driven animation only — bright magenta/purple glow pulsing and color cycling with flame/particle-like shimmer, appearing as a repeating loop with an estimated visual cycle of ~1–2 seconds.
+---
+=== Gentle_Golem ===
+MOVEMENT: The model appears static — the cosmetic (a villager-style nose/face piece with a flower) does not flap, swing, or rotate between frames; any differences come from camera angle, not part movement.
+PLAYER: Standing still (idle) — arms and legs remain in neutral pose across all frames.
+POSITION: On the head/face — a large protruding villager nose/mask on the front of the head, extending forward roughly 6–8 pixels (half a block face), with a small flower sprout on top of the head extending up/back a few pixels.
+VISIBILITY: Visible from front and side angles as a prominent forward protrusion; from directly behind it is mostly hidden except the flower on top of the head. It sits on the front face of the head and does not wrap around.
+ANIMATION: Only the flower/top detail changes subtly between some frames (a red bloom appears/grows, slight tint shift), suggesting a texture swap or slow growth loop rather than mesh animation; no glow or color cycling on the nose itself. The visible cycle appears slow, on the order of several seconds per loop.
+---
+=== Golden_King ===
+MOVEMENT: The model appears static in shape across frames; the shoulder spikes and crown points keep their geometry, with only pixel-level brightness/color shifts in the gold texture between frames.
+PLAYER: Standing still (posing/rotating view, no walk cycle visible).
+POSITION: Chest/upper-body cosmetic — a crown-like golden collar/epaulet piece covering the shoulders and upper torso, extending outward roughly 1–2 blocks at the shoulders with upward spikes near head height.
+VISIBILITY: Visible from all angles (front, back, sides); it wraps fully around the shoulders and torso like armor, with spikes protruding on both sides and above.
+ANIMATION: Texture-only animation — gold pixels shimmer/cycle between bright white, orange, and dark tones across frames, resembling a glowing/pulsing repeating loop of roughly 1–2 seconds with no physical part movement.
+---
+=== Hazmat_Boots ===
+MOVEMENT: The model parts are static — no flapping, swinging, or rotation of any cosmetic geometry between frames; only the camera/player orientation changes, so the cosmetic itself appears rigid and fixed to the body.
+PLAYER: Standing still (static pose; the camera orbits around the player rather than the player moving).
+POSITION: Chest/torso cosmetic — a white tank-top style overlay covering the front and sides of the upper body, extending over the whole chest block and slightly wrapping onto the arms/shoulders.
+VISIBILITY: Visible mainly from the front and sides; it wraps around the torso somewhat but the back appears plain gray, so it's not fully visible from behind.
+ANIMATION: No visible animation — texture, colors, and geometry are constant across all 16 frames; there is no repeating loop or shimmer cycle to estimate (a fully static texture).
+---
+=== Magic_Butterfly_Wings ===
+MOVEMENT: The model parts do physically move — the butterfly wings visibly flap between frames, rotating/folding closed and opening wide, rather than being a static model; small pink heart particles also float and drift around the player.
+PLAYER: Walking (legs swing in stride across frames).
+POSITION: On the back, attached at the upper back/shoulders; wings extend outward roughly 1–1.5 body-widths to each side and down toward mid-back/hip level.
+VISIBILITY: Best from the back and sides; in frames from the front the wings are mostly hidden or barely peek around the body, so they do not wrap around — they project backward/sideways from the back only.
+ANIMATION: The wings flap in a repeating open–close loop (wings spread wide → fold to a thin edge → spread again), accompanied by drifting pink heart particles; the cycle appears to take roughly 1–2 seconds per full flap.
+---
+=== Mecha_Knight ===
+MOVEMENT: The cosmetic geometry appears mostly static (same silhouette/wings across frames), while the blue flame texture pattern shifts and flickers in place — no flap/swing/rotation of the mesh itself.
+PLAYER: Standing still (idle pose; legs and body remain in the same position throughout).
+POSITION: On the upper back/shoulders of the player, extending outward to both sides like shoulder-mounted flame wings/armor, roughly 1–2 blocks wide, and up over the shoulders toward the head.
+VISIBILITY: Visible from front, back, and sides — the shoulder pieces wrap around the torso, though the flame effect is most prominent from the front/side views and less visible in near-profile frames.
+ANIMATION: Texture-driven flame animation — blue/cyan fire pixels flicker, shift pattern, and cycle brightness (glow pulsing) on the static model; it appears to be a repeating loop with a visual cycle of roughly 2–4 seconds across the sampled frames.
+---
+=== Mermaid_Tail ===
+MOVEMENT: Yes, the cosmetic's geometry physically animates — a segmented tail/tentacle curls, whips, and coils in different poses across frames (straight up, S-curve, curled spiral, hanging down), clearly a rigged/flapping skeletal animation, not just texture changes.
+PLAYER: Standing still (neutral idle pose, arms at sides in every frame).
+POSITION: Attached at the upper back/shoulder area, extending upward and outward behind the body roughly one to two head-heights, curving over or beside the head.
+VISIBILITY: Back and both sides — it wraps around from behind the shoulders and can curl over toward the front-top; not visible when viewed straight from the front.
+ANIMATION: Geometry movement only (tail whipping/coiling in a smooth looping wave); texture stays a constant teal-to-blue gradient with no color cycling or glow; appears to be a repeating loop of roughly 2–4 seconds per full curl-and-release cycle.
+---
+=== Mirror_of_Secrets ===
+MOVEMENT: The model geometry is static — no flapping, swinging, or rotation of any parts; only the texture inside the glass panel changes between frames, with small green/brown pixels appearing, drifting, and disappearing within the pane.
+PLAYER: Standing still (same fixed pose in all 16 frames, arms out in the classic skin-preview layout).
+POSITION: Chest/torso-front cosmetic — a gold-framed glass aquarium/terrarium panel covering the front of the chest, extending roughly one block wide and about half a block tall, sitting flush on the torso.
+VISIBILITY: Only the front of the chest — visible from the front angle, wrapping just slightly around the sides via the gold corner trim; nothing visible from the back.
+ANIMATION: The texture inside the glass animates like a mini fish-tank/plant terrarium: green blobs (plants/moss or fish) and brown bits swim or sway across the pane in a repeating loop; the frame and glass stay constant. The cycle appears to loop over roughly 8 frames (~0.5–1 second at typical cosmetic frame rates), with the pattern repeating continuously.
+---
+=== OG_Green ===
+MOVEMENT: The model parts do not appear to physically move (no flapping, swinging, or rotation of limbs); the geometry stays static across frames while the darker textured patches within the green blocks shift subtly, suggesting only texture-based change.
+PLAYER: Standing still (the only change between frames is viewing angle rotation around the player, not walking motion).
+POSITION: The cosmetic covers the entire body — head, torso/chest, arms, and legs like a full-body suit or oversized overlay, extending slightly beyond the player silhouette (roughly a block beyond the body in all directions, similar to a slime/cube shell).
+VISIBILITY: Visible from all angles — front, back, left, and right — as it wraps fully around the head, torso, arms, and legs with no gaps.
+ANIMATION: Only a subtle texture shimmer/color cycling inside the green blocks appears to animate (darker patches shifting like a slime/emerald glow pattern); no skeletal movement. It appears to be a slow repeating loop, likely cycling over roughly 1–2 seconds.
+---
+=== Oni_Swordsmen_Outfit ===
+MOVEMENT: The cosmetic model itself is static — no flapping, swinging, or rotation of any part; the coat hangs rigidly in all 16 frames. Only the viewing angle changes, suggesting the frames sample a camera orbit around the player rather than model animation.
+PLAYER: Standing still (idle pose, arms at sides, no walk cycle offset visible in any frame).
+POSITION: It is a full-body coat/robe (long haori-style outer garment) worn over the torso, extending from the shoulders down past the hips to roughly mid-calf/boot height, draping over both arms and both legs.
+VISIBILITY: Visible from every angle — front, back, and both sides — because it wraps fully around the body. The pattern is split down the middle: solid crimson/magenta on one half and a green-and-gold checkered pattern on the other half, so which side you see depends on the viewing angle (front/back rows show the split, middle rows are dominated by one side).
+ANIMATION: No in-model animation is evident — no texture color cycling, glow pulsing, or part movement. The only change across the contact sheet is the orbital rotation of the viewpoint (roughly a full 360° loop across the 16 frames, ~22.5° per frame), so if anything repeats, it's the camera cycle, not the cosmetic.
+---
+=== Piercing_Aura ===
+MOVEMENT: The model itself appears static — no flapping, swinging, or rotation of parts between frames; only the bright glowing texture patches (magma/fire pixels) shift position and intensity on the otherwise identical geometry.
+PLAYER: Standing still (stationary, no walk cycle or limb motion).
+POSITION: On the head — a fiery/magma halo or crown-like ring sitting atop the skull, extending slightly upward and outward (~half a block above the head, wrapping the top of the head like burning hair).
+VISIBILITY: Visible from all angles (front, back, both sides) — it wraps around the head like a ring/halo, so the glowing orange texture shows front and back, with the dark/black base parts more visible from the sides.
+ANIMATION: Texture color cycling/shimmering of the magma pixels — bright orange/yellow spots crawl across the dark ring, resembling flowing lava; it appears to be a repeating loop with a cycle of roughly 1–2 seconds.
+---
+=== Plague_Doctor_Coat ===
+MOVEMENT: The model geometry appears static; the white glow shape on the face changes position/shape and green speckles shift, indicating texture-level changes rather than physical part movement.
+PLAYER: Standing still (arms/legs stationary throughout).
+POSITION: On the head/face area — the cosmetic covers the head, with the white glowing element at the front face and green highlights down onto the upper chest/torso; extends roughly one block beyond the head.
+VISIBILITY: Visible from all angles — the dark mass wraps fully around the head and shoulders; the bright white glow is only visible from the front-facing angles, while green speckles appear on front and sides.
+ANIMATION: The white face glow appears to shift and intensify (pulsing/flame-like flicker) and the green speckles flicker slightly across frames — a texture animation, likely a repeating loop of roughly 8–16 frames (about 0.5–1 second).
+---
+=== Pro_RGB_Creeper ===
+MOVEMENT: The model itself is static — no part geometry changes or flaps between frames; only the texture on the head item changes color/pattern.
+PLAYER: Standing still (all frames are essentially the same standing pose, viewed from slightly varying camera angles around the front-quarter view).
+POSITION: Head — it's a headset/over-visor covering the entire top of the head, extending down over the eyes and slightly past the sides of the head, with a small earpiece/tab element protruding on one side (left or right depending on view).
+VISIBILITY: Visible from front, sides, and partially from back-quarter angles; the frames show it wrapping fully around the head like a helmet band, so it reads from essentially all horizontal angles.
+ANIMATION: The texture animates — the accent colors (cyan, magenta, orange, green, yellow, red, rainbow) cycle through different neon hues, and the pattern occasionally shifts into a distinct rainbow/confetti variant near the end; colors also swap sides with the camera angle. It appears to be a repeating color-cycling loop, roughly 1–2 seconds per full hue cycle based on the sampled frames.
+---
+=== Puffy_Pine_Parka ===
+MOVEMENT: The model appears static across frames — no visible flapping, swinging, or rotation of parts; only the camera angle changes, so any animation is at most subtle texture shimmer, not physical part motion.
+PLAYER: Standing still (a turntable/orbit render — the camera circles the stationary player).
+POSITION: Cosmetic covers the head and upper torso like a hooded puffer jacket — hood/white fuzzy trim around the head, bulky segmented green jacket on chest, back and arms, extending roughly one block around the upper body.
+VISIBILITY: Visible from all angles — front shows the gray face/screen and yellow zipper buttons, back shows the hood and quilted back panel, sides show layered arm segments; it wraps fully around the body.
+ANIMATION: Nothing clearly animates between frames — no color cycling, glow pulsing, or part movement is detectable across the 16 samples; if any loop exists it is very subtle (likely under ~1–2 seconds or purely static).
+---
+=== RGB_Spectral_Top ===
+MOVEMENT: The model appears static — the cosmetic's geometry does not flap, swing, or rotate; only the texture pattern and colors shift/shimmer between frames.
+PLAYER: Standing still (an idle preview pose, slightly varying camera angles across the sheet).
+POSITION: On the chest/torso — a cape/wings-like back piece that extends outward roughly one body-width to each side from the shoulders/upper back.
+VISIBILITY: Visible from front, back, and both sides; it wraps around the torso so parts of the pattern show from every angle, with the widest projection seen from front/back.
+ANIMATION: Texture animates — rainbow color cycling/shimmering of the concentric square "glitch" pattern with small floating pixel sparks, no glow pulsing or part movement; it appears to be a repeating loop, with an estimated visual cycle of ~2–4 seconds across the sampled frames.
+---
+=== RGB_Tattoo ===
+MOVEMENT: The model is static — band-shaped segments on both arms keep their geometry/position; only their colors change between frames.
+PLAYER: Standing still (front-facing torso, arms slightly raised in T-pose-like stance).
+POSITION: Chest/arms — horizontal glowing bands wrapped around both upper arms and upper torso, extending roughly to the shoulder/upper-chest area, not reaching head or legs.
+VISIBILITY: Visible from front and sides; the bands wrap around the arms so colored segments show on front, side, and outer back surfaces — essentially all angles except directly behind the torso center.
+ANIMATION: Texture color cycling (hue shift through green → teal → pink → orange → blue → purple etc.) on the static bands; appears to be a repeating rainbow/shimmer loop, with the full palette cycle spanning roughly the 16 sampled frames (~1–2 seconds).
+---
+=== Ribbit ===
+MOVEMENT: The model is static — no parts flap, swing, or rotate between frames; only the texture's bright green glow patches shift/pulse in intensity and position on the arms, back, and shoulders.
+PLAYER: Standing still (idle pose, with slightly different camera angles across frames rather than player motion).
+POSITION: Head/chest-covering cosmetic — a large frog-like head/hat covering the head and draping over the shoulders and upper torso, extending roughly one to two blocks wide and down past the shoulders; glowing accents appear on the arms/sleeves too.
+VISIBILITY: Visible from all angles — front (with eyes/face and gray mouth patch), sides, and back (green shell with glow) — it wraps fully around the head and upper body.
+ANIMATION: Mainly the neon-green glow accents (arm stripes, back spots, small teal/orange highlights near the face) appear to pulse/color-cycle while geometry stays fixed; it looks like a repeating luminous shimmer loop, likely ~1–2 seconds per cycle.
+---
+=== Robot_Gloves ===
+MOVEMENT: The model parts are static across all 16 frames; only the texture colors/shimmer on the cosmetic change.
+PLAYER: Standing still (same pose, slight camera angle variations around the body).
+POSITION: Cosmetic sits at the wrists/hands area on both arms — appears as gauntlet/bracer-like attachments wrapping around the lower arms, extending roughly one block beyond the arm width and hanging at hand level.
+VISIBILITY: Visible from front, sides, and partial rear views; the two arm pieces are seen from every sampled angle, so they wrap around the arms but do not connect across the chest or back.
+ANIMATION: Texture color cycling/shimmer — the orange, purple, and green pixel pattern shifts brightness and hue between frames (glowing lava/plasma-like effect). It appears to be a repeating loop with an estimated visual cycle of ~1–2 seconds across the sampled frames.
+---
+=== Samurai_Outerwear ===
+MOVEMENT: The model parts appear static in shape/position; frames differ mainly by viewing angle and slight texture color/shading variation, no flapping or swinging geometry.
+PLAYER: Standing still (idle pose, arms at sides, slight rotational views).
+POSITION: Full-body armor-style cosmetic covering chest, arms, waist/skirt and legs; extends from shoulders down to the feet, sticking out ~a few pixels beyond the body like layered samurai armor plates.
+VISIBILITY: Visible from front, back, and both sides — wraps fully around the torso, arms, and legs like a suit of armor.
+ANIMATION: Mostly static texture; subtle red/gold brightness shifting suggests slight shimmer or color cycling rather than part movement; appears to be a short repeating loop (~1–2 seconds) if any.
+---
+=== Shadow_Crown_Duke ===
+MOVEMENT: The model parts themselves stay rigid; the change between frames is the whole figure (or camera) rotating ~360°, plus color/shimmer shifts on the cosmetic — no independent flapping or limb movement.
+PLAYER: Standing still (arms/legs static in neutral pose; only yaw rotation of the view).
+POSITION: Head (a jagged crown sitting on top, extending slightly above and around the head) plus a chest/back layer panel with glowing borders covering the torso and wrapping over shoulders/back.
+VISIBILITY: Visible from all angles — crown reads clearly front and back, the torso panel wraps around chest, sides, and back with glowing edges, so it encircles the body.
+ANIMATION: Texture color cycling/shimmer — edges and crown shift between purple, magenta, and pink hues with a subtle glow pulse; it appears to be a smooth repeating loop, roughly a 2–4 second hue cycle synchronized with the rotation preview.
+---
+=== Six_Seven_Wings ===
+MOVEMENT: The "67" model physically rotates around the player between frames — it's a dynamic spinning model, not a static one; the digits sweep from one side, through front and back, around the whole body.
+PLAYER: Standing still (posed identically in every frame, arms at sides).
+POSITION: Back/behind the player as a floating pair of digits ("6" and "7"), large — extending well above the head and beyond the body's width on both sides.
+VISIBILITY: Visible from all angles — front, back, and both sides — since the digits orbit fully around the player rather than sitting on one face; it wraps around the body via rotation.
+ANIMATION: The main animation is the model's rotation around the player (a full orbit loop); the texture also shows a shifting rainbow/holographic edge shimmer on the white digits; it appears to be a continuous repeating loop, roughly a few seconds per full revolution (likely ~2–4 s at typical cosmetic speeds).
+---
+=== Teddy_Head ===
+MOVEMENT: The model parts themselves appear static across frames — the head shape, ears, hat, and muzzle stay rigid; the frames differ by viewpoint/rotation, showing different angles rather than part motion (no flap/swing/rotate).
+PLAYER: Standing still (T-pose/neutral idle pose, arms straight down, identical stance in every frame).
+POSITION: On the head — it's an oversized animal (cat/bear-like) head overlay with a small top hat on top; it extends well beyond the normal head, roughly 1.5–2× head size, with a muzzle/snout protruding forward and ears extending up and to the sides.
+VISIBILITY: Visible from all angles — the contact sheet shows front, both sides, back, and three-quarter views; it fully wraps around the head like a helmet/overlays the entire head, including texture details (face, ears, hat band) on every side.
+ANIMATION: No visible part animation or glow/shimmer detected in these frames; the only change between frames is the viewing angle, suggesting a static model (if anything, only subtle texture variance; no repeating loop is evident).
+---
+=== Turkey_Hat ===
+MOVEMENT: The model geometry appears static across frames; the flame-like plume shape stays fixed with only slight color/brightness variation in the orange/red texture, no flap or rotation of parts.
+PLAYER: Standing still, only the camera orbits around them (frames sweep front, side, back, and top-down angles).
+POSITION: On the head, like a hat/crown sitting on top, with a feather/flame plume sweeping backward and extending roughly one head-length behind and slightly above the head.
+VISIBILITY: Visible from all angles — it wraps around the top of the head, plume pointing back so it's most prominent from front/side/top views and still visible from behind.
+ANIMATION: Primarily texture shimmer — the orange/yellow/red flame colors brighten and shift slightly, suggesting a color-cycling or glowing "fire" loop; no skeletal movement; likely a short repeating cycle of roughly 1–2 seconds.
+---
+=== Vintage_Black_Jeans ===
+MOVEMENT: The model appears static in shape — no flapping, swinging, or rotation of the cosmetic itself; its silhouette and shading stay identical across frames.
+PLAYER: Walking — the arms swing back and forth in alternating walk-cycle poses, while the camera also orbits around the player.
+POSITION: On the upper back/shoulders, sitting like a large blocky pack or shoulder pads attached behind the torso, extending outward roughly one block width behind and to the sides.
+VISIBILITY: Visible from front, back, and both sides — it wraps around the shoulder area and protrudes from the back, so it shows at every angle; from the front it appears as two panels on either shoulder.
+ANIMATION: Nothing animates — no texture cycling, glow, or part movement; the gray flat-shaded cosmetic looks completely static, so no repeating loop or cycle is apparent.
+---
+=== Wow_Frog_Hoodie ===
+MOVEMENT: Model parts are static; only the texture's sparkle/star pixels shift positions and colors between frames (glinting effect), no geometry flapping or swinging
+PLAYER: Standing still (arms in neutral pose, identical posture across all frames)
+POSITION: Chest/torso front — appears to be a decorative graphic (green frog-like face with yellow sparkles) on the front of the torso, extending about half the torso height and most of its width
+VISIBILITY: Only visible from the front; back and side views show plain dark clothing, so it does not wrap around the body
+ANIMATION: Texture-only animation — yellow sparkle/star accents cycle position and brightness (glitter shimmer) around the fixed frog graphic; likely a short repeating loop, roughly 4–8 frames (~1–2 seconds) per visual cycle
+---

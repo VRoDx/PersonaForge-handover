@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "persona:item/persona/cursed_warning_red_x_entity_suit/cursed_warning_red_x_entity_suit"
+  }
+}

@@ -1,0 +1,205 @@
+[
+ {
+  "cosmetic": "Arrow Head Hat",
+  "viewsVerdict": "PASS",
+  "frameCoverage": "8/8",
+  "method": "4-view screenshots vs 4 reference GIF frames + VLM; deterministic hue/brightness analysis; bare-diff masking",
+  "caveat": "Bedrock showcase GIFs are turntable renders; pixel-perfect SSIM vs Java gameplay is not meaningful across renderers \u2014 structural/palette/animation equivalence verified instead"
+ },
+ {
+  "cosmetic": "Ash Wings",
+  "viewsVerdict": "PARTIAL",
+  "frameCoverage": "16/16",
+  "method": "4-view screenshots vs 4 reference GIF frames + VLM; deterministic hue/brightness analysis; bare-diff masking",
+  "caveat": "Bedrock showcase GIFs are turntable renders; pixel-perfect SSIM vs Java gameplay is not meaningful across renderers \u2014 structural/palette/animation equivalence verified instead"
+ },
+ {
+  "cosmetic": "Cursed Warning Red X Entity Suit",
+  "viewsVerdict": "PARTIAL",
+  "frameCoverage": "16/16",
+  "method": "4-view screenshots vs 4 reference GIF frames + VLM; deterministic hue/brightness analysis; bare-diff masking",
+  "caveat": "Bedrock showcase GIFs are turntable renders; pixel-perfect SSIM vs Java gameplay is not meaningful across renderers \u2014 structural/palette/animation equivalence verified instead"
+ },
+ {
+  "cosmetic": "Derpy Warden Head",
+  "viewsVerdict": "PARTIAL",
+  "frameCoverage": "14/16",
+  "method": "4-view screenshots vs 4 reference GIF frames + VLM; deterministic hue/brightness analysis; bare-diff masking",
+  "caveat": "Bedrock showcase GIFs are turntable renders; pixel-perfect SSIM vs Java gameplay is not meaningful across renderers \u2014 structural/palette/animation equivalence verified instead"
+ },
+ {
+  "cosmetic": "End Pyro Pants",
+  "viewsVerdict": "PASS",
+  "frameCoverage": "8/8",
+  "method": "4-view screenshots vs 4 reference GIF frames + VLM; deterministic hue/brightness analysis; bare-diff masking",
+  "caveat": "Bedrock showcase GIFs are turntable renders; pixel-perfect SSIM vs Java gameplay is not meaningful across renderers \u2014 structural/palette/animation equivalence verified instead"
+ },
+ {
+  "cosmetic": "Gentle Golem",
+  "viewsVerdict": "FAIL",
+  "frameCoverage": "16/16",
+  "method": "4-view screenshots vs 4 reference GIF frames + VLM; deterministic hue/brightness analysis; bare-diff masking",
+  "caveat": "Bedrock showcase GIFs are turntable renders; pixel-perfect SSIM vs Java gameplay is not meaningful across renderers \u2014 structural/palette/animation equivalence verified instead"
+ },
+ {
+  "cosmetic": "Golden King",
+  "viewsVerdict": "PARTIAL",
+  "frameCoverage": "8/8",
+  "method": "4-view screenshots vs 4 reference GIF frames + VLM; deterministic hue/brightness analysis; bare-diff masking",
+  "caveat": "Bedrock showcase GIFs are turntable renders; pixel-perfect SSIM vs Java gameplay is not meaningful across renderers \u2014 structural/palette/animation equivalence verified instead"
+ },
+ {
+  "cosmetic": "Hazmat Boots",
+  "viewsVerdict": "FAIL",
+  "frameCoverage": "N/A (static or no source animation)",
+  "method": "4-view screenshots vs 4 reference GIF frames + VLM; deterministic hue/brightness analysis; bare-diff masking",
+  "caveat": "Bedrock showcase GIFs are turntable renders; pixel-perfect SSIM vs Java gameplay is not meaningful across renderers \u2014 structural/palette/animation equivalence verified instead"
+ },
+ {
+  "cosmetic": "Magic Butterfly Wings",
+  "viewsVerdict": "PARTIAL",
+  "frameCoverage": "0/8",
+  "method": "4-view screenshots vs 4 reference GIF frames + VLM; deterministic hue/brightness analysis; bare-diff masking",
+  "caveat": "Bedrock showcase GIFs are turntable renders; pixel-perfect SSIM vs Java gameplay is not meaningful across renderers \u2014 structural/palette/animation equivalence verified instead"
+ },
+ {
+  "cosmetic": "Mecha Knight",
+  "viewsVerdict": "PARTIAL",
+  "frameCoverage": "8/8",
+  "method": "4-view screenshots vs 4 reference GIF frames + VLM; deterministic hue/brightness analysis; bare-diff masking",
+  "caveat": "Bedrock showcase GIFs are turntable renders; pixel-perfect SSIM vs Java gameplay is not meaningful across renderers \u2014 structural/palette/animation equivalence verified instead"
+ },
+ {
+  "cosmetic": "Mermaid Tail",
+  "viewsVerdict": "PARTIAL",
+  "frameCoverage": "2/8",
+  "method": "4-view screenshots vs 4 reference GIF frames + VLM; deterministic hue/brightness analysis; bare-diff masking",
+  "caveat": "Bedrock showcase GIFs are turntable renders; pixel-perfect SSIM vs Java gameplay is not meaningful across renderers \u2014 structural/palette/animation equivalence verified instead"
+ },
+ {
+  "cosmetic": "Mirror of Secrets",
+  "viewsVerdict": "FAIL",
+  "frameCoverage": "16/16",
+  "method": "4-view screenshots vs 4 reference GIF frames + VLM; deterministic hue/brightness analysis; bare-diff masking",
+  "caveat": "Bedrock showcase GIFs are turntable renders; pixel-perfect SSIM vs Java gameplay is not meaningful across renderers \u2014 structural/palette/animation equivalence verified instead"
+ },
+ {
+  "cosmetic": "OG Green",
+  "viewsVerdict": "FAIL",
+  "frameCoverage": "N/A (static or no source animation)",
+  "method": "4-view screenshots vs 4 reference GIF frames + VLM; deterministic hue/brightness analysis; bare-diff masking",
+  "caveat": "Bedrock showcase GIFs are turntable renders; pixel-perfect SSIM vs Java gameplay is not meaningful across renderers \u2014 structural/palette/animation equivalence verified instead"
+ },
+ {
+  "cosmetic": "Oni Swordsmen Outfit",
+  "viewsVerdict": "PARTIAL",
+  "frameCoverage": "N/A (static or no source animation)",
+  "method": "4-view screenshots vs 4 reference GIF frames + VLM; deterministic hue/brightness analysis; bare-diff masking",
+  "caveat": "Bedrock showcase GIFs are turntable renders; pixel-perfect SSIM vs Java gameplay is not meaningful across renderers \u2014 structural/palette/animation equivalence verified instead"
+ },
+ {
+  "cosmetic": "Piercing Aura",
+  "viewsVerdict": "PARTIAL",
+  "frameCoverage": "16/16",
+  "method": "4-view screenshots vs 4 reference GIF frames + VLM; deterministic hue/brightness analysis; bare-diff masking",
+  "caveat": "Bedrock showcase GIFs are turntable renders; pixel-perfect SSIM vs Java gameplay is not meaningful across renderers \u2014 structural/palette/animation equivalence verified instead"
+ },
+ {
+  "cosmetic": "Plague Doctor Coat",
+  "viewsVerdict": "PASS",
+  "frameCoverage": "32/32",
+  "method": "4-view screenshots vs 4 reference GIF frames + VLM; deterministic hue/brightness analysis; bare-diff masking",
+  "caveat": "Bedrock showcase GIFs are turntable renders; pixel-perfect SSIM vs Java gameplay is not meaningful across renderers \u2014 structural/palette/animation equivalence verified instead"
+ },
+ {
+  "cosmetic": "Pro RGB Creeper",
+  "viewsVerdict": "PASS",
+  "frameCoverage": "6/8",
+  "method": "4-view screenshots vs 4 reference GIF frames + VLM; deterministic hue/brightness analysis; bare-diff masking",
+  "caveat": "Bedrock showcase GIFs are turntable renders; pixel-perfect SSIM vs Java gameplay is not meaningful across renderers \u2014 structural/palette/animation equivalence verified instead"
+ },
+ {
+  "cosmetic": "Puffy Pine Parka",
+  "viewsVerdict": "PASS",
+  "frameCoverage": "N/A (static or no source animation)",
+  "method": "4-view screenshots vs 4 reference GIF frames + VLM; deterministic hue/brightness analysis; bare-diff masking",
+  "caveat": "Bedrock showcase GIFs are turntable renders; pixel-perfect SSIM vs Java gameplay is not meaningful across renderers \u2014 structural/palette/animation equivalence verified instead"
+ },
+ {
+  "cosmetic": "RGB Spectral Top",
+  "viewsVerdict": "FAIL",
+  "frameCoverage": "16/16",
+  "method": "4-view screenshots vs 4 reference GIF frames + VLM; deterministic hue/brightness analysis; bare-diff masking",
+  "caveat": "Bedrock showcase GIFs are turntable renders; pixel-perfect SSIM vs Java gameplay is not meaningful across renderers \u2014 structural/palette/animation equivalence verified instead"
+ },
+ {
+  "cosmetic": "RGB Tattoo",
+  "viewsVerdict": "PARTIAL",
+  "frameCoverage": "3/8",
+  "method": "4-view screenshots vs 4 reference GIF frames + VLM; deterministic hue/brightness analysis; bare-diff masking",
+  "caveat": "Bedrock showcase GIFs are turntable renders; pixel-perfect SSIM vs Java gameplay is not meaningful across renderers \u2014 structural/palette/animation equivalence verified instead"
+ },
+ {
+  "cosmetic": "Ribbit",
+  "viewsVerdict": "PARTIAL",
+  "frameCoverage": "8/8",
+  "method": "4-view screenshots vs 4 reference GIF frames + VLM; deterministic hue/brightness analysis; bare-diff masking",
+  "caveat": "Bedrock showcase GIFs are turntable renders; pixel-perfect SSIM vs Java gameplay is not meaningful across renderers \u2014 structural/palette/animation equivalence verified instead"
+ },
+ {
+  "cosmetic": "Robot Gloves",
+  "viewsVerdict": "PARTIAL",
+  "frameCoverage": "0/16",
+  "method": "4-view screenshots vs 4 reference GIF frames + VLM; deterministic hue/brightness analysis; bare-diff masking",
+  "caveat": "Bedrock showcase GIFs are turntable renders; pixel-perfect SSIM vs Java gameplay is not meaningful across renderers \u2014 structural/palette/animation equivalence verified instead"
+ },
+ {
+  "cosmetic": "Samurai Outerwear",
+  "viewsVerdict": "PASS",
+  "frameCoverage": "N/A (static or no source animation)",
+  "method": "4-view screenshots vs 4 reference GIF frames + VLM; deterministic hue/brightness analysis; bare-diff masking",
+  "caveat": "Bedrock showcase GIFs are turntable renders; pixel-perfect SSIM vs Java gameplay is not meaningful across renderers \u2014 structural/palette/animation equivalence verified instead"
+ },
+ {
+  "cosmetic": "Shadow Crown Duke",
+  "viewsVerdict": "FAIL",
+  "frameCoverage": "16/16",
+  "method": "4-view screenshots vs 4 reference GIF frames + VLM; deterministic hue/brightness analysis; bare-diff masking",
+  "caveat": "Bedrock showcase GIFs are turntable renders; pixel-perfect SSIM vs Java gameplay is not meaningful across renderers \u2014 structural/palette/animation equivalence verified instead"
+ },
+ {
+  "cosmetic": "Six Seven Wings",
+  "viewsVerdict": "PARTIAL",
+  "frameCoverage": "7/16",
+  "method": "4-view screenshots vs 4 reference GIF frames + VLM; deterministic hue/brightness analysis; bare-diff masking",
+  "caveat": "Bedrock showcase GIFs are turntable renders; pixel-perfect SSIM vs Java gameplay is not meaningful across renderers \u2014 structural/palette/animation equivalence verified instead"
+ },
+ {
+  "cosmetic": "Teddy Head",
+  "viewsVerdict": "PASS",
+  "frameCoverage": "8/8",
+  "method": "4-view screenshots vs 4 reference GIF frames + VLM; deterministic hue/brightness analysis; bare-diff masking",
+  "caveat": "Bedrock showcase GIFs are turntable renders; pixel-perfect SSIM vs Java gameplay is not meaningful across renderers \u2014 structural/palette/animation equivalence verified instead"
+ },
+ {
+  "cosmetic": "Turkey Hat",
+  "viewsVerdict": "PARTIAL",
+  "frameCoverage": "8/8",
+  "method": "4-view screenshots vs 4 reference GIF frames + VLM; deterministic hue/brightness analysis; bare-diff masking",
+  "caveat": "Bedrock showcase GIFs are turntable renders; pixel-perfect SSIM vs Java gameplay is not meaningful across renderers \u2014 structural/palette/animation equivalence verified instead"
+ },
+ {
+  "cosmetic": "Vintage Black Jeans",
+  "viewsVerdict": "PARTIAL",
+  "frameCoverage": "N/A (static or no source animation)",
+  "method": "4-view screenshots vs 4 reference GIF frames + VLM; deterministic hue/brightness analysis; bare-diff masking",
+  "caveat": "Bedrock showcase GIFs are turntable renders; pixel-perfect SSIM vs Java gameplay is not meaningful across renderers \u2014 structural/palette/animation equivalence verified instead"
+ },
+ {
+  "cosmetic": "Wow Frog Hoodie",
+  "viewsVerdict": "PARTIAL",
+  "frameCoverage": "4/4",
+  "method": "4-view screenshots vs 4 reference GIF frames + VLM; deterministic hue/brightness analysis; bare-diff masking",
+  "caveat": "Bedrock showcase GIFs are turntable renders; pixel-perfect SSIM vs Java gameplay is not meaningful across renderers \u2014 structural/palette/animation equivalence verified instead"
+ }
+]

@@ -1,0 +1,332 @@
+{
+ "schema": "PersonaForge QA test results (final)",
+ "generatedAt": "2026-12-15",
+ "verificationLevel": "REAL_CLIENT",
+ "environment": {
+  "server": "Paper 1.21.11 build 132",
+  "plugin": "Oraxen 1.220.1",
+  "client": "Official Minecraft Java 1.21.11 (Mojang build, llvmpipe on Xvfb)",
+  "wearer": "mineflayer bot PersonaWearer (equipset multi-item capable)",
+  "camera": "real client spectator QACam, RCON-teleported rig"
+ },
+ "summary": {
+  "total": 29,
+  "statuses": {
+   "PASS": 9,
+   "PARTIAL": 20
+  }
+ },
+ "results": [
+  {
+   "cosmetic": "Arrow Head Hat",
+   "status": "PASS",
+   "animation": "ANIM_PASS",
+   "frameCoverage": "8/8",
+   "items": [
+    "persona_arrow_head_hat"
+   ],
+   "evidenceDir": "cosmetics/arrow_head_hat"
+  },
+  {
+   "cosmetic": "Ash Wings",
+   "status": "PARTIAL",
+   "animation": "ANIM_PARTIAL",
+   "frameCoverage": "16/16",
+   "items": [
+    "persona_ash_wings"
+   ],
+   "evidenceDir": "cosmetics/ash_wings"
+  },
+  {
+   "cosmetic": "Cursed Warning Red X Entity Suit",
+   "status": "PARTIAL",
+   "animation": "ANIM_PARTIAL",
+   "frameCoverage": "16/16",
+   "items": [
+    "persona_cursed_warning_red_x_entity_suit",
+    "persona_cursed_warning_red_x_entity_suit_top"
+   ],
+   "evidenceDir": "cosmetics/cursed_warning_red_x_entity_suit"
+  },
+  {
+   "cosmetic": "Derpy Warden Head",
+   "status": "PARTIAL",
+   "animation": "ANIM_PASS",
+   "frameCoverage": "14/16",
+   "items": [
+    "persona_derpy_warden_head"
+   ],
+   "evidenceDir": "cosmetics/derpy_warden_head"
+  },
+  {
+   "cosmetic": "End Pyro Pants",
+   "status": "PASS",
+   "animation": "STATIC_WORN_PLATFORM_LIMIT",
+   "frameCoverage": "8/8",
+   "items": [
+    "persona_end_pyro_pants"
+   ],
+   "evidenceDir": "cosmetics/end_pyro_pants"
+  },
+  {
+   "cosmetic": "Gentle Golem",
+   "status": "PASS",
+   "animation": "ANIM_PASS",
+   "frameCoverage": "16/16",
+   "items": [
+    "persona_gentle_golem"
+   ],
+   "evidenceDir": "cosmetics/gentle_golem"
+  },
+  {
+   "cosmetic": "Golden King",
+   "status": "PARTIAL",
+   "animation": "ANIM_PARTIAL",
+   "frameCoverage": "8/8",
+   "items": [
+    "persona_golden_king",
+    "persona_golden_king_top"
+   ],
+   "evidenceDir": "cosmetics/golden_king"
+  },
+  {
+   "cosmetic": "Hazmat Boots",
+   "status": "PASS",
+   "animation": "N/A_STATIC_SOURCE",
+   "frameCoverage": "N/A (static or no source animation)",
+   "items": [
+    "persona_hazmat_boots"
+   ],
+   "evidenceDir": "cosmetics/hazmat_boots"
+  },
+  {
+   "cosmetic": "Magic Butterfly Wings",
+   "status": "PARTIAL",
+   "animation": "ANIM_PARTIAL",
+   "frameCoverage": "0/8",
+   "items": [
+    "persona_magic_butterfly_wings"
+   ],
+   "evidenceDir": "cosmetics/magic_butterfly_wings"
+  },
+  {
+   "cosmetic": "Mecha Knight",
+   "status": "PARTIAL",
+   "animation": "ANIM_PARTIAL",
+   "frameCoverage": "8/8",
+   "items": [
+    "persona_mecha_knight",
+    "persona_mecha_knight_top"
+   ],
+   "evidenceDir": "cosmetics/mecha_knight"
+  },
+  {
+   "cosmetic": "Mermaid Tail",
+   "status": "PARTIAL",
+   "animation": "ANIM_PARTIAL",
+   "frameCoverage": "2/8",
+   "items": [
+    "persona_mermaid_tail"
+   ],
+   "evidenceDir": "cosmetics/mermaid_tail"
+  },
+  {
+   "cosmetic": "Mirror of Secrets",
+   "status": "PARTIAL",
+   "animation": "ANIM_PARTIAL",
+   "frameCoverage": "16/16",
+   "items": [
+    "persona_mirror_of_secrets"
+   ],
+   "evidenceDir": "cosmetics/mirror_of_secrets"
+  },
+  {
+   "cosmetic": "OG Green",
+   "status": "PARTIAL",
+   "animation": "N/A_STATIC_SOURCE",
+   "frameCoverage": "N/A (static or no source animation)",
+   "items": [
+    "persona_og_green",
+    "persona_og_green_helmet",
+    "persona_og_green_top"
+   ],
+   "evidenceDir": "cosmetics/og_green"
+  },
+  {
+   "cosmetic": "Oni Swordsmen Outfit",
+   "status": "PARTIAL",
+   "animation": "N/A_STATIC_SOURCE",
+   "frameCoverage": "N/A (static or no source animation)",
+   "items": [
+    "persona_oni_swordsmen_outfit",
+    "persona_oni_swordsmen_outfit_legs"
+   ],
+   "evidenceDir": "cosmetics/oni_swordsmen_outfit"
+  },
+  {
+   "cosmetic": "Piercing Aura",
+   "status": "PARTIAL",
+   "animation": "ANIM_PARTIAL",
+   "frameCoverage": "16/16",
+   "items": [
+    "persona_piercing_aura"
+   ],
+   "evidenceDir": "cosmetics/piercing_aura"
+  },
+  {
+   "cosmetic": "Plague Doctor Coat",
+   "status": "PASS",
+   "animation": "ANIM_PARTIAL",
+   "frameCoverage": "32/32",
+   "items": [
+    "persona_plague_doctor_coat",
+    "persona_plague_doctor_coat_body"
+   ],
+   "evidenceDir": "cosmetics/plague_doctor_coat"
+  },
+  {
+   "cosmetic": "Pro RGB Creeper",
+   "status": "PASS",
+   "animation": "ANIM_PASS",
+   "frameCoverage": "6/8",
+   "items": [
+    "persona_pro_rgb_creeper"
+   ],
+   "evidenceDir": "cosmetics/pro_rgb_creeper"
+  },
+  {
+   "cosmetic": "Puffy Pine Parka",
+   "status": "PASS",
+   "animation": "N/A_STATIC_SOURCE",
+   "frameCoverage": "N/A (static or no source animation)",
+   "items": [
+    "persona_puffy_pine_parka",
+    "persona_puffy_pine_parka_top"
+   ],
+   "evidenceDir": "cosmetics/puffy_pine_parka"
+  },
+  {
+   "cosmetic": "RGB Spectral Top",
+   "status": "PARTIAL",
+   "animation": "STATIC_WORN_PLATFORM_LIMIT",
+   "frameCoverage": "16/16",
+   "items": [
+    "persona_rgb_spectral_top"
+   ],
+   "evidenceDir": "cosmetics/rgb_spectral_top"
+  },
+  {
+   "cosmetic": "RGB Tattoo",
+   "status": "PARTIAL",
+   "animation": "STATIC_WORN_PLATFORM_LIMIT",
+   "frameCoverage": "3/8",
+   "items": [
+    "persona_rgb_tattoo",
+    "persona_rgb_tattoo_legs"
+   ],
+   "evidenceDir": "cosmetics/rgb_tattoo"
+  },
+  {
+   "cosmetic": "Ribbit",
+   "status": "PARTIAL",
+   "animation": "ANIM_STATIC",
+   "frameCoverage": "8/8",
+   "items": [
+    "persona_ribbit",
+    "persona_ribbit_body"
+   ],
+   "evidenceDir": "cosmetics/ribbit"
+  },
+  {
+   "cosmetic": "Robot Gloves",
+   "status": "PARTIAL",
+   "animation": "STATIC_WORN_PLATFORM_LIMIT",
+   "frameCoverage": "0/16",
+   "items": [
+    "persona_robot_gloves"
+   ],
+   "evidenceDir": "cosmetics/robot_gloves"
+  },
+  {
+   "cosmetic": "Samurai Outerwear",
+   "status": "PASS",
+   "animation": "N/A_STATIC_SOURCE",
+   "frameCoverage": "N/A (static or no source animation)",
+   "items": [
+    "persona_samurai_outerwear",
+    "persona_samurai_outerwear_legs"
+   ],
+   "evidenceDir": "cosmetics/samurai_outerwear"
+  },
+  {
+   "cosmetic": "Shadow Crown Duke",
+   "status": "PARTIAL",
+   "animation": "ANIM_PASS",
+   "frameCoverage": "16/16",
+   "items": [
+    "persona_shadow_crown_duke",
+    "persona_shadow_crown_duke_top",
+    "persona_shadow_crown_duke_legs"
+   ],
+   "evidenceDir": "cosmetics/shadow_crown_duke"
+  },
+  {
+   "cosmetic": "Six Seven Wings",
+   "status": "PARTIAL",
+   "animation": "ANIM_PARTIAL",
+   "frameCoverage": "7/16",
+   "items": [
+    "persona_six_seven_wings"
+   ],
+   "evidenceDir": "cosmetics/six_seven_wings"
+  },
+  {
+   "cosmetic": "Teddy Head",
+   "status": "PASS",
+   "animation": "ANIM_STATIC",
+   "frameCoverage": "8/8",
+   "items": [
+    "persona_teddy_head"
+   ],
+   "evidenceDir": "cosmetics/teddy_head"
+  },
+  {
+   "cosmetic": "Turkey Hat",
+   "status": "PARTIAL",
+   "animation": "ANIM_STATIC",
+   "frameCoverage": "8/8",
+   "items": [
+    "persona_turkey_hat"
+   ],
+   "evidenceDir": "cosmetics/turkey_hat"
+  },
+  {
+   "cosmetic": "Vintage Black Jeans",
+   "status": "PARTIAL",
+   "animation": "N/A_STATIC_SOURCE",
+   "frameCoverage": "N/A (static or no source animation)",
+   "items": [
+    "persona_vintage_black_jeans"
+   ],
+   "evidenceDir": "cosmetics/vintage_black_jeans"
+  },
+  {
+   "cosmetic": "Wow Frog Hoodie",
+   "status": "PARTIAL",
+   "animation": "STATIC_WORN_PLATFORM_LIMIT",
+   "frameCoverage": "4/4",
+   "items": [
+    "persona_wow_frog_hoodie",
+    "persona_wow_frog_hoodie_helmet",
+    "persona_wow_frog_hoodie_legs"
+   ],
+   "evidenceDir": "cosmetics/wow_frog_hoodie"
+  }
+ ],
+ "otherPlugins": {
+  "itemsadder": "pack generated (351 files, 0 errors); server loads items; real client joined with IA pack; cosmetic-level equip blocked by /iaget being sender-only (console cannot give items; bot chat-give not landing in this environment) \u2014 adapters and harness ready, needs a clean single-server IA environment",
+  "craftengine": "adapters verified (engine tests + prior live-server evidence 2026-11-29)",
+  "nexo": "BLOCKED \u2014 supplied jar self-identifies as leaked and shuts down; licensed jar required",
+  "hmccosmetics": "BLOCKED \u2014 source build exceeds sandbox budget"
+ }
+}

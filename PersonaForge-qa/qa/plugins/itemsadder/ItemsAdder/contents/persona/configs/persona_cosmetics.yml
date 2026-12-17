@@ -1,0 +1,494 @@
+info:
+  namespace: persona
+equipments:
+  cursed_warning_red_x_entity_suit_top:
+    type: armor
+    layer_1: armor/cursed_warning_red_x_entity_suit_top/layer_1
+    layer_2: armor/cursed_warning_red_x_entity_suit_top/layer_2
+  end_pyro_pants:
+    type: armor
+    layer_1: armor/end_pyro_pants/layer_1
+    layer_2: armor/end_pyro_pants/layer_2
+  golden_king_top:
+    type: armor
+    layer_1: armor/golden_king_top/layer_1
+    layer_2: armor/golden_king_top/layer_2
+  hazmat_boots:
+    type: armor
+    layer_1: armor/hazmat_boots/layer_1
+    layer_2: armor/hazmat_boots/layer_2
+  mecha_knight_top:
+    type: armor
+    layer_1: armor/mecha_knight_top/layer_1
+    layer_2: armor/mecha_knight_top/layer_2
+  og_green_top:
+    type: armor
+    layer_1: armor/og_green_top/layer_1
+    layer_2: armor/og_green_top/layer_2
+  og_green:
+    type: armor
+    layer_1: armor/og_green/layer_1
+    layer_2: armor/og_green/layer_2
+  oni_swordsmen_outfit:
+    type: armor
+    layer_1: armor/oni_swordsmen_outfit/layer_1
+    layer_2: armor/oni_swordsmen_outfit/layer_2
+  oni_swordsmen_outfit_legs:
+    type: armor
+    layer_1: armor/oni_swordsmen_outfit_legs/layer_1
+    layer_2: armor/oni_swordsmen_outfit_legs/layer_2
+  plague_doctor_coat_body:
+    type: armor
+    layer_1: armor/plague_doctor_coat_body/layer_1
+    layer_2: armor/plague_doctor_coat_body/layer_2
+  puffy_pine_parka_top:
+    type: armor
+    layer_1: armor/puffy_pine_parka_top/layer_1
+    layer_2: armor/puffy_pine_parka_top/layer_2
+  rgb_spectral_top:
+    type: armor
+    layer_1: armor/rgb_spectral_top/layer_1
+    layer_2: armor/rgb_spectral_top/layer_2
+  rgb_tattoo:
+    type: armor
+    layer_1: armor/rgb_tattoo/layer_1
+    layer_2: armor/rgb_tattoo/layer_2
+  rgb_tattoo_legs:
+    type: armor
+    layer_1: armor/rgb_tattoo_legs/layer_1
+    layer_2: armor/rgb_tattoo_legs/layer_2
+  ribbit_body:
+    type: armor
+    layer_1: armor/ribbit_body/layer_1
+    layer_2: armor/ribbit_body/layer_2
+  robot_gloves:
+    type: armor
+    layer_1: armor/robot_gloves/layer_1
+    layer_2: armor/robot_gloves/layer_2
+  samurai_outerwear:
+    type: armor
+    layer_1: armor/samurai_outerwear/layer_1
+    layer_2: armor/samurai_outerwear/layer_2
+  samurai_outerwear_legs:
+    type: armor
+    layer_1: armor/samurai_outerwear_legs/layer_1
+    layer_2: armor/samurai_outerwear_legs/layer_2
+  shadow_crown_duke_top:
+    type: armor
+    layer_1: armor/shadow_crown_duke_top/layer_1
+    layer_2: armor/shadow_crown_duke_top/layer_2
+  shadow_crown_duke_legs:
+    type: armor
+    layer_1: armor/shadow_crown_duke_legs/layer_1
+    layer_2: armor/shadow_crown_duke_legs/layer_2
+  vintage_black_jeans:
+    type: armor
+    layer_1: armor/vintage_black_jeans/layer_1
+    layer_2: armor/vintage_black_jeans/layer_2
+  wow_frog_hoodie:
+    type: armor
+    layer_1: armor/wow_frog_hoodie/layer_1
+    layer_2: armor/wow_frog_hoodie/layer_2
+  wow_frog_hoodie_legs:
+    type: armor
+    layer_1: armor/wow_frog_hoodie_legs/layer_1
+    layer_2: armor/wow_frog_hoodie_legs/layer_2
+items:
+  arrow_head_hat:
+    name: Arrow Head Hat
+    material: PAPER
+    graphics:
+      icon: item/persona/arrow_head_hat/arrowhead
+      model: item/persona/arrow_head_hat
+    behaviours:
+      hat: true
+  ash_wings:
+    name: Ash Wings
+    material: PAPER
+    graphics:
+      icon: item/persona/ash_wings/texture
+      model: item/persona/ash_wings
+    behaviours:
+      hat: true
+  cursed_warning_red_x_entity_suit:
+    name: Cursed Warning Red X Entity Suit
+    material: PAPER
+    graphics:
+      icon: item/persona/cursed_warning_red_x_entity_suit/cursed_warning_red_x_entity_suit
+      model: item/persona/cursed_warning_red_x_entity_suit
+    behaviours:
+      hat: true
+  cursed_warning_red_x_entity_suit_top:
+    name: Cursed Warning Red X Entity Suit — Top
+    material: IRON_CHESTPLATE
+    graphics:
+      icon: item/persona/cursed_warning_red_x_entity_suit/cursed_warning_red_x_entity_suit
+      model: item/persona/cursed_warning_red_x_entity_suit_top
+    equipment:
+      id: persona:cursed_warning_red_x_entity_suit_top
+      slot_attribute_modifiers:
+        armor: 0
+  derpy_warden_head:
+    name: Derpy Warden Head
+    material: PAPER
+    graphics:
+      icon: item/persona/derpy_warden_head/texture
+      model: item/persona/derpy_warden_head
+    behaviours:
+      hat: true
+  end_pyro_pants:
+    name: End Pyro Pants
+    material: IRON_LEGGINGS
+    graphics:
+      icon: item/persona/end_pyro_pants/texture
+      model: item/persona/end_pyro_pants
+    equipment:
+      id: persona:end_pyro_pants
+      slot_attribute_modifiers:
+        armor: 0
+  gentle_golem:
+    name: Gentle Golem
+    material: PAPER
+    graphics:
+      icon: item/persona/gentle_golem/gentle_golem
+      model: item/persona/gentle_golem
+    behaviours:
+      hat: true
+  golden_king:
+    name: Golden King
+    material: PAPER
+    graphics:
+      icon: item/persona/golden_king/cube
+      model: item/persona/golden_king
+    behaviours:
+      hat: true
+  golden_king_top:
+    name: Golden King — Top
+    material: IRON_CHESTPLATE
+    graphics:
+      icon: item/persona/golden_king/cube
+      model: item/persona/golden_king_top
+    equipment:
+      id: persona:golden_king_top
+      slot_attribute_modifiers:
+        armor: 0
+  hazmat_boots:
+    name: Hazmat Boots
+    material: IRON_BOOTS
+    graphics:
+      icon: item/persona/hazmat_boots/_icon
+      model: item/persona/hazmat_boots
+    equipment:
+      id: persona:hazmat_boots
+      slot_attribute_modifiers:
+        armor: 0
+  magic_butterfly_wings:
+    name: Magic Butterfly Wings
+    material: PAPER
+    graphics:
+      icon: item/persona/magic_butterfly_wings/texture
+      model: item/persona/magic_butterfly_wings
+    behaviours:
+      hat: true
+  mecha_knight:
+    name: Mecha Knight
+    material: PAPER
+    graphics:
+      icon: item/persona/mecha_knight/cubess
+      model: item/persona/mecha_knight
+    behaviours:
+      hat: true
+  mecha_knight_top:
+    name: Mecha Knight — Top
+    material: IRON_CHESTPLATE
+    graphics:
+      icon: item/persona/mecha_knight/cubess
+      model: item/persona/mecha_knight_top
+    equipment:
+      id: persona:mecha_knight_top
+      slot_attribute_modifiers:
+        armor: 0
+  mermaid_tail:
+    name: Mermaid Tail
+    material: PAPER
+    graphics:
+      icon: item/persona/mermaid_tail/texture
+      model: item/persona/mermaid_tail
+    behaviours:
+      hat: true
+  mirror_of_secrets:
+    name: Mirror of Secrets
+    material: PAPER
+    graphics:
+      icon: item/persona/mirror_of_secrets/texture
+      model: item/persona/mirror_of_secrets
+    behaviours:
+      hat: true
+  og_green_helmet:
+    name: OG Green — Head
+    material: PAPER
+    graphics:
+      icon: item/persona/og_green_helmet/_icon
+      model: item/persona/og_green_helmet
+    behaviours:
+      hat: true
+  og_green_top:
+    name: OG Green — Top
+    material: IRON_CHESTPLATE
+    graphics:
+      icon: item/persona/og_green_top/_icon
+      model: item/persona/og_green_top
+    equipment:
+      id: persona:og_green_top
+      slot_attribute_modifiers:
+        armor: 0
+  og_green:
+    name: OG Green
+    material: IRON_LEGGINGS
+    graphics:
+      icon: item/persona/og_green/_icon
+      model: item/persona/og_green
+    equipment:
+      id: persona:og_green
+      slot_attribute_modifiers:
+        armor: 0
+  oni_swordsmen_outfit:
+    name: Oni Swordsmen Outfit
+    material: IRON_CHESTPLATE
+    graphics:
+      icon: item/persona/oni_swordsmen_outfit/_icon
+      model: item/persona/oni_swordsmen_outfit
+    equipment:
+      id: persona:oni_swordsmen_outfit
+      slot_attribute_modifiers:
+        armor: 0
+  oni_swordsmen_outfit_legs:
+    name: Oni Swordsmen Outfit — Legs
+    material: IRON_LEGGINGS
+    graphics:
+      icon: item/persona/oni_swordsmen_outfit_legs/_icon
+      model: item/persona/oni_swordsmen_outfit_legs
+    equipment:
+      id: persona:oni_swordsmen_outfit_legs
+      slot_attribute_modifiers:
+        armor: 0
+  piercing_aura:
+    name: Piercing Aura
+    material: PAPER
+    graphics:
+      icon: item/persona/piercing_aura/texture_sheet
+      model: item/persona/piercing_aura
+    behaviours:
+      hat: true
+  plague_doctor_coat:
+    name: Plague Doctor Coat
+    material: PAPER
+    graphics:
+      icon: item/persona/plague_doctor_coat/texture_plague_doctor_c
+      model: item/persona/plague_doctor_coat
+    behaviours:
+      hat: true
+  plague_doctor_coat_body:
+    name: Plague Doctor Coat — Body
+    material: IRON_CHESTPLATE
+    graphics:
+      icon: item/persona/plague_doctor_coat/texture_plague_doctor_c
+      model: item/persona/plague_doctor_coat_body
+    equipment:
+      id: persona:plague_doctor_coat_body
+      slot_attribute_modifiers:
+        armor: 0
+  pro_rgb_creeper:
+    name: Pro RGB Creeper
+    material: PAPER
+    graphics:
+      icon: item/persona/pro_rgb_creeper/texture
+      model: item/persona/pro_rgb_creeper
+    behaviours:
+      hat: true
+  puffy_pine_parka:
+    name: Puffy Pine Parka
+    material: PAPER
+    graphics:
+      icon: item/persona/puffy_pine_parka/_icon
+      model: item/persona/puffy_pine_parka
+    behaviours:
+      hat: true
+  puffy_pine_parka_top:
+    name: Puffy Pine Parka — Top
+    material: IRON_CHESTPLATE
+    graphics:
+      icon: item/persona/puffy_pine_parka_top/_icon
+      model: item/persona/puffy_pine_parka_top
+    equipment:
+      id: persona:puffy_pine_parka_top
+      slot_attribute_modifiers:
+        armor: 0
+  rgb_spectral_top:
+    name: RGB Spectral Top
+    material: IRON_CHESTPLATE
+    graphics:
+      icon: item/persona/rgb_spectral_top/texture
+      model: item/persona/rgb_spectral_top
+    equipment:
+      id: persona:rgb_spectral_top
+      slot_attribute_modifiers:
+        armor: 0
+  rgb_tattoo:
+    name: RGB Tattoo
+    material: IRON_CHESTPLATE
+    graphics:
+      icon: item/persona/rgb_tattoo/body
+      model: item/persona/rgb_tattoo
+    equipment:
+      id: persona:rgb_tattoo
+      slot_attribute_modifiers:
+        armor: 0
+  rgb_tattoo_legs:
+    name: RGB Tattoo — Legs
+    material: IRON_LEGGINGS
+    graphics:
+      icon: item/persona/rgb_tattoo/body
+      model: item/persona/rgb_tattoo_legs
+    equipment:
+      id: persona:rgb_tattoo_legs
+      slot_attribute_modifiers:
+        armor: 0
+  ribbit:
+    name: Ribbit
+    material: PAPER
+    graphics:
+      icon: item/persona/ribbit/head
+      model: item/persona/ribbit
+    behaviours:
+      hat: true
+  ribbit_body:
+    name: Ribbit — Body
+    material: IRON_CHESTPLATE
+    graphics:
+      icon: item/persona/ribbit/head
+      model: item/persona/ribbit_body
+    equipment:
+      id: persona:ribbit_body
+      slot_attribute_modifiers:
+        armor: 0
+  robot_gloves:
+    name: Robot Gloves
+    material: IRON_CHESTPLATE
+    graphics:
+      icon: item/persona/robot_gloves/texture
+      model: item/persona/robot_gloves
+    equipment:
+      id: persona:robot_gloves
+      slot_attribute_modifiers:
+        armor: 0
+  samurai_outerwear:
+    name: Samurai Outerwear
+    material: IRON_CHESTPLATE
+    graphics:
+      icon: item/persona/samurai_outerwear/_icon
+      model: item/persona/samurai_outerwear
+    equipment:
+      id: persona:samurai_outerwear
+      slot_attribute_modifiers:
+        armor: 0
+  samurai_outerwear_legs:
+    name: Samurai Outerwear — Legs
+    material: IRON_LEGGINGS
+    graphics:
+      icon: item/persona/samurai_outerwear_legs/_icon
+      model: item/persona/samurai_outerwear_legs
+    equipment:
+      id: persona:samurai_outerwear_legs
+      slot_attribute_modifiers:
+        armor: 0
+  shadow_crown_duke:
+    name: Shadow Crown Duke
+    material: PAPER
+    graphics:
+      icon: item/persona/shadow_crown_duke/head
+      model: item/persona/shadow_crown_duke
+    behaviours:
+      hat: true
+  shadow_crown_duke_top:
+    name: Shadow Crown Duke — Top
+    material: IRON_CHESTPLATE
+    graphics:
+      icon: item/persona/shadow_crown_duke/head
+      model: item/persona/shadow_crown_duke_top
+    equipment:
+      id: persona:shadow_crown_duke_top
+      slot_attribute_modifiers:
+        armor: 0
+  shadow_crown_duke_legs:
+    name: Shadow Crown Duke — Legs
+    material: IRON_LEGGINGS
+    graphics:
+      icon: item/persona/shadow_crown_duke/head
+      model: item/persona/shadow_crown_duke_legs
+    equipment:
+      id: persona:shadow_crown_duke_legs
+      slot_attribute_modifiers:
+        armor: 0
+  six_seven_wings:
+    name: Six Seven Wings
+    material: PAPER
+    graphics:
+      icon: item/persona/six_seven_wings/texture
+      model: item/persona/six_seven_wings
+    behaviours:
+      hat: true
+  teddy_head:
+    name: Teddy Head
+    material: PAPER
+    graphics:
+      icon: item/persona/teddy_head/teddyhead
+      model: item/persona/teddy_head
+    behaviours:
+      hat: true
+  turkey_hat:
+    name: Turkey Hat
+    material: PAPER
+    graphics:
+      icon: item/persona/turkey_hat/texture
+      model: item/persona/turkey_hat
+    behaviours:
+      hat: true
+  vintage_black_jeans:
+    name: Vintage Black Jeans
+    material: IRON_LEGGINGS
+    graphics:
+      icon: item/persona/vintage_black_jeans/_icon
+      model: item/persona/vintage_black_jeans
+    equipment:
+      id: persona:vintage_black_jeans
+      slot_attribute_modifiers:
+        armor: 0
+  wow_frog_hoodie_helmet:
+    name: Wow Frog Hoodie — Head
+    material: PAPER
+    graphics:
+      icon: item/persona/wow_frog_hoodie/body
+      model: item/persona/wow_frog_hoodie_helmet
+    behaviours:
+      hat: true
+  wow_frog_hoodie:
+    name: Wow Frog Hoodie
+    material: IRON_CHESTPLATE
+    graphics:
+      icon: item/persona/wow_frog_hoodie/body
+      model: item/persona/wow_frog_hoodie
+    equipment:
+      id: persona:wow_frog_hoodie
+      slot_attribute_modifiers:
+        armor: 0
+  wow_frog_hoodie_legs:
+    name: Wow Frog Hoodie — Legs
+    material: IRON_LEGGINGS
+    graphics:
+      icon: item/persona/wow_frog_hoodie/body
+      model: item/persona/wow_frog_hoodie_legs
+    equipment:
+      id: persona:wow_frog_hoodie_legs
+      slot_attribute_modifiers:
+        armor: 0

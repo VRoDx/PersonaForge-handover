@@ -1,0 +1,582 @@
+[
+ {
+  "cosmetic": "Arrow Head Hat",
+  "atlasFrames": 8,
+  "expectedCycleMs": 800,
+  "deterministic": {
+   "liveness": "STATIC",
+   "circularVariance": 0.0006,
+   "hueSpreadRad": 0.119,
+   "brightnessRelStd": 0.019,
+   "brightnessAutocorr": 0.821,
+   "autocorrBest": 0.862,
+   "autocorrAtExpected": 0.1,
+   "estCycleMs": 100,
+   "expectedCycleMs": 800,
+   "frames": 50
+  },
+  "vlm": "ANIM_PASS",
+  "frameCoverage": "8/8",
+  "wornAnimationPossible": true
+ },
+ {
+  "cosmetic": "Ash Wings",
+  "atlasFrames": 16,
+  "expectedCycleMs": 1600,
+  "deterministic": {
+   "liveness": "SUBTLE_BRIGHTNESS",
+   "circularVariance": 0.0003,
+   "hueSpreadRad": 0.08,
+   "brightnessRelStd": 0.0363,
+   "brightnessAutocorr": 0.997,
+   "autocorrBest": 0.609,
+   "autocorrAtExpected": 0.241,
+   "estCycleMs": 100,
+   "expectedCycleMs": 1600,
+   "frames": 50
+  },
+  "vlm": "ANIM_FAIL",
+  "frameCoverage": "16/16",
+  "wornAnimationPossible": true
+ },
+ {
+  "cosmetic": "Cursed Warning Red X Entity Suit",
+  "atlasFrames": 16,
+  "expectedCycleMs": 1600,
+  "deterministic": {
+   "liveness": "ANIMATED_HUE",
+   "circularVariance": 0.0224,
+   "hueSpreadRad": 0.71,
+   "brightnessRelStd": 0.2636,
+   "brightnessAutocorr": 0.751,
+   "autocorrBest": 0.975,
+   "autocorrAtExpected": 0.189,
+   "estCycleMs": 4700,
+   "expectedCycleMs": 1600,
+   "frames": 50
+  },
+  "vlm": "ANIM_PARTIAL",
+  "frameCoverage": "16/16",
+  "wornAnimationPossible": true
+ },
+ {
+  "cosmetic": "Derpy Warden Head",
+  "atlasFrames": 16,
+  "expectedCycleMs": 1600,
+  "deterministic": {
+   "liveness": "SUBTLE_HUE",
+   "circularVariance": 0.01,
+   "hueSpreadRad": 0.461,
+   "brightnessRelStd": 0.1295,
+   "brightnessAutocorr": 0.932,
+   "autocorrBest": 0.877,
+   "autocorrAtExpected": 0.841,
+   "estCycleMs": 3300,
+   "expectedCycleMs": 1600,
+   "frames": 50
+  },
+  "vlm": "ANIM_PASS",
+  "frameCoverage": "14/16",
+  "wornAnimationPossible": true
+ },
+ {
+  "cosmetic": "End Pyro Pants",
+  "atlasFrames": 8,
+  "expectedCycleMs": 800,
+  "deterministic": {
+   "liveness": "ANIMATED_BRIGHTNESS",
+   "circularVariance": 0.0006,
+   "hueSpreadRad": 0.099,
+   "brightnessRelStd": 0.1076,
+   "brightnessAutocorr": 0.396,
+   "autocorrBest": 0.299,
+   "autocorrAtExpected": 0.103,
+   "estCycleMs": 4500,
+   "expectedCycleMs": 800,
+   "frames": 50
+  },
+  "vlm": "ANIM_FAIL",
+  "frameCoverage": "8/8",
+  "wornAnimationPossible": false
+ },
+ {
+  "cosmetic": "Gentle Golem",
+  "atlasFrames": 16,
+  "expectedCycleMs": 1600,
+  "deterministic": {
+   "liveness": "ANIMATED_HUE",
+   "circularVariance": 0.0205,
+   "hueSpreadRad": 0.667,
+   "brightnessRelStd": 0.1074,
+   "brightnessAutocorr": 0.697,
+   "autocorrBest": 0.759,
+   "autocorrAtExpected": -0.308,
+   "estCycleMs": 100,
+   "expectedCycleMs": 1600,
+   "frames": 50
+  },
+  "vlm": "ANIM_PASS",
+  "frameCoverage": "16/16",
+  "wornAnimationPossible": true
+ },
+ {
+  "cosmetic": "Golden King",
+  "atlasFrames": 8,
+  "expectedCycleMs": 800,
+  "deterministic": {
+   "liveness": "ANIMATED_HUE",
+   "circularVariance": 0.5739,
+   "hueSpreadRad": 3.094,
+   "brightnessRelStd": 0.2246,
+   "brightnessAutocorr": 0.503,
+   "autocorrBest": 0.358,
+   "autocorrAtExpected": 0.134,
+   "estCycleMs": 4100,
+   "expectedCycleMs": 800,
+   "frames": 50
+  },
+  "vlm": "ANIM_STATIC",
+  "frameCoverage": "8/8",
+  "wornAnimationPossible": true
+ },
+ {
+  "cosmetic": "Hazmat Boots",
+  "atlasFrames": 0,
+  "expectedCycleMs": 0,
+  "deterministic": {
+   "liveness": "STATIC",
+   "circularVariance": 0.0001,
+   "hueSpreadRad": 0.056,
+   "brightnessRelStd": 0.0046,
+   "brightnessAutocorr": 0.849,
+   "autocorrBest": 0.79,
+   "autocorrAtExpected": null,
+   "estCycleMs": 100,
+   "expectedCycleMs": null,
+   "frames": 50
+  },
+  "vlm": null,
+  "frameCoverage": "N/A (static or no source animation)",
+  "wornAnimationPossible": true
+ },
+ {
+  "cosmetic": "Magic Butterfly Wings",
+  "atlasFrames": 8,
+  "expectedCycleMs": 800,
+  "deterministic": {
+   "liveness": "SUBTLE_HUE",
+   "circularVariance": 0.0057,
+   "hueSpreadRad": 0.377,
+   "brightnessRelStd": 0.057,
+   "brightnessAutocorr": 0.991,
+   "autocorrBest": 0.643,
+   "autocorrAtExpected": -0.095,
+   "estCycleMs": 3700,
+   "expectedCycleMs": 800,
+   "frames": 50
+  },
+  "vlm": "ANIM_STATIC",
+  "frameCoverage": "0/8",
+  "wornAnimationPossible": true
+ },
+ {
+  "cosmetic": "Mecha Knight",
+  "atlasFrames": 8,
+  "expectedCycleMs": 800,
+  "deterministic": {
+   "liveness": "ANIMATED_BRIGHTNESS",
+   "circularVariance": 0.002,
+   "hueSpreadRad": 0.312,
+   "brightnessRelStd": 0.1035,
+   "brightnessAutocorr": 0.712,
+   "autocorrBest": 0.473,
+   "autocorrAtExpected": 0.004,
+   "estCycleMs": 4500,
+   "expectedCycleMs": 800,
+   "frames": 50
+  },
+  "vlm": "ANIM_STATIC",
+  "frameCoverage": "8/8",
+  "wornAnimationPossible": true
+ },
+ {
+  "cosmetic": "Mermaid Tail",
+  "atlasFrames": 8,
+  "expectedCycleMs": 800,
+  "deterministic": {
+   "liveness": "ANIMATED_HUE",
+   "circularVariance": 0.1994,
+   "hueSpreadRad": 1.859,
+   "brightnessRelStd": 0.0879,
+   "brightnessAutocorr": 0.578,
+   "autocorrBest": 0.621,
+   "autocorrAtExpected": -0.029,
+   "estCycleMs": 3600,
+   "expectedCycleMs": 800,
+   "frames": 50
+  },
+  "vlm": "ANIM_FAIL",
+  "frameCoverage": "2/8",
+  "wornAnimationPossible": true
+ },
+ {
+  "cosmetic": "Mirror of Secrets",
+  "atlasFrames": 16,
+  "expectedCycleMs": 1600,
+  "deterministic": {
+   "liveness": "ANIMATED_BRIGHTNESS",
+   "circularVariance": 0.0013,
+   "hueSpreadRad": 0.146,
+   "brightnessRelStd": 0.067,
+   "brightnessAutocorr": 0.872,
+   "autocorrBest": 0.761,
+   "autocorrAtExpected": -0.145,
+   "estCycleMs": 4600,
+   "expectedCycleMs": 1600,
+   "frames": 50
+  },
+  "vlm": "ANIM_STATIC",
+  "frameCoverage": "16/16",
+  "wornAnimationPossible": true
+ },
+ {
+  "cosmetic": "OG Green",
+  "atlasFrames": 0,
+  "expectedCycleMs": 0,
+  "deterministic": {
+   "liveness": "SUBTLE_BRIGHTNESS",
+   "circularVariance": 0.0003,
+   "hueSpreadRad": 0.091,
+   "brightnessRelStd": 0.0428,
+   "brightnessAutocorr": 0.266,
+   "autocorrBest": 0.513,
+   "autocorrAtExpected": null,
+   "estCycleMs": 4700,
+   "expectedCycleMs": null,
+   "frames": 50
+  },
+  "vlm": null,
+  "frameCoverage": "N/A (static or no source animation)",
+  "wornAnimationPossible": true
+ },
+ {
+  "cosmetic": "Oni Swordsmen Outfit",
+  "atlasFrames": 0,
+  "expectedCycleMs": 0,
+  "deterministic": {
+   "liveness": "SUBTLE_HUE",
+   "circularVariance": 0.012,
+   "hueSpreadRad": 0.716,
+   "brightnessRelStd": 0.1275,
+   "brightnessAutocorr": 0.677,
+   "autocorrBest": 0.433,
+   "autocorrAtExpected": null,
+   "estCycleMs": 4200,
+   "expectedCycleMs": null,
+   "frames": 50
+  },
+  "vlm": null,
+  "frameCoverage": "N/A (static or no source animation)",
+  "wornAnimationPossible": true
+ },
+ {
+  "cosmetic": "Piercing Aura",
+  "atlasFrames": 16,
+  "expectedCycleMs": 1600,
+  "deterministic": {
+   "liveness": "SUBTLE_HUE",
+   "circularVariance": 0.0114,
+   "hueSpreadRad": 0.566,
+   "brightnessRelStd": 0.0922,
+   "brightnessAutocorr": 0.683,
+   "autocorrBest": 0.647,
+   "autocorrAtExpected": -0.017,
+   "estCycleMs": 4500,
+   "expectedCycleMs": 1600,
+   "frames": 50
+  },
+  "vlm": "ANIM_PARTIAL",
+  "frameCoverage": "16/16",
+  "wornAnimationPossible": true
+ },
+ {
+  "cosmetic": "Plague Doctor Coat",
+  "atlasFrames": 32,
+  "expectedCycleMs": 3200,
+  "deterministic": {
+   "liveness": "SUBTLE_HUE",
+   "circularVariance": 0.0062,
+   "hueSpreadRad": 0.396,
+   "brightnessRelStd": 0.2056,
+   "brightnessAutocorr": 0.723,
+   "autocorrBest": 0.314,
+   "autocorrAtExpected": 0.011,
+   "estCycleMs": 3100,
+   "expectedCycleMs": 3200,
+   "frames": 79
+  },
+  "vlm": "ANIM_STATIC",
+  "frameCoverage": "32/32",
+  "wornAnimationPossible": true
+ },
+ {
+  "cosmetic": "Pro RGB Creeper",
+  "atlasFrames": 8,
+  "expectedCycleMs": 800,
+  "deterministic": {
+   "liveness": "ANIMATED_HUE",
+   "circularVariance": 0.5845,
+   "hueSpreadRad": 3.129,
+   "brightnessRelStd": 0.3076,
+   "brightnessAutocorr": 0.591,
+   "autocorrBest": 0.923,
+   "autocorrAtExpected": -0.33,
+   "estCycleMs": 4400,
+   "expectedCycleMs": 800,
+   "frames": 50
+  },
+  "vlm": "ANIM_PASS",
+  "frameCoverage": "6/8",
+  "wornAnimationPossible": true
+ },
+ {
+  "cosmetic": "Puffy Pine Parka",
+  "atlasFrames": 0,
+  "expectedCycleMs": 0,
+  "deterministic": {
+   "liveness": "SUBTLE_BRIGHTNESS",
+   "circularVariance": 0.0002,
+   "hueSpreadRad": 0.066,
+   "brightnessRelStd": 0.051,
+   "brightnessAutocorr": 0.721,
+   "autocorrBest": 0.565,
+   "autocorrAtExpected": null,
+   "estCycleMs": 4200,
+   "expectedCycleMs": null,
+   "frames": 50
+  },
+  "vlm": null,
+  "frameCoverage": "N/A (static or no source animation)",
+  "wornAnimationPossible": true
+ },
+ {
+  "cosmetic": "RGB Spectral Top",
+  "atlasFrames": 16,
+  "expectedCycleMs": 1600,
+  "deterministic": {
+   "liveness": "SUBTLE_BRIGHTNESS",
+   "circularVariance": 0.0006,
+   "hueSpreadRad": 0.118,
+   "brightnessRelStd": 0.0426,
+   "brightnessAutocorr": 0.875,
+   "autocorrBest": 0.796,
+   "autocorrAtExpected": 0.108,
+   "estCycleMs": 4500,
+   "expectedCycleMs": 1600,
+   "frames": 50
+  },
+  "vlm": "ANIM_STATIC",
+  "frameCoverage": "16/16",
+  "wornAnimationPossible": false
+ },
+ {
+  "cosmetic": "RGB Tattoo",
+  "atlasFrames": 8,
+  "expectedCycleMs": 800,
+  "deterministic": {
+   "liveness": "SUBTLE_BRIGHTNESS",
+   "circularVariance": 0.0003,
+   "hueSpreadRad": 0.111,
+   "brightnessRelStd": 0.0402,
+   "brightnessAutocorr": 0.901,
+   "autocorrBest": 0.972,
+   "autocorrAtExpected": -0.036,
+   "estCycleMs": 4600,
+   "expectedCycleMs": 800,
+   "frames": 50
+  },
+  "vlm": "ANIM_STATIC",
+  "frameCoverage": "3/8",
+  "wornAnimationPossible": false
+ },
+ {
+  "cosmetic": "Ribbit",
+  "atlasFrames": 8,
+  "expectedCycleMs": 800,
+  "deterministic": {
+   "liveness": "STATIC",
+   "circularVariance": 0.0001,
+   "hueSpreadRad": 0.055,
+   "brightnessRelStd": 0.0108,
+   "brightnessAutocorr": 0.977,
+   "autocorrBest": 0.721,
+   "autocorrAtExpected": 0.133,
+   "estCycleMs": 4600,
+   "expectedCycleMs": 800,
+   "frames": 50
+  },
+  "vlm": "ANIM_STATIC",
+  "frameCoverage": "8/8",
+  "wornAnimationPossible": true
+ },
+ {
+  "cosmetic": "Robot Gloves",
+  "atlasFrames": 16,
+  "expectedCycleMs": 1600,
+  "deterministic": {
+   "liveness": "STATIC",
+   "circularVariance": 0.0004,
+   "hueSpreadRad": 0.129,
+   "brightnessRelStd": 0.0262,
+   "brightnessAutocorr": 0.66,
+   "autocorrBest": 0.762,
+   "autocorrAtExpected": -0.034,
+   "estCycleMs": 100,
+   "expectedCycleMs": 1600,
+   "frames": 50
+  },
+  "vlm": "ANIM_PASS",
+  "frameCoverage": "0/16",
+  "wornAnimationPossible": false
+ },
+ {
+  "cosmetic": "Samurai Outerwear",
+  "atlasFrames": 0,
+  "expectedCycleMs": 0,
+  "deterministic": {
+   "liveness": "SUBTLE_BRIGHTNESS",
+   "circularVariance": 0.0004,
+   "hueSpreadRad": 0.108,
+   "brightnessRelStd": 0.0536,
+   "brightnessAutocorr": 0.432,
+   "autocorrBest": 0.352,
+   "autocorrAtExpected": null,
+   "estCycleMs": 3300,
+   "expectedCycleMs": null,
+   "frames": 50
+  },
+  "vlm": null,
+  "frameCoverage": "N/A (static or no source animation)",
+  "wornAnimationPossible": true
+ },
+ {
+  "cosmetic": "Shadow Crown Duke",
+  "atlasFrames": 16,
+  "expectedCycleMs": 1600,
+  "deterministic": {
+   "liveness": "SUBTLE_HUE",
+   "circularVariance": 0.0076,
+   "hueSpreadRad": 0.561,
+   "brightnessRelStd": 0.2521,
+   "brightnessAutocorr": 0.695,
+   "autocorrBest": 0.642,
+   "autocorrAtExpected": -0.336,
+   "estCycleMs": 200,
+   "expectedCycleMs": 1600,
+   "frames": 50
+  },
+  "vlm": "ANIM_PASS",
+  "frameCoverage": "16/16",
+  "wornAnimationPossible": true
+ },
+ {
+  "cosmetic": "Six Seven Wings",
+  "atlasFrames": 16,
+  "expectedCycleMs": 1600,
+  "deterministic": {
+   "liveness": "ANIMATED_HUE",
+   "circularVariance": 0.7475,
+   "hueSpreadRad": 3.122,
+   "brightnessRelStd": 0.0359,
+   "brightnessAutocorr": 0.569,
+   "autocorrBest": 0.965,
+   "autocorrAtExpected": 0.693,
+   "estCycleMs": 3500,
+   "expectedCycleMs": 1600,
+   "frames": 50
+  },
+  "vlm": "ANIM_PARTIAL",
+  "frameCoverage": "7/16",
+  "wornAnimationPossible": true
+ },
+ {
+  "cosmetic": "Teddy Head",
+  "atlasFrames": 8,
+  "expectedCycleMs": 800,
+  "deterministic": {
+   "liveness": "STATIC",
+   "circularVariance": 0.0001,
+   "hueSpreadRad": 0.057,
+   "brightnessRelStd": 0.0194,
+   "brightnessAutocorr": 0.806,
+   "autocorrBest": 0.681,
+   "autocorrAtExpected": -0.039,
+   "estCycleMs": 4200,
+   "expectedCycleMs": 800,
+   "frames": 50
+  },
+  "vlm": "ANIM_STATIC",
+  "frameCoverage": "8/8",
+  "wornAnimationPossible": true
+ },
+ {
+  "cosmetic": "Turkey Hat",
+  "atlasFrames": 8,
+  "expectedCycleMs": 800,
+  "deterministic": {
+   "liveness": "STATIC",
+   "circularVariance": 0.0002,
+   "hueSpreadRad": 0.066,
+   "brightnessRelStd": 0.0261,
+   "brightnessAutocorr": 0.869,
+   "autocorrBest": 0.775,
+   "autocorrAtExpected": -0.236,
+   "estCycleMs": 100,
+   "expectedCycleMs": 800,
+   "frames": 50
+  },
+  "vlm": "ANIM_STATIC",
+  "frameCoverage": "8/8",
+  "wornAnimationPossible": true
+ },
+ {
+  "cosmetic": "Vintage Black Jeans",
+  "atlasFrames": 0,
+  "expectedCycleMs": 0,
+  "deterministic": {
+   "liveness": "SUBTLE_BRIGHTNESS",
+   "circularVariance": 0.0016,
+   "hueSpreadRad": 0.233,
+   "brightnessRelStd": 0.0434,
+   "brightnessAutocorr": 0.759,
+   "autocorrBest": 0.919,
+   "autocorrAtExpected": null,
+   "estCycleMs": 100,
+   "expectedCycleMs": null,
+   "frames": 50
+  },
+  "vlm": null,
+  "frameCoverage": "N/A (static or no source animation)",
+  "wornAnimationPossible": true
+ },
+ {
+  "cosmetic": "Wow Frog Hoodie",
+  "atlasFrames": 4,
+  "expectedCycleMs": 400,
+  "deterministic": {
+   "liveness": "SUBTLE_BRIGHTNESS",
+   "circularVariance": 0.0006,
+   "hueSpreadRad": 0.116,
+   "brightnessRelStd": 0.0395,
+   "brightnessAutocorr": 0.913,
+   "autocorrBest": 0.717,
+   "autocorrAtExpected": 0.375,
+   "estCycleMs": 4100,
+   "expectedCycleMs": 400,
+   "frames": 50
+  },
+  "vlm": "ANIM_PASS",
+  "frameCoverage": "4/4",
+  "wornAnimationPossible": false
+ }
+]

@@ -1,0 +1,682 @@
+{
+  "credit": "Converted by Persona Studio from a Minecraft Bedrock persona piece",
+  "texture_size": [
+    32,
+    32
+  ],
+  "textures": {
+    "0": "persona:item/persona/og_green/skin_xbox_head",
+    "1": "persona:item/persona/og_green/skin_xbox_body",
+    "particle": "persona:item/persona/og_green/skin_xbox_head"
+  },
+  "elements": [
+    {
+      "name": "face_layer_base",
+      "from": [
+        1.8288,
+        19.6526,
+        1.8288
+      ],
+      "to": [
+        14.1712,
+        31.995,
+        14.1712
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            4,
+            4,
+            8,
+            8
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            0,
+            4,
+            4,
+            8
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            12,
+            4,
+            16,
+            8
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            8,
+            4,
+            12,
+            8
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            8,
+            4,
+            4,
+            0
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            12,
+            0,
+            8,
+            4
+          ],
+          "texture": "#0"
+        }
+      }
+    },
+    {
+      "name": "bodyArmor_base",
+      "from": [
+        1.4658,
+        1.8651,
+        4.3699
+      ],
+      "to": [
+        14.5342,
+        20.7417,
+        11.6301
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            2.5,
+            0.5,
+            3.5,
+            2
+          ],
+          "texture": "#1"
+        },
+        "east": {
+          "uv": [
+            2,
+            0.5,
+            2.5,
+            2
+          ],
+          "texture": "#1"
+        },
+        "south": {
+          "uv": [
+            4,
+            0.5,
+            5,
+            2
+          ],
+          "texture": "#1"
+        },
+        "west": {
+          "uv": [
+            3.5,
+            0.5,
+            4,
+            2
+          ],
+          "texture": "#1"
+        },
+        "up": {
+          "uv": [
+            3.5,
+            0.5,
+            2.5,
+            0
+          ],
+          "texture": "#1"
+        },
+        "down": {
+          "uv": [
+            4.5,
+            0,
+            3.5,
+            0.5
+          ],
+          "texture": "#1"
+        }
+      }
+    },
+    {
+      "name": "leftArmArmor_base",
+      "from": [
+        -4.3424,
+        1.8651,
+        4.3699
+      ],
+      "to": [
+        2.9179,
+        20.7417,
+        11.6301
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            1,
+            0.5,
+            0.5,
+            2
+          ],
+          "texture": "#1"
+        },
+        "east": {
+          "uv": [
+            1.5,
+            0.5,
+            1,
+            2
+          ],
+          "texture": "#1"
+        },
+        "south": {
+          "uv": [
+            2,
+            0.5,
+            1.5,
+            2
+          ],
+          "texture": "#1"
+        },
+        "west": {
+          "uv": [
+            0.5,
+            0.5,
+            0,
+            2
+          ],
+          "texture": "#1"
+        },
+        "up": {
+          "uv": [
+            0.5,
+            0.5,
+            1,
+            0
+          ],
+          "texture": "#1"
+        },
+        "down": {
+          "uv": [
+            1,
+            0,
+            1.5,
+            0.5
+          ],
+          "texture": "#1"
+        }
+      }
+    },
+    {
+      "name": "rightArmArmor_base",
+      "from": [
+        13.0821,
+        1.8651,
+        4.3699
+      ],
+      "to": [
+        20.3424,
+        20.7417,
+        11.6301
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            5.5,
+            0.5,
+            6,
+            2
+          ],
+          "texture": "#1"
+        },
+        "east": {
+          "uv": [
+            5,
+            0.5,
+            5.5,
+            2
+          ],
+          "texture": "#1"
+        },
+        "south": {
+          "uv": [
+            6.5,
+            0.5,
+            7,
+            2
+          ],
+          "texture": "#1"
+        },
+        "west": {
+          "uv": [
+            6,
+            0.5,
+            6.5,
+            2
+          ],
+          "texture": "#1"
+        },
+        "up": {
+          "uv": [
+            6,
+            0.5,
+            5.5,
+            0
+          ],
+          "texture": "#1"
+        },
+        "down": {
+          "uv": [
+            6.5,
+            0,
+            6,
+            0.5
+          ],
+          "texture": "#1"
+        }
+      }
+    },
+    {
+      "name": "rightLegArmor_base",
+      "from": [
+        7.1288,
+        -15.5594,
+        4.3699
+      ],
+      "to": [
+        14.389,
+        3.3172,
+        11.6301
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            2.5,
+            4.5,
+            3,
+            6
+          ],
+          "texture": "#1"
+        },
+        "east": {
+          "uv": [
+            2,
+            4.5,
+            2.5,
+            6
+          ],
+          "texture": "#1"
+        },
+        "south": {
+          "uv": [
+            3.5,
+            4.5,
+            4,
+            6
+          ],
+          "texture": "#1"
+        },
+        "west": {
+          "uv": [
+            3,
+            4.5,
+            3.5,
+            6
+          ],
+          "texture": "#1"
+        },
+        "up": {
+          "uv": [
+            3,
+            4.5,
+            2.5,
+            4
+          ],
+          "texture": "#1"
+        },
+        "down": {
+          "uv": [
+            3.5,
+            4,
+            3,
+            4.5
+          ],
+          "texture": "#1"
+        }
+      }
+    },
+    {
+      "name": "rightLegArmor_overlay",
+      "from": [
+        6.6932,
+        -15.995,
+        3.9343
+      ],
+      "to": [
+        14.8246,
+        3.7528,
+        12.0657
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            2.5,
+            6.5,
+            3,
+            8
+          ],
+          "texture": "#1"
+        },
+        "east": {
+          "uv": [
+            2,
+            6.5,
+            2.5,
+            8
+          ],
+          "texture": "#1"
+        },
+        "south": {
+          "uv": [
+            3.5,
+            6.5,
+            4,
+            8
+          ],
+          "texture": "#1"
+        },
+        "west": {
+          "uv": [
+            3,
+            6.5,
+            3.5,
+            8
+          ],
+          "texture": "#1"
+        },
+        "up": {
+          "uv": [
+            3,
+            6.5,
+            2.5,
+            6
+          ],
+          "texture": "#1"
+        },
+        "down": {
+          "uv": [
+            3.5,
+            6,
+            3,
+            6.5
+          ],
+          "texture": "#1"
+        }
+      }
+    },
+    {
+      "name": "leftLegArmor_base",
+      "from": [
+        1.611,
+        -15.5594,
+        4.3699
+      ],
+      "to": [
+        8.8712,
+        3.3172,
+        11.6301
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            5,
+            4.5,
+            4.5,
+            6
+          ],
+          "texture": "#1"
+        },
+        "east": {
+          "uv": [
+            5.5,
+            4.5,
+            5,
+            6
+          ],
+          "texture": "#1"
+        },
+        "south": {
+          "uv": [
+            6,
+            4.5,
+            5.5,
+            6
+          ],
+          "texture": "#1"
+        },
+        "west": {
+          "uv": [
+            4.5,
+            4.5,
+            4,
+            6
+          ],
+          "texture": "#1"
+        },
+        "up": {
+          "uv": [
+            4.5,
+            4.5,
+            5,
+            4
+          ],
+          "texture": "#1"
+        },
+        "down": {
+          "uv": [
+            5,
+            4,
+            5.5,
+            4.5
+          ],
+          "texture": "#1"
+        }
+      }
+    },
+    {
+      "name": "leftLegArmor_overlay",
+      "from": [
+        1.1754,
+        -15.995,
+        3.9343
+      ],
+      "to": [
+        9.3068,
+        3.7528,
+        12.0657
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            5,
+            6.5,
+            4.5,
+            8
+          ],
+          "texture": "#1"
+        },
+        "east": {
+          "uv": [
+            5.5,
+            6.5,
+            5,
+            8
+          ],
+          "texture": "#1"
+        },
+        "south": {
+          "uv": [
+            5,
+            6.5,
+            4.5,
+            8
+          ],
+          "texture": "#1"
+        },
+        "west": {
+          "uv": [
+            4.5,
+            6.5,
+            4,
+            8
+          ],
+          "texture": "#1"
+        },
+        "up": {
+          "uv": [
+            4.5,
+            6.5,
+            5,
+            6
+          ],
+          "texture": "#1"
+        },
+        "down": {
+          "uv": [
+            5,
+            6,
+            5.5,
+            6.5
+          ],
+          "texture": "#1"
+        }
+      }
+    }
+  ],
+  "display": {
+    "gui": {
+      "rotation": [
+        25,
+        200,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.246,
+        0.246,
+        0.246
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0,
+        180,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.246,
+        0.246,
+        0.246
+      ]
+    },
+    "ground": {
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.123,
+        0.123,
+        0.123
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        0,
+        180,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.154,
+        0.154,
+        0.154
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        0,
+        180,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.154,
+        0.154,
+        0.154
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        200,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.154,
+        0.154,
+        0.154
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        200,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.154,
+        0.154,
+        0.154
+      ]
+    }
+  }
+}

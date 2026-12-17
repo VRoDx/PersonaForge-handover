@@ -1,0 +1,205 @@
+[
+  {
+    "cosmetic": "Arrow Head Hat",
+    "id": "arrow_head_hat",
+    "gif_frames": 6,
+    "texture_frames": 8,
+    "strip": "/home/z/my-project/download/visual-comparisons/Arrow Head Hat.png"
+  },
+  {
+    "cosmetic": "Ash Wings",
+    "id": "ash_wings",
+    "gif_frames": 6,
+    "texture_frames": 16,
+    "strip": "/home/z/my-project/download/visual-comparisons/Ash Wings.png"
+  },
+  {
+    "cosmetic": "Cursed Warning Red X Entity Suit",
+    "id": "cursed_warning_red_x_entity_suit",
+    "gif_frames": 6,
+    "texture_frames": 16,
+    "strip": "/home/z/my-project/download/visual-comparisons/Cursed Warning Red X Entity Suit.png"
+  },
+  {
+    "cosmetic": "Derpy Warden Head",
+    "id": "derpy_warden_head",
+    "gif_frames": 6,
+    "texture_frames": 16,
+    "strip": "/home/z/my-project/download/visual-comparisons/Derpy Warden Head.png"
+  },
+  {
+    "cosmetic": "End Pyro Pants",
+    "id": "end_pyro_pants",
+    "gif_frames": 6,
+    "texture_frames": 8,
+    "strip": "/home/z/my-project/download/visual-comparisons/End Pyro Pants.png"
+  },
+  {
+    "cosmetic": "Gentle Golem",
+    "id": "gentle_golem",
+    "gif_frames": 6,
+    "texture_frames": 16,
+    "strip": "/home/z/my-project/download/visual-comparisons/Gentle Golem.png"
+  },
+  {
+    "cosmetic": "Golden King",
+    "id": "golden_king",
+    "gif_frames": 6,
+    "texture_frames": 8,
+    "strip": "/home/z/my-project/download/visual-comparisons/Golden King.png"
+  },
+  {
+    "cosmetic": "Hazmat Boots",
+    "id": "hazmat_boots",
+    "gif_frames": 6,
+    "texture_frames": 1,
+    "strip": "/home/z/my-project/download/visual-comparisons/Hazmat Boots.png"
+  },
+  {
+    "cosmetic": "Magic Butterfly Wings",
+    "id": "magic_butterfly_wings",
+    "gif_frames": 6,
+    "texture_frames": 8,
+    "strip": "/home/z/my-project/download/visual-comparisons/Magic Butterfly Wings.png"
+  },
+  {
+    "cosmetic": "Mecha Knight",
+    "id": "mecha_knight",
+    "gif_frames": 6,
+    "texture_frames": 8,
+    "strip": "/home/z/my-project/download/visual-comparisons/Mecha Knight.png"
+  },
+  {
+    "cosmetic": "Mermaid Tail",
+    "id": "mermaid_tail",
+    "gif_frames": 6,
+    "texture_frames": 8,
+    "strip": "/home/z/my-project/download/visual-comparisons/Mermaid Tail.png"
+  },
+  {
+    "cosmetic": "Mirror of Secrets",
+    "id": "mirror_of_secrets",
+    "gif_frames": 6,
+    "texture_frames": 16,
+    "strip": "/home/z/my-project/download/visual-comparisons/Mirror of Secrets.png"
+  },
+  {
+    "cosmetic": "OG Green",
+    "id": "og_green",
+    "gif_frames": 6,
+    "texture_frames": 1,
+    "strip": "/home/z/my-project/download/visual-comparisons/OG Green.png"
+  },
+  {
+    "cosmetic": "Oni Swordsmen Outfit",
+    "id": "oni_swordsmen_outfit",
+    "gif_frames": 6,
+    "texture_frames": 1,
+    "strip": "/home/z/my-project/download/visual-comparisons/Oni Swordsmen Outfit.png"
+  },
+  {
+    "cosmetic": "Piercing Aura",
+    "id": "piercing_aura",
+    "gif_frames": 6,
+    "texture_frames": 16,
+    "strip": "/home/z/my-project/download/visual-comparisons/Piercing Aura.png"
+  },
+  {
+    "cosmetic": "Plague Doctor Coat",
+    "id": "plague_doctor_coat",
+    "gif_frames": 6,
+    "texture_frames": 32,
+    "strip": "/home/z/my-project/download/visual-comparisons/Plague Doctor Coat.png"
+  },
+  {
+    "cosmetic": "Pro RGB Creeper",
+    "id": "pro_rgb_creeper",
+    "gif_frames": 6,
+    "texture_frames": 8,
+    "strip": "/home/z/my-project/download/visual-comparisons/Pro RGB Creeper.png"
+  },
+  {
+    "cosmetic": "Puffy Pine Parka",
+    "id": "puffy_pine_parka",
+    "gif_frames": 6,
+    "texture_frames": 1,
+    "strip": "/home/z/my-project/download/visual-comparisons/Puffy Pine Parka.png"
+  },
+  {
+    "cosmetic": "RGB Spectral Top",
+    "id": "rgb_spectral_top",
+    "gif_frames": 6,
+    "texture_frames": 16,
+    "strip": "/home/z/my-project/download/visual-comparisons/RGB Spectral Top.png"
+  },
+  {
+    "cosmetic": "RGB Tattoo",
+    "id": "rgb_tattoo",
+    "gif_frames": 6,
+    "texture_frames": 8,
+    "strip": "/home/z/my-project/download/visual-comparisons/RGB Tattoo.png"
+  },
+  {
+    "cosmetic": "Ribbit",
+    "id": "ribbit",
+    "gif_frames": 6,
+    "texture_frames": 8,
+    "strip": "/home/z/my-project/download/visual-comparisons/Ribbit.png"
+  },
+  {
+    "cosmetic": "Robot Gloves",
+    "id": "robot_gloves",
+    "gif_frames": 6,
+    "texture_frames": 16,
+    "strip": "/home/z/my-project/download/visual-comparisons/Robot Gloves.png"
+  },
+  {
+    "cosmetic": "Samurai Outerwear",
+    "id": "samurai_outerwear",
+    "gif_frames": 6,
+    "texture_frames": 1,
+    "strip": "/home/z/my-project/download/visual-comparisons/Samurai Outerwear.png"
+  },
+  {
+    "cosmetic": "Shadow Crown Duke",
+    "id": "shadow_crown_duke",
+    "gif_frames": 6,
+    "texture_frames": 16,
+    "strip": "/home/z/my-project/download/visual-comparisons/Shadow Crown Duke.png"
+  },
+  {
+    "cosmetic": "Six Seven Wings",
+    "id": "six_seven_wings",
+    "gif_frames": 6,
+    "texture_frames": 16,
+    "strip": "/home/z/my-project/download/visual-comparisons/Six Seven Wings.png"
+  },
+  {
+    "cosmetic": "Teddy Head",
+    "id": "teddy_head",
+    "gif_frames": 6,
+    "texture_frames": 8,
+    "strip": "/home/z/my-project/download/visual-comparisons/Teddy Head.png"
+  },
+  {
+    "cosmetic": "Turkey Hat",
+    "id": "turkey_hat",
+    "gif_frames": 6,
+    "texture_frames": 8,
+    "strip": "/home/z/my-project/download/visual-comparisons/Turkey Hat.png"
+  },
+  {
+    "cosmetic": "Vintage Black Jeans",
+    "id": "vintage_black_jeans",
+    "gif_frames": 6,
+    "texture_frames": 1,
+    "strip": "/home/z/my-project/download/visual-comparisons/Vintage Black Jeans.png"
+  },
+  {
+    "cosmetic": "Wow Frog Hoodie",
+    "id": "wow_frog_hoodie",
+    "gif_frames": 6,
+    "texture_frames": 4,
+    "strip": "/home/z/my-project/download/visual-comparisons/Wow Frog Hoodie.png"
+  }
+]
