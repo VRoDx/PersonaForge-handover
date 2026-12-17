@@ -1,0 +1,149 @@
+ItemsAdder resource-pack diagnostics
+
+## Modern atlas (1)
+
+[Pack] Found 44 model files with no static item or block reference.
+  Affected Versions: 1.21.11, 26.1.1, 26.1.2, 26.2
+  Technical details:
+    Fallback contexts: item 44, block 0
+    Source user content pack: 44
+
+  These files exist in the generated pack; they are not missing or invalid by themselves.
+  Check them only if a configured item or block was expected to use them.
+
+  Unreferenced model files from resource packs (44)
+    No item declaration or blockstate in the pack references these files.
+      persona (44):
+        - persona:item/persona/arrow_head_hat_icon
+          File: contents/persona/resourcepack/assets/persona/models/item/persona/arrow_head_hat_icon.json
+          Context: item; source: user content pack; reason: folder fallback; no item declaration root
+        - persona:item/persona/ash_wings_icon
+          File: contents/persona/resourcepack/assets/persona/models/item/persona/ash_wings_icon.json
+          Context: item; source: user content pack; reason: folder fallback; no item declaration root
+        - persona:item/persona/cursed_warning_red_x_entity_suit_icon
+          File: contents/persona/resourcepack/assets/persona/models/item/persona/cursed_warning_red_x_entity_suit_icon.json
+          Context: item; source: user content pack; reason: folder fallback; no item declaration root
+        - persona:item/persona/cursed_warning_red_x_entity_suit_top_icon
+          File: contents/persona/resourcepack/assets/persona/models/item/persona/cursed_warning_red_x_entity_suit_top_icon.json
+          Context: item; source: user content pack; reason: folder fallback; no item declaration root
+        - persona:item/persona/derpy_warden_head_icon
+          File: contents/persona/resourcepack/assets/persona/models/item/persona/derpy_warden_head_icon.json
+          Context: item; source: user content pack; reason: folder fallback; no item declaration root
+        - persona:item/persona/end_pyro_pants_icon
+          File: contents/persona/resourcepack/assets/persona/models/item/persona/end_pyro_pants_icon.json
+          Context: item; source: user content pack; reason: folder fallback; no item declaration root
+        - persona:item/persona/gentle_golem_icon
+          File: contents/persona/resourcepack/assets/persona/models/item/persona/gentle_golem_icon.json
+          Context: item; source: user content pack; reason: folder fallback; no item declaration root
+        - persona:item/persona/golden_king_icon
+          File: contents/persona/resourcepack/assets/persona/models/item/persona/golden_king_icon.json
+          Context: item; source: user content pack; reason: folder fallback; no item declaration root
+        - persona:item/persona/golden_king_top_icon
+          File: contents/persona/resourcepack/assets/persona/models/item/persona/golden_king_top_icon.json
+          Context: item; source: user content pack; reason: folder fallback; no item declaration root
+        - persona:item/persona/hazmat_boots_icon
+          File: contents/persona/resourcepack/assets/persona/models/item/persona/hazmat_boots_icon.json
+          Context: item; source: user content pack; reason: folder fallback; no item declaration root
+        - persona:item/persona/magic_butterfly_wings_icon
+          File: contents/persona/resourcepack/assets/persona/models/item/persona/magic_butterfly_wings_icon.json
+          Context: item; source: user content pack; reason: folder fallback; no item declaration root
+        - persona:item/persona/mecha_knight_icon
+          File: contents/persona/resourcepack/assets/persona/models/item/persona/mecha_knight_icon.json
+          Context: item; source: user content pack; reason: folder fallback; no item declaration root
+        - persona:item/persona/mecha_knight_top_icon
+          File: contents/persona/resourcepack/assets/persona/models/item/persona/mecha_knight_top_icon.json
+          Context: item; source: user content pack; reason: folder fallback; no item declaration root
+        - persona:item/persona/mermaid_tail_icon
+          File: contents/persona/resourcepack/assets/persona/models/item/persona/mermaid_tail_icon.json
+          Context: item; source: user content pack; reason: folder fallback; no item declaration root
+        - persona:item/persona/mirror_of_secrets_icon
+          File: contents/persona/resourcepack/assets/persona/models/item/persona/mirror_of_secrets_icon.json
+          Context: item; source: user content pack; reason: folder fallback; no item declaration root
+        - persona:item/persona/og_green_helmet_icon
+          File: contents/persona/resourcepack/assets/persona/models/item/persona/og_green_helmet_icon.json
+          Context: item; source: user content pack; reason: folder fallback; no item declaration root
+        - persona:item/persona/og_green_icon
+          File: contents/persona/resourcepack/assets/persona/models/item/persona/og_green_icon.json
+          Context: item; source: user content pack; reason: folder fallback; no item declaration root
+        - persona:item/persona/og_green_top_icon
+          File: contents/persona/resourcepack/assets/persona/models/item/persona/og_green_top_icon.json
+          Context: item; source: user content pack; reason: folder fallback; no item declaration root
+        - persona:item/persona/oni_swordsmen_outfit_icon
+          File: contents/persona/resourcepack/assets/persona/models/item/persona/oni_swordsmen_outfit_icon.json
+          Context: item; source: user content pack; reason: folder fallback; no item declaration root
+        - persona:item/persona/oni_swordsmen_outfit_legs_icon
+          File: contents/persona/resourcepack/assets/persona/models/item/persona/oni_swordsmen_outfit_legs_icon.json
+          Context: item; source: user content pack; reason: folder fallback; no item declaration root
+        - persona:item/persona/piercing_aura_icon
+          File: contents/persona/resourcepack/assets/persona/models/item/persona/piercing_aura_icon.json
+          Context: item; source: user content pack; reason: folder fallback; no item declaration root
+        - persona:item/persona/plague_doctor_coat_body_icon
+          File: contents/persona/resourcepack/assets/persona/models/item/persona/plague_doctor_coat_body_icon.json
+          Context: item; source: user content pack; reason: folder fallback; no item declaration root
+        - persona:item/persona/plague_doctor_coat_icon
+          File: contents/persona/resourcepack/assets/persona/models/item/persona/plague_doctor_coat_icon.json
+          Context: item; source: user content pack; reason: folder fallback; no item declaration root
+        - persona:item/persona/pro_rgb_creeper_icon
+          File: contents/persona/resourcepack/assets/persona/models/item/persona/pro_rgb_creeper_icon.json
+          Context: item; source: user content pack; reason: folder fallback; no item declaration root
+        - persona:item/persona/puffy_pine_parka_icon
+          File: contents/persona/resourcepack/assets/persona/models/item/persona/puffy_pine_parka_icon.json
+          Context: item; source: user content pack; reason: folder fallback; no item declaration root
+        - persona:item/persona/puffy_pine_parka_top_icon
+          File: contents/persona/resourcepack/assets/persona/models/item/persona/puffy_pine_parka_top_icon.json
+          Context: item; source: user content pack; reason: folder fallback; no item declaration root
+        - persona:item/persona/rgb_spectral_top_icon
+          File: contents/persona/resourcepack/assets/persona/models/item/persona/rgb_spectral_top_icon.json
+          Context: item; source: user content pack; reason: folder fallback; no item declaration root
+        - persona:item/persona/rgb_tattoo_icon
+          File: contents/persona/resourcepack/assets/persona/models/item/persona/rgb_tattoo_icon.json
+          Context: item; source: user content pack; reason: folder fallback; no item declaration root
+        - persona:item/persona/rgb_tattoo_legs_icon
+          File: contents/persona/resourcepack/assets/persona/models/item/persona/rgb_tattoo_legs_icon.json
+          Context: item; source: user content pack; reason: folder fallback; no item declaration root
+        - persona:item/persona/ribbit_body_icon
+          File: contents/persona/resourcepack/assets/persona/models/item/persona/ribbit_body_icon.json
+          Context: item; source: user content pack; reason: folder fallback; no item declaration root
+        - persona:item/persona/ribbit_icon
+          File: contents/persona/resourcepack/assets/persona/models/item/persona/ribbit_icon.json
+          Context: item; source: user content pack; reason: folder fallback; no item declaration root
+        - persona:item/persona/robot_gloves_icon
+          File: contents/persona/resourcepack/assets/persona/models/item/persona/robot_gloves_icon.json
+          Context: item; source: user content pack; reason: folder fallback; no item declaration root
+        - persona:item/persona/samurai_outerwear_icon
+          File: contents/persona/resourcepack/assets/persona/models/item/persona/samurai_outerwear_icon.json
+          Context: item; source: user content pack; reason: folder fallback; no item declaration root
+        - persona:item/persona/samurai_outerwear_legs_icon
+          File: contents/persona/resourcepack/assets/persona/models/item/persona/samurai_outerwear_legs_icon.json
+          Context: item; source: user content pack; reason: folder fallback; no item declaration root
+        - persona:item/persona/shadow_crown_duke_icon
+          File: contents/persona/resourcepack/assets/persona/models/item/persona/shadow_crown_duke_icon.json
+          Context: item; source: user content pack; reason: folder fallback; no item declaration root
+        - persona:item/persona/shadow_crown_duke_legs_icon
+          File: contents/persona/resourcepack/assets/persona/models/item/persona/shadow_crown_duke_legs_icon.json
+          Context: item; source: user content pack; reason: folder fallback; no item declaration root
+        - persona:item/persona/shadow_crown_duke_top_icon
+          File: contents/persona/resourcepack/assets/persona/models/item/persona/shadow_crown_duke_top_icon.json
+          Context: item; source: user content pack; reason: folder fallback; no item declaration root
+        - persona:item/persona/six_seven_wings_icon
+          File: contents/persona/resourcepack/assets/persona/models/item/persona/six_seven_wings_icon.json
+          Context: item; source: user content pack; reason: folder fallback; no item declaration root
+        - persona:item/persona/teddy_head_icon
+          File: contents/persona/resourcepack/assets/persona/models/item/persona/teddy_head_icon.json
+          Context: item; source: user content pack; reason: folder fallback; no item declaration root
+        - persona:item/persona/turkey_hat_icon
+          File: contents/persona/resourcepack/assets/persona/models/item/persona/turkey_hat_icon.json
+          Context: item; source: user content pack; reason: folder fallback; no item declaration root
+        - persona:item/persona/vintage_black_jeans_icon
+          File: contents/persona/resourcepack/assets/persona/models/item/persona/vintage_black_jeans_icon.json
+          Context: item; source: user content pack; reason: folder fallback; no item declaration root
+        - persona:item/persona/wow_frog_hoodie_helmet_icon
+          File: contents/persona/resourcepack/assets/persona/models/item/persona/wow_frog_hoodie_helmet_icon.json
+          Context: item; source: user content pack; reason: folder fallback; no item declaration root
+        - persona:item/persona/wow_frog_hoodie_icon
+          File: contents/persona/resourcepack/assets/persona/models/item/persona/wow_frog_hoodie_icon.json
+          Context: item; source: user content pack; reason: folder fallback; no item declaration root
+        - persona:item/persona/wow_frog_hoodie_legs_icon
+          File: contents/persona/resourcepack/assets/persona/models/item/persona/wow_frog_hoodie_legs_icon.json
+          Context: item; source: user content pack; reason: folder fallback; no item declaration root
+

@@ -1,0 +1,20 @@
+[17:47:52] [ServerMain/INFO]: [bootstrap] Running Java 21 (OpenJDK 64-Bit Server VM 21.0.13.1+2-1-deb13u1-Debian; Debian null) on Linux 5.10.134-013.15.kangaroo.al8.x86_64 (amd64)
+[17:47:52] [ServerMain/INFO]: [bootstrap] Loading Paper 1.21.11-132-ver/1.21.11@c5eb079 (2026-05-11T11:43:09Z) for Minecraft 1.21.11
+[17:47:53] [ServerMain/INFO]: [PluginInitializerManager] Initializing plugins...
+[17:47:54] [ServerMain/INFO]: [PluginInitializerManager] Initialized 2 plugins
+[17:47:54] [ServerMain/INFO]: [PluginInitializerManager] Paper plugins (1):
+ - ProtocolLib (5.5.0-SNAPSHOT-f23b365)
+[17:47:54] [ServerMain/INFO]: [PluginInitializerManager] Bukkit plugins (1):
+ - ItemsAdder (4.0.18)
+[17:48:05] [ServerMain/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]
+[17:48:05] [ServerMain/ERROR]: Failed to start the minecraft server
+net.minecraft.util.DirectoryLock$LockException: /home/z/my-project/mc-test/server-ia/./world/session.lock: already locked (possibly by other Minecraft instance?)
+	at net.minecraft.util.DirectoryLock$LockException.alreadyLocked(DirectoryLock.java:99) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+	at net.minecraft.util.DirectoryLock.create(DirectoryLock.java:29) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+	at net.minecraft.world.level.storage.LevelStorageSource$LevelStorageAccess.<init>(LevelStorageSource.java:431) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+	at net.minecraft.world.level.storage.LevelStorageSource.validateAndCreateAccess(LevelStorageSource.java:346) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+	at net.minecraft.server.Main.main(Main.java:181) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+	at io.papermc.paper.PaperBootstrap.boot(PaperBootstrap.java:21) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+	at org.bukkit.craftbukkit.Main.main(Main.java:204) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+	at io.papermc.paperclip.Paperclip.lambda$main$0(Paperclip.java:42) ~[?:?]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
