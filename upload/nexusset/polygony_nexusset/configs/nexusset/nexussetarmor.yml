@@ -1,0 +1,58 @@
+info:
+  namespace: nexusset
+armors_rendering:
+  nexussetarmor:
+    color: '#51a669'
+    layer_1: armor/nexus_set_layer_1
+    layer_2: armor/nexus_set_layer_2
+    use_color: false
+items:
+  nexussetplate:
+    display_name: Nexus Chestplate
+    permission: simple
+    resource:
+      generate: true
+      textures:
+      - armor/nexus_chestplate_icon
+    specific_properties:
+      armor:
+        slot: chest
+        custom_armor: nexussetarmor
+  nexussetleggings:
+    display_name: Nexus Leggings
+    permission: simple
+    resource:
+      generate: true
+      textures:
+      - armor/nexus_leggings_icon.png
+    specific_properties:
+      armor:
+        slot: legs
+        custom_armor: nexussetarmor
+  nexussetboots:
+    display_name: Nexus Boots
+    permission: simple
+    resource:
+      generate: true
+      textures:
+      - armor/nexus_boots_icon.png
+    specific_properties:
+      armor:
+        slot: feet
+        custom_armor: nexussetarmor
+  nexus_helmet_icon:
+    display_name: Nexus Helmet
+    permission: simple
+    resource:
+      generate: true
+      textures:
+      - armor/nexus_helmet_icon.png
+    specific_properties:
+      armor:
+        slot: head
+        custom_armor: nexussetarmor
+
+# umvZH#cM/a46iKvcMW2om/fye/MQVJA1Sp4C9aMlt6o7nXNmIoBYLL8/CudxSKSKdk7E/g
+
+
+#IzQZtGNnVTdjhmY4hlQxMFMFZlTw8GSOBTU6NVM4UkT2kjVkV3X1s0T6FzU0EVd1s0T6pkS

@@ -1,0 +1,161 @@
+info:
+  namespace: nexusset
+items:
+  nexusset_axe:
+    display_name: Nexus Axe
+    permission: permission_model
+    resource:
+      material: IRON_AXE
+      generate: false
+      model_path: axe
+  nexusset_bow:
+    display_name: Nexus Bow
+    permission: permission_model
+    resource:
+      material: BOW
+      generate: false
+      model_path: bow
+  nexusset_chest:
+    display_name: Nexus Chest
+    permission: permission_model
+    resource:
+      material: PAPER
+      generate: false
+      model_path: chest
+    behaviours:
+      furniture:
+        entity: item_frame
+        solid: true
+        hitbox:
+          width: 1.0
+          height: 1.0
+          length: 1.0
+  nexusset_chest_opening:
+    display_name: Nexus Chest Opening
+    permission: permission_model
+    resource:
+      material: PAPER
+      generate: false
+      model_path: chest_opening
+    behaviours:
+      furniture:
+        entity: item_frame
+        solid: true
+        hitbox:
+          width: 1.0
+          height: 1.0
+          length: 1.0
+  nexusset_crossbow:
+    display_name: Nexus Crossbow
+    permission: permission_model
+    resource:
+      material: CROSSBOW
+      generate: false
+      model_path: crossbow
+  nexusset_helmet:
+    display_name: Nexus Helmet
+    permission: permission_model
+    resource:
+      material: PAPER
+      generate: false
+      model_path: helmet
+  nexusset_fishing_rod:
+    display_name: Nexus Fishing Rod
+    permission: permission_model
+    resource:
+      material: FISHING_ROD
+      generate: false
+      model_path: fishing_rod
+  nexusset_hammer:
+    display_name: Nexus Hammer
+    permission: permission_model
+    resource:
+      material: IRON_SWORD
+      generate: false
+      model_path: hammer
+  nexusset_hoe:
+    display_name: Nexus Hoe
+    permission: permission_model
+    resource:
+      material: IRON_HOE
+      generate: false
+      model_path: hoe
+  nexusset_key:
+    display_name: Nexus Key
+    permission: permission_model
+    resource:
+      material: PAPER
+      generate: false
+      model_path: key
+  nexusset_pickaxe:
+    display_name: Nexus Pickaxe
+    permission: permission_model
+    resource:
+      material: IRON_PICKAXE
+      generate: false
+      model_path: pickaxe
+  nexusset_shield:
+    display_name: Nexus Shield
+    permission: permission_model
+    resource:
+      material: SHIELD
+      generate: false
+      model_path: shield
+  nexusset_shovel:
+    display_name: Nexus Shovel
+    permission: permission_model
+    resource:
+      material: IRON_SHOVEL
+      generate: false
+      model_path: shovel
+  nexusset_spear:
+    display_name: Nexus Spear
+    permission: permission_model
+    resource:
+      material: IRON_SWORD
+      generate: false
+      model_path: spear
+  nexusset_sword:
+    display_name: Nexus Sword
+    permission: permission_model
+    resource:
+      material: IRON_SWORD
+      generate: false
+      model_path: sword
+  nexusset_scythe:
+    display_name: Nexus Scythe
+    permission: permission_model
+    resource:
+      material: IRON_SWORD
+      generate: false
+      model_path: scythe
+  nexusset_staff:
+    display_name: Nexus Staff
+    permission: permission_model
+    resource:
+      material: IRON_SWORD
+      generate: false
+      model_path: staff
+  nexusset_greatsword:
+    display_name: Nexus Greatsword
+    permission: permission_model
+    resource:
+      material: IRON_SWORD
+      generate: false
+      model_path: greatsword
+  nexusset_trident:
+    display_name: Nexus Trident
+    permission: permission_model
+    resource:
+      material: IRON_SWORD
+      generate: false
+      model_path: trident
+  nexusset_wings:
+    display_name: Nexus Wings
+    permission: permission_model
+    resource:
+      material: PAPER
+      generate: false
+      model_path: wings
+
+#U3XaRUVJZGZKNXdPV3T6VTNGd1VuZVMa5GZyQmWwFjWWRWMaJWTZdnWVl3VnJWTZdnWVFWY
