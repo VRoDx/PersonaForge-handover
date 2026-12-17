@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "persona/puffy_pine_parka/_icon"
+  }
+}

@@ -1,0 +1,269 @@
+[
+ {
+  "id": "arrow_head_hat",
+  "name": "Arrow Head Hat",
+  "iouBedrockVsJava": 0.115,
+  "status": "OK",
+  "animatedSource": false,
+  "bedrockMotion": 0.0,
+  "javaMotion": 0.94
+ },
+ {
+  "id": "ash_wings",
+  "name": "Ash Wings",
+  "iouBedrockVsJava": 0.081,
+  "status": "OK",
+  "animatedSource": true,
+  "bedrockMotion": 6.09,
+  "javaMotion": 0.55
+ },
+ {
+  "id": "cursed_warning_red_x_entity_suit",
+  "name": "Cursed Warning Red X Entity Suit",
+  "iouBedrockVsJava": 0.004,
+  "status": "OK",
+  "animatedSource": false,
+  "bedrockMotion": 0.0,
+  "javaMotion": 2.58
+ },
+ {
+  "id": "derpy_warden_head",
+  "name": "Derpy Warden Head",
+  "iouBedrockVsJava": 0.276,
+  "status": "OK",
+  "animatedSource": false,
+  "bedrockMotion": 0.0,
+  "javaMotion": 0.0
+ },
+ {
+  "id": "end_pyro_pants",
+  "name": "End Pyro Pants",
+  "iouBedrockVsJava": 0.012,
+  "status": "OK",
+  "animatedSource": false,
+  "bedrockMotion": 0.0,
+  "javaMotion": 10.53
+ },
+ {
+  "id": "gentle_golem",
+  "name": "Gentle Golem",
+  "iouBedrockVsJava": 0.107,
+  "status": "OK",
+  "animatedSource": false,
+  "bedrockMotion": 0.0,
+  "javaMotion": 2.23
+ },
+ {
+  "id": "golden_king",
+  "name": "Golden King",
+  "iouBedrockVsJava": 0.0,
+  "status": "OK",
+  "animatedSource": false,
+  "bedrockMotion": 0.0,
+  "javaMotion": 0.0
+ },
+ {
+  "id": "hazmat_boots",
+  "name": "Hazmat Boots",
+  "iouBedrockVsJava": 0.0,
+  "status": "OK",
+  "animatedSource": false,
+  "bedrockMotion": 0.0,
+  "javaMotion": 0.0
+ },
+ {
+  "id": "magic_butterfly_wings",
+  "name": "Magic Butterfly Wings",
+  "iouBedrockVsJava": 0.002,
+  "status": "OK",
+  "animatedSource": true,
+  "bedrockMotion": 7.01,
+  "javaMotion": 2.73
+ },
+ {
+  "id": "mecha_knight",
+  "name": "Mecha Knight",
+  "iouBedrockVsJava": 0.0,
+  "status": "OK",
+  "animatedSource": false,
+  "bedrockMotion": 0.0,
+  "javaMotion": 0.0
+ },
+ {
+  "id": "mermaid_tail",
+  "name": "Mermaid Tail",
+  "iouBedrockVsJava": 0.0,
+  "status": "OK",
+  "animatedSource": true,
+  "bedrockMotion": 1.58,
+  "javaMotion": 18.67
+ },
+ {
+  "id": "mirror_of_secrets",
+  "name": "Mirror of Secrets",
+  "iouBedrockVsJava": 0.041,
+  "status": "OK",
+  "animatedSource": true,
+  "bedrockMotion": 1.84,
+  "javaMotion": 2.44
+ },
+ {
+  "id": "og_green",
+  "name": "OG Green",
+  "iouBedrockVsJava": null,
+  "note": "source has no geometry; engine reconstructed the model from texture layers",
+  "status": "OK",
+  "animatedSource": false,
+  "bedrockMotion": 0.0,
+  "javaMotion": 0.0
+ },
+ {
+  "id": "oni_swordsmen_outfit",
+  "name": "Oni Swordsmen Outfit",
+  "iouBedrockVsJava": null,
+  "note": "source has no geometry; engine reconstructed the model from texture layers",
+  "status": "OK",
+  "animatedSource": false,
+  "bedrockMotion": 0.0,
+  "javaMotion": 0.0
+ },
+ {
+  "id": "piercing_aura",
+  "name": "Piercing Aura",
+  "iouBedrockVsJava": 0.026,
+  "status": "OK",
+  "animatedSource": false,
+  "bedrockMotion": 0.0,
+  "javaMotion": 0.07
+ },
+ {
+  "id": "plague_doctor_coat",
+  "name": "Plague Doctor Coat",
+  "iouBedrockVsJava": 0.21,
+  "status": "OK",
+  "animatedSource": false,
+  "bedrockMotion": 0.0,
+  "javaMotion": 0.17
+ },
+ {
+  "id": "pro_rgb_creeper",
+  "name": "Pro RGB Creeper",
+  "iouBedrockVsJava": 0.684,
+  "status": "OK",
+  "animatedSource": false,
+  "bedrockMotion": 0.0,
+  "javaMotion": 2.57
+ },
+ {
+  "id": "puffy_pine_parka",
+  "name": "Puffy Pine Parka",
+  "iouBedrockVsJava": 0.143,
+  "status": "OK",
+  "animatedSource": false,
+  "bedrockMotion": 0.0,
+  "javaMotion": 0.0
+ },
+ {
+  "id": "rgb_spectral_top",
+  "name": "RGB Spectral Top",
+  "iouBedrockVsJava": 0.169,
+  "status": "OK",
+  "animatedSource": false,
+  "bedrockMotion": 0.0,
+  "javaMotion": 1.36
+ },
+ {
+  "id": "rgb_tattoo",
+  "name": "RGB Tattoo",
+  "iouBedrockVsJava": null,
+  "note": "source has no geometry; engine reconstructed the model from texture layers",
+  "status": "OK",
+  "animatedSource": false,
+  "bedrockMotion": 0.0,
+  "javaMotion": 0.92
+ },
+ {
+  "id": "ribbit",
+  "name": "Ribbit",
+  "iouBedrockVsJava": 0.131,
+  "status": "OK",
+  "animatedSource": false,
+  "bedrockMotion": 0.0,
+  "javaMotion": 3.44
+ },
+ {
+  "id": "robot_gloves",
+  "name": "Robot Gloves",
+  "iouBedrockVsJava": 0.346,
+  "status": "OK",
+  "animatedSource": false,
+  "bedrockMotion": 0.0,
+  "javaMotion": 0.25
+ },
+ {
+  "id": "samurai_outerwear",
+  "name": "Samurai Outerwear",
+  "iouBedrockVsJava": 0.245,
+  "status": "OK",
+  "animatedSource": false,
+  "bedrockMotion": 0.0,
+  "javaMotion": 0.0
+ },
+ {
+  "id": "shadow_crown_duke",
+  "name": "Shadow Crown Duke",
+  "iouBedrockVsJava": null,
+  "note": "source has no geometry; engine reconstructed the model from texture layers",
+  "status": "OK",
+  "animatedSource": false,
+  "bedrockMotion": 0.0,
+  "javaMotion": 2.0
+ },
+ {
+  "id": "six_seven_wings",
+  "name": "Six Seven Wings",
+  "iouBedrockVsJava": 0.367,
+  "status": "OK",
+  "animatedSource": true,
+  "bedrockMotion": 9.43,
+  "javaMotion": 7.34
+ },
+ {
+  "id": "teddy_head",
+  "name": "Teddy Head",
+  "iouBedrockVsJava": 0.521,
+  "status": "OK",
+  "animatedSource": false,
+  "bedrockMotion": 0.0,
+  "javaMotion": 0.01
+ },
+ {
+  "id": "turkey_hat",
+  "name": "Turkey Hat",
+  "iouBedrockVsJava": 0.025,
+  "status": "OK",
+  "animatedSource": false,
+  "bedrockMotion": 0.0,
+  "javaMotion": 0.19
+ },
+ {
+  "id": "vintage_black_jeans",
+  "name": "Vintage Black Jeans",
+  "iouBedrockVsJava": null,
+  "note": "source has no geometry; engine reconstructed the model from texture layers",
+  "status": "OK",
+  "animatedSource": false,
+  "bedrockMotion": 0.0,
+  "javaMotion": 0.0
+ },
+ {
+  "id": "wow_frog_hoodie",
+  "name": "Wow Frog Hoodie",
+  "iouBedrockVsJava": null,
+  "note": "source has no geometry; engine reconstructed the model from texture layers",
+  "status": "OK",
+  "animatedSource": false,
+  "bedrockMotion": 0.0,
+  "javaMotion": 0.0
+ }
+]

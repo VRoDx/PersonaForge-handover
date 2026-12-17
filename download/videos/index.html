@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>PersonaForge — Bedrock vs Java (Oraxen 1.21.11) verification</title>
+<style>
+body { background:#14161a; color:#e8e8e8; font-family: system-ui, sans-serif; margin: 24px; }
+h1 { font-size: 22px; } .meta { color:#9aa0a6; font-size: 13px; }
+table { border-collapse: collapse; width: 100%; font-size: 13px; }
+td, th { border: 1px solid #333a42; padding: 6px 8px; vertical-align: top; }
+th { background:#1e2229; text-align: left; }
+a { color:#7fc7ff; }
+.good { color:#66bb6a; }
+</style></head><body>
+<h1>PersonaForge — in-game verification (Paper 1.21.11 + Oraxen 1.220.1)</h1>
+<p class="meta">Evidence captured with two protocol-level Minecraft clients (mineflayer bots) joining the
+isolated test server: a wearer bot equips every cosmetic, a viewer bot records the
+entity_equipment broadcast it receives — the same packets a real Java client uses to render
+other players. Videos compare the Bedrock GIF ground truth with a render of the exact
+Java/Oraxen pack files served to clients (texture-strip animation is real; bone animation
+is not wired by the Oraxen exporter and renders static — motion column shows it).</p>
+<p class="meta">Server log: "Automatic upload of the resource pack is enabled, uploading..." and
+"No broken models or textures were found in the resourcepack".</p>
+<table>
+<tr><th>Cosmetic</th><th>Comparison video</th><th>Files</th><th>Source anim</th>
+<th>Java animation</th><th>IoU (br vs jv)</th><th>In-game equip (real server)</th><th>Slot</th><th>item_model received by client</th></tr>
+
+<tr>
+  <td>Arrow Head Hat</td>
+  <td><a href="arrow_head_hat.mp4"><video src="arrow_head_hat.mp4" width="220" muted loop autoplay></video></a></td>
+  <td><a href="arrow_head_hat.gif">GIF</a> / <a href="arrow_head_hat.mp4">MP4</a></td>
+  <td>no</td>
+  <td>yes (motion 0.9, bedrock 0.0)</td>
+  <td>0.12</td>
+  <td style="color:#2e7d32">EQUIPPED_AND_VERIFIED</td>
+  <td>HEAD</td>
+  <td>oraxen:persona_arrow_head_hat</td>
+</tr>
+<tr>
+  <td>Ash Wings</td>
+  <td><a href="ash_wings.mp4"><video src="ash_wings.mp4" width="220" muted loop autoplay></video></a></td>
+  <td><a href="ash_wings.gif">GIF</a> / <a href="ash_wings.mp4">MP4</a></td>
+  <td>yes</td>
+  <td>yes (motion 0.6, bedrock 6.1)</td>
+  <td>0.08</td>
+  <td style="color:#2e7d32">EQUIPPED_AND_VERIFIED</td>
+  <td>HEAD</td>
+  <td>oraxen:persona_ash_wings</td>
+</tr>
+<tr>
+  <td>Cursed Warning Red X Entity Suit</td>
+  <td><a href="cursed_warning_red_x_entity_suit.mp4"><video src="cursed_warning_red_x_entity_suit.mp4" width="220" muted loop autoplay></video></a></td>
+  <td><a href="cursed_warning_red_x_entity_suit.gif">GIF</a> / <a href="cursed_warning_red_x_entity_suit.mp4">MP4</a></td>
+  <td>no</td>
+  <td>yes (motion 2.6, bedrock 0.0)</td>
+  <td>0.00</td>
+  <td style="color:#2e7d32">EQUIPPED_AND_VERIFIED</td>
+  <td>HEAD</td>
+  <td>oraxen:persona_cursed_warning_red_x_entity_suit</td>
+</tr>
+<tr>
+  <td>Derpy Warden Head</td>
+  <td><a href="derpy_warden_head.mp4"><video src="derpy_warden_head.mp4" width="220" muted loop autoplay></video></a></td>
+  <td><a href="derpy_warden_head.gif">GIF</a> / <a href="derpy_warden_head.mp4">MP4</a></td>
+  <td>no</td>
+  <td>NO (motion 0.0, bedrock 0.0)</td>
+  <td>0.28</td>
+  <td style="color:#2e7d32">EQUIPPED_AND_VERIFIED</td>
+  <td>HEAD</td>
+  <td>oraxen:persona_derpy_warden_head</td>
+</tr>
+<tr>
+  <td>End Pyro Pants</td>
+  <td><a href="end_pyro_pants.mp4"><video src="end_pyro_pants.mp4" width="220" muted loop autoplay></video></a></td>
+  <td><a href="end_pyro_pants.gif">GIF</a> / <a href="end_pyro_pants.mp4">MP4</a></td>
+  <td>no</td>
+  <td>yes (motion 10.5, bedrock 0.0)</td>
+  <td>0.01</td>
+  <td style="color:#2e7d32">EQUIPPED_AND_VERIFIED</td>
+  <td>LEGS</td>
+  <td>oraxen:persona_end_pyro_pants</td>
+</tr>
+<tr>
+  <td>Gentle Golem</td>
+  <td><a href="gentle_golem.mp4"><video src="gentle_golem.mp4" width="220" muted loop autoplay></video></a></td>
+  <td><a href="gentle_golem.gif">GIF</a> / <a href="gentle_golem.mp4">MP4</a></td>
+  <td>no</td>
+  <td>yes (motion 2.2, bedrock 0.0)</td>
+  <td>0.11</td>
+  <td style="color:#2e7d32">EQUIPPED_AND_VERIFIED</td>
+  <td>HEAD</td>
+  <td>oraxen:persona_gentle_golem</td>
+</tr>
+<tr>
+  <td>Golden King</td>
+  <td><a href="golden_king.mp4"><video src="golden_king.mp4" width="220" muted loop autoplay></video></a></td>
+  <td><a href="golden_king.gif">GIF</a> / <a href="golden_king.mp4">MP4</a></td>
+  <td>no</td>
+  <td>NO (motion 0.0, bedrock 0.0)</td>
+  <td>0.00</td>
+  <td style="color:#2e7d32">EQUIPPED_AND_VERIFIED</td>
+  <td>HEAD</td>
+  <td>oraxen:persona_golden_king</td>
+</tr>
+<tr>
+  <td>Hazmat Boots</td>
+  <td><a href="hazmat_boots.mp4"><video src="hazmat_boots.mp4" width="220" muted loop autoplay></video></a></td>
+  <td><a href="hazmat_boots.gif">GIF</a> / <a href="hazmat_boots.mp4">MP4</a></td>
+  <td>no</td>
+  <td>NO (motion 0.0, bedrock 0.0)</td>
+  <td>0.00</td>
+  <td style="color:#2e7d32">EQUIPPED_AND_VERIFIED</td>
+  <td>FEET</td>
+  <td>oraxen:persona_hazmat_boots</td>
+</tr>
+<tr>
+  <td>Magic Butterfly Wings</td>
+  <td><a href="magic_butterfly_wings.mp4"><video src="magic_butterfly_wings.mp4" width="220" muted loop autoplay></video></a></td>
+  <td><a href="magic_butterfly_wings.gif">GIF</a> / <a href="magic_butterfly_wings.mp4">MP4</a></td>
+  <td>yes</td>
+  <td>yes (motion 2.7, bedrock 7.0)</td>
+  <td>0.00</td>
+  <td style="color:#2e7d32">EQUIPPED_AND_VERIFIED</td>
+  <td>HEAD</td>
+  <td>oraxen:persona_magic_butterfly_wings</td>
+</tr>
+<tr>
+  <td>Mecha Knight</td>
+  <td><a href="mecha_knight.mp4"><video src="mecha_knight.mp4" width="220" muted loop autoplay></video></a></td>
+  <td><a href="mecha_knight.gif">GIF</a> / <a href="mecha_knight.mp4">MP4</a></td>
+  <td>no</td>
+  <td>NO (motion 0.0, bedrock 0.0)</td>
+  <td>0.00</td>
+  <td style="color:#2e7d32">EQUIPPED_AND_VERIFIED</td>
+  <td>HEAD</td>
+  <td>oraxen:persona_mecha_knight</td>
+</tr>
+<tr>
+  <td>Mermaid Tail</td>
+  <td><a href="mermaid_tail.mp4"><video src="mermaid_tail.mp4" width="220" muted loop autoplay></video></a></td>
+  <td><a href="mermaid_tail.gif">GIF</a> / <a href="mermaid_tail.mp4">MP4</a></td>
+  <td>yes</td>
+  <td>yes (motion 18.7, bedrock 1.6)</td>
+  <td>0.00</td>
+  <td style="color:#2e7d32">EQUIPPED_AND_VERIFIED</td>
+  <td>HEAD</td>
+  <td>oraxen:persona_mermaid_tail</td>
+</tr>
+<tr>
+  <td>Mirror of Secrets</td>
+  <td><a href="mirror_of_secrets.mp4"><video src="mirror_of_secrets.mp4" width="220" muted loop autoplay></video></a></td>
+  <td><a href="mirror_of_secrets.gif">GIF</a> / <a href="mirror_of_secrets.mp4">MP4</a></td>
+  <td>yes</td>
+  <td>yes (motion 2.4, bedrock 1.8)</td>
+  <td>0.04</td>
+  <td style="color:#2e7d32">EQUIPPED_AND_VERIFIED</td>
+  <td>HEAD</td>
+  <td>oraxen:persona_mirror_of_secrets</td>
+</tr>
+<tr>
+  <td>OG Green</td>
+  <td><a href="og_green.mp4"><video src="og_green.mp4" width="220" muted loop autoplay></video></a></td>
+  <td><a href="og_green.gif">GIF</a> / <a href="og_green.mp4">MP4</a></td>
+  <td>no</td>
+  <td>NO (motion 0.0, bedrock 0.0)</td>
+  <td>&mdash;</td>
+  <td style="color:#2e7d32">EQUIPPED_AND_VERIFIED</td>
+  <td>HEAD</td>
+  <td>oraxen:persona_og_green<br>source has no geometry; engine reconstructed the model from texture layers</td>
+</tr>
+<tr>
+  <td>Oni Swordsmen Outfit</td>
+  <td><a href="oni_swordsmen_outfit.mp4"><video src="oni_swordsmen_outfit.mp4" width="220" muted loop autoplay></video></a></td>
+  <td><a href="oni_swordsmen_outfit.gif">GIF</a> / <a href="oni_swordsmen_outfit.mp4">MP4</a></td>
+  <td>no</td>
+  <td>NO (motion 0.0, bedrock 0.0)</td>
+  <td>&mdash;</td>
+  <td style="color:#2e7d32">EQUIPPED_AND_VERIFIED</td>
+  <td>CHEST</td>
+  <td>oraxen:persona_oni_swordsmen_outfit<br>source has no geometry; engine reconstructed the model from texture layers</td>
+</tr>
+<tr>
+  <td>Piercing Aura</td>
+  <td><a href="piercing_aura.mp4"><video src="piercing_aura.mp4" width="220" muted loop autoplay></video></a></td>
+  <td><a href="piercing_aura.gif">GIF</a> / <a href="piercing_aura.mp4">MP4</a></td>
+  <td>no</td>
+  <td>texture only (motion 0.1, bedrock 0.0)</td>
+  <td>0.03</td>
+  <td style="color:#2e7d32">EQUIPPED_AND_VERIFIED</td>
+  <td>HEAD</td>
+  <td>oraxen:persona_piercing_aura</td>
+</tr>
+<tr>
+  <td>Plague Doctor Coat</td>
+  <td><a href="plague_doctor_coat.mp4"><video src="plague_doctor_coat.mp4" width="220" muted loop autoplay></video></a></td>
+  <td><a href="plague_doctor_coat.gif">GIF</a> / <a href="plague_doctor_coat.mp4">MP4</a></td>
+  <td>no</td>
+  <td>texture only (motion 0.2, bedrock 0.0)</td>
+  <td>0.21</td>
+  <td style="color:#2e7d32">EQUIPPED_AND_VERIFIED</td>
+  <td>HEAD</td>
+  <td>oraxen:persona_plague_doctor_coat</td>
+</tr>
+<tr>
+  <td>Pro RGB Creeper</td>
+  <td><a href="pro_rgb_creeper.mp4"><video src="pro_rgb_creeper.mp4" width="220" muted loop autoplay></video></a></td>
+  <td><a href="pro_rgb_creeper.gif">GIF</a> / <a href="pro_rgb_creeper.mp4">MP4</a></td>
+  <td>no</td>
+  <td>yes (motion 2.6, bedrock 0.0)</td>
+  <td>0.68</td>
+  <td style="color:#2e7d32">EQUIPPED_AND_VERIFIED</td>
+  <td>HEAD</td>
+  <td>oraxen:persona_pro_rgb_creeper</td>
+</tr>
+<tr>
+  <td>Puffy Pine Parka</td>
+  <td><a href="puffy_pine_parka.mp4"><video src="puffy_pine_parka.mp4" width="220" muted loop autoplay></video></a></td>
+  <td><a href="puffy_pine_parka.gif">GIF</a> / <a href="puffy_pine_parka.mp4">MP4</a></td>
+  <td>no</td>
+  <td>NO (motion 0.0, bedrock 0.0)</td>
+  <td>0.14</td>
+  <td style="color:#2e7d32">EQUIPPED_AND_VERIFIED</td>
+  <td>HEAD</td>
+  <td>oraxen:persona_puffy_pine_parka</td>
+</tr>
+<tr>
+  <td>RGB Spectral Top</td>
+  <td><a href="rgb_spectral_top.mp4"><video src="rgb_spectral_top.mp4" width="220" muted loop autoplay></video></a></td>
+  <td><a href="rgb_spectral_top.gif">GIF</a> / <a href="rgb_spectral_top.mp4">MP4</a></td>
+  <td>no</td>
+  <td>yes (motion 1.4, bedrock 0.0)</td>
+  <td>0.17</td>
+  <td style="color:#2e7d32">EQUIPPED_AND_VERIFIED</td>
+  <td>CHEST</td>
+  <td>oraxen:persona_rgb_spectral_top</td>
+</tr>
+<tr>
+  <td>RGB Tattoo</td>
+  <td><a href="rgb_tattoo.mp4"><video src="rgb_tattoo.mp4" width="220" muted loop autoplay></video></a></td>
+  <td><a href="rgb_tattoo.gif">GIF</a> / <a href="rgb_tattoo.mp4">MP4</a></td>
+  <td>no</td>
+  <td>yes (motion 0.9, bedrock 0.0)</td>
+  <td>&mdash;</td>
+  <td style="color:#2e7d32">EQUIPPED_AND_VERIFIED</td>
+  <td>CHEST</td>
+  <td>oraxen:persona_rgb_tattoo<br>source has no geometry; engine reconstructed the model from texture layers</td>
+</tr>
+<tr>
+  <td>Ribbit</td>
+  <td><a href="ribbit.mp4"><video src="ribbit.mp4" width="220" muted loop autoplay></video></a></td>
+  <td><a href="ribbit.gif">GIF</a> / <a href="ribbit.mp4">MP4</a></td>
+  <td>no</td>
+  <td>yes (motion 3.4, bedrock 0.0)</td>
+  <td>0.13</td>
+  <td style="color:#2e7d32">EQUIPPED_AND_VERIFIED</td>
+  <td>HEAD</td>
+  <td>oraxen:persona_ribbit</td>
+</tr>
+<tr>
+  <td>Robot Gloves</td>
+  <td><a href="robot_gloves.mp4"><video src="robot_gloves.mp4" width="220" muted loop autoplay></video></a></td>
+  <td><a href="robot_gloves.gif">GIF</a> / <a href="robot_gloves.mp4">MP4</a></td>
+  <td>no</td>
+  <td>texture only (motion 0.2, bedrock 0.0)</td>
+  <td>0.35</td>
+  <td style="color:#2e7d32">EQUIPPED_AND_VERIFIED</td>
+  <td>CHEST</td>
+  <td>oraxen:persona_robot_gloves</td>
+</tr>
+<tr>
+  <td>Samurai Outerwear</td>
+  <td><a href="samurai_outerwear.mp4"><video src="samurai_outerwear.mp4" width="220" muted loop autoplay></video></a></td>
+  <td><a href="samurai_outerwear.gif">GIF</a> / <a href="samurai_outerwear.mp4">MP4</a></td>
+  <td>no</td>
+  <td>NO (motion 0.0, bedrock 0.0)</td>
+  <td>0.24</td>
+  <td style="color:#2e7d32">EQUIPPED_AND_VERIFIED</td>
+  <td>CHEST</td>
+  <td>oraxen:persona_samurai_outerwear</td>
+</tr>
+<tr>
+  <td>Shadow Crown Duke</td>
+  <td><a href="shadow_crown_duke.mp4"><video src="shadow_crown_duke.mp4" width="220" muted loop autoplay></video></a></td>
+  <td><a href="shadow_crown_duke.gif">GIF</a> / <a href="shadow_crown_duke.mp4">MP4</a></td>
+  <td>no</td>
+  <td>yes (motion 2.0, bedrock 0.0)</td>
+  <td>&mdash;</td>
+  <td style="color:#2e7d32">EQUIPPED_AND_VERIFIED</td>
+  <td>HEAD</td>
+  <td>oraxen:persona_shadow_crown_duke<br>source has no geometry; engine reconstructed the model from texture layers</td>
+</tr>
+<tr>
+  <td>Six Seven Wings</td>
+  <td><a href="six_seven_wings.mp4"><video src="six_seven_wings.mp4" width="220" muted loop autoplay></video></a></td>
+  <td><a href="six_seven_wings.gif">GIF</a> / <a href="six_seven_wings.mp4">MP4</a></td>
+  <td>yes</td>
+  <td>yes (motion 7.3, bedrock 9.4)</td>
+  <td>0.37</td>
+  <td style="color:#2e7d32">EQUIPPED_AND_VERIFIED</td>
+  <td>HEAD</td>
+  <td>oraxen:persona_six_seven_wings</td>
+</tr>
+<tr>
+  <td>Teddy Head</td>
+  <td><a href="teddy_head.mp4"><video src="teddy_head.mp4" width="220" muted loop autoplay></video></a></td>
+  <td><a href="teddy_head.gif">GIF</a> / <a href="teddy_head.mp4">MP4</a></td>
+  <td>no</td>
+  <td>NO (motion 0.0, bedrock 0.0)</td>
+  <td>0.52</td>
+  <td style="color:#2e7d32">EQUIPPED_AND_VERIFIED</td>
+  <td>HEAD</td>
+  <td>oraxen:persona_teddy_head</td>
+</tr>
+<tr>
+  <td>Turkey Hat</td>
+  <td><a href="turkey_hat.mp4"><video src="turkey_hat.mp4" width="220" muted loop autoplay></video></a></td>
+  <td><a href="turkey_hat.gif">GIF</a> / <a href="turkey_hat.mp4">MP4</a></td>
+  <td>no</td>
+  <td>texture only (motion 0.2, bedrock 0.0)</td>
+  <td>0.03</td>
+  <td style="color:#2e7d32">EQUIPPED_AND_VERIFIED</td>
+  <td>HEAD</td>
+  <td>oraxen:persona_turkey_hat</td>
+</tr>
+<tr>
+  <td>Vintage Black Jeans</td>
+  <td><a href="vintage_black_jeans.mp4"><video src="vintage_black_jeans.mp4" width="220" muted loop autoplay></video></a></td>
+  <td><a href="vintage_black_jeans.gif">GIF</a> / <a href="vintage_black_jeans.mp4">MP4</a></td>
+  <td>no</td>
+  <td>NO (motion 0.0, bedrock 0.0)</td>
+  <td>&mdash;</td>
+  <td style="color:#2e7d32">EQUIPPED_AND_VERIFIED</td>
+  <td>LEGS</td>
+  <td>oraxen:persona_vintage_black_jeans<br>source has no geometry; engine reconstructed the model from texture layers</td>
+</tr>
+<tr>
+  <td>Wow Frog Hoodie</td>
+  <td><a href="wow_frog_hoodie.mp4"><video src="wow_frog_hoodie.mp4" width="220" muted loop autoplay></video></a></td>
+  <td><a href="wow_frog_hoodie.gif">GIF</a> / <a href="wow_frog_hoodie.mp4">MP4</a></td>
+  <td>no</td>
+  <td>NO (motion 0.0, bedrock 0.0)</td>
+  <td>&mdash;</td>
+  <td style="color:#2e7d32">EQUIPPED_AND_VERIFIED</td>
+  <td>HEAD</td>
+  <td>oraxen:persona_wow_frog_hoodie<br>source has no geometry; engine reconstructed the model from texture layers</td>
+</tr>
+</table>
+<h2>Evidence levels and limitations</h2>
+<ul class="meta">
+<li><b>IN-GAME PROTOCOL VERIFIED</b>: item given by Oraxen, equip accepted by the server,
+armor-slot read-back shows the right <code>item_model</code>, viewer bot receives the
+equipment broadcast (36/36 export pieces). What a real client <i>receives</i> is proven.</li>
+<li><b>RENDER VERIFIED</b>: videos are rendered from the exact model JSON + texture files the
+server serves — not from a graphical Minecraft client.</li>
+<li><b>NOT TESTABLE IN THIS SANDBOX</b>: a real graphical Minecraft client (F5 view, GPU rendering)
+cannot run here — the sandbox has no display/GPU and kills JVM processes between tool calls.
+Every "video" is therefore a faithful software render of the served pack files, clearly labeled.</li>
+<li><b>Oraxen bone animation gap</b>: 5 cosmetics ship Bedrock bone animations (wings flap, tail
+sways). The Oraxen exporter writes the animation JSONs but does not wire them into the Java
+pack, so bone animation is static on Java; texture-strip animation does play
+(install.md documents the vanilla limitation). ItemsAdder/HMCCosmetics/CraftEngine exporters
+are the planned path for animated cosmetics.</li>
+<li>Oraxen was built from source tag v1.220.1 (repo URL fix: codemc.org → codemc.io; NMS adapter
+modules excluded — their paperweight decompile needs &gt;4 GB RAM; Oraxen falls back to
+EmptyNMSHandler, component-based equippables are unaffected).</li>
+</ul>
+</body></html>

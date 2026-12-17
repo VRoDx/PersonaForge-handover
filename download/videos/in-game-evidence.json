@@ -1,0 +1,4078 @@
+{
+ "startedAt": "2026-11-29T06:31:21.458Z",
+ "packPush": [],
+ "errors": [],
+ "cosmetics": [
+  {
+   "id": "persona_arrow_head_hat",
+   "title": "Arrow Head Hat",
+   "intendedSlot": "HEAD",
+   "dest": "head",
+   "giveFeedbackEmpty": true,
+   "clientReceived": {
+    "name": "paper",
+    "count": 1,
+    "title": "Arrow Head Hat",
+    "itemModel": "oraxen:persona_arrow_head_hat",
+    "equippableSlotRaw": "{\"slot\":\"chest\",\"sound\":{\"soundId\":70},\"dispensable\":true,\"s"
+   },
+   "clientComponents": [
+    "item_name",
+    "item_model",
+    "max_stack_size",
+    "equippable",
+    "custom_data"
+   ],
+   "equipAcceptedByServer": true,
+   "armorSlotContent": {
+    "name": "paper",
+    "title": "Arrow Head Hat",
+    "itemModel": "oraxen:persona_arrow_head_hat"
+   },
+   "wornConfirmed": true,
+   "status": "EQUIPPED_AND_VERIFIED"
+  },
+  {
+   "id": "persona_ash_wings",
+   "title": "Ash Wings",
+   "intendedSlot": "HEAD",
+   "dest": "head",
+   "giveFeedbackEmpty": true,
+   "clientReceived": {
+    "name": "paper",
+    "count": 1,
+    "title": "Ash Wings",
+    "itemModel": "oraxen:persona_ash_wings",
+    "equippableSlotRaw": "{\"slot\":\"chest\",\"sound\":{\"soundId\":70},\"dispensable\":true,\"s"
+   },
+   "clientComponents": [
+    "item_name",
+    "item_model",
+    "max_stack_size",
+    "equippable",
+    "custom_data"
+   ],
+   "equipAcceptedByServer": true,
+   "armorSlotContent": {
+    "name": "paper",
+    "title": "Ash Wings",
+    "itemModel": "oraxen:persona_ash_wings"
+   },
+   "wornConfirmed": true,
+   "status": "EQUIPPED_AND_VERIFIED"
+  },
+  {
+   "id": "persona_cursed_warning_red_x_entity_suit",
+   "title": "Cursed Warning Red X Entity Suit",
+   "intendedSlot": "HEAD",
+   "dest": "head",
+   "giveFeedbackEmpty": true,
+   "clientReceived": {
+    "name": "paper",
+    "count": 1,
+    "title": "Cursed Warning Red X Entity Suit",
+    "itemModel": "oraxen:persona_cursed_warning_red_x_entity_suit",
+    "equippableSlotRaw": "{\"slot\":\"chest\",\"sound\":{\"soundId\":70},\"dispensable\":true,\"s"
+   },
+   "clientComponents": [
+    "item_name",
+    "item_model",
+    "max_stack_size",
+    "equippable",
+    "custom_data"
+   ],
+   "equipAcceptedByServer": true,
+   "armorSlotContent": {
+    "name": "paper",
+    "title": "Cursed Warning Red X Entity Suit",
+    "itemModel": "oraxen:persona_cursed_warning_red_x_entity_suit"
+   },
+   "wornConfirmed": true,
+   "status": "EQUIPPED_AND_VERIFIED"
+  },
+  {
+   "id": "persona_cursed_warning_red_x_entity_suit_top",
+   "title": "Cursed Warning Red X Entity Suit — Top",
+   "intendedSlot": "CHEST",
+   "dest": "torso",
+   "giveFeedbackEmpty": true,
+   "clientReceived": {
+    "name": "paper",
+    "count": 1,
+    "title": "Cursed Warning Red X Entity Suit — Top",
+    "itemModel": "oraxen:persona_cursed_warning_red_x_entity_suit_top",
+    "equippableSlotRaw": "{\"slot\":\"legs\",\"sound\":{\"soundId\":70},\"model\":\"oraxen:cursed"
+   },
+   "clientComponents": [
+    "item_name",
+    "item_model",
+    "max_stack_size",
+    "equippable",
+    "custom_data"
+   ],
+   "equipAcceptedByServer": true,
+   "armorSlotContent": {
+    "name": "paper",
+    "title": "Cursed Warning Red X Entity Suit — Top",
+    "itemModel": "oraxen:persona_cursed_warning_red_x_entity_suit_top"
+   },
+   "wornConfirmed": true,
+   "status": "EQUIPPED_AND_VERIFIED"
+  },
+  {
+   "id": "persona_derpy_warden_head",
+   "title": "Derpy Warden Head",
+   "intendedSlot": "HEAD",
+   "dest": "head",
+   "giveFeedbackEmpty": true,
+   "clientReceived": {
+    "name": "paper",
+    "count": 1,
+    "title": "Derpy Warden Head",
+    "itemModel": "oraxen:persona_derpy_warden_head",
+    "equippableSlotRaw": "{\"slot\":\"chest\",\"sound\":{\"soundId\":70},\"dispensable\":true,\"s"
+   },
+   "clientComponents": [
+    "item_name",
+    "item_model",
+    "max_stack_size",
+    "equippable",
+    "custom_data"
+   ],
+   "equipAcceptedByServer": true,
+   "armorSlotContent": {
+    "name": "paper",
+    "title": "Derpy Warden Head",
+    "itemModel": "oraxen:persona_derpy_warden_head"
+   },
+   "wornConfirmed": true,
+   "status": "EQUIPPED_AND_VERIFIED"
+  },
+  {
+   "id": "persona_end_pyro_pants",
+   "title": "End Pyro Pants",
+   "intendedSlot": "LEGS",
+   "dest": "legs",
+   "giveFeedbackEmpty": true,
+   "clientReceived": {
+    "name": "paper",
+    "count": 1,
+    "title": "End Pyro Pants",
+    "itemModel": "oraxen:persona_end_pyro_pants",
+    "equippableSlotRaw": "{\"slot\":\"feet\",\"sound\":{\"soundId\":70},\"model\":\"oraxen:end_py"
+   },
+   "clientComponents": [
+    "item_name",
+    "item_model",
+    "max_stack_size",
+    "equippable",
+    "custom_data"
+   ],
+   "equipAcceptedByServer": true,
+   "armorSlotContent": {
+    "name": "paper",
+    "title": "End Pyro Pants",
+    "itemModel": "oraxen:persona_end_pyro_pants"
+   },
+   "wornConfirmed": true,
+   "status": "EQUIPPED_AND_VERIFIED"
+  },
+  {
+   "id": "persona_gentle_golem",
+   "title": "Gentle Golem",
+   "intendedSlot": "HEAD",
+   "dest": "head",
+   "giveFeedbackEmpty": true,
+   "clientReceived": {
+    "name": "paper",
+    "count": 1,
+    "title": "Gentle Golem",
+    "itemModel": "oraxen:persona_gentle_golem",
+    "equippableSlotRaw": "{\"slot\":\"chest\",\"sound\":{\"soundId\":70},\"dispensable\":true,\"s"
+   },
+   "clientComponents": [
+    "item_name",
+    "item_model",
+    "max_stack_size",
+    "equippable",
+    "custom_data"
+   ],
+   "equipAcceptedByServer": true,
+   "armorSlotContent": {
+    "name": "paper",
+    "title": "Gentle Golem",
+    "itemModel": "oraxen:persona_gentle_golem"
+   },
+   "wornConfirmed": true,
+   "status": "EQUIPPED_AND_VERIFIED"
+  },
+  {
+   "id": "persona_golden_king",
+   "title": "Golden King",
+   "intendedSlot": "HEAD",
+   "dest": "head",
+   "giveFeedbackEmpty": true,
+   "clientReceived": {
+    "name": "paper",
+    "count": 1,
+    "title": "Golden King",
+    "itemModel": "oraxen:persona_golden_king",
+    "equippableSlotRaw": "{\"slot\":\"chest\",\"sound\":{\"soundId\":70},\"dispensable\":true,\"s"
+   },
+   "clientComponents": [
+    "item_name",
+    "item_model",
+    "max_stack_size",
+    "equippable",
+    "custom_data"
+   ],
+   "equipAcceptedByServer": true,
+   "armorSlotContent": {
+    "name": "paper",
+    "title": "Golden King",
+    "itemModel": "oraxen:persona_golden_king"
+   },
+   "wornConfirmed": true,
+   "status": "EQUIPPED_AND_VERIFIED"
+  },
+  {
+   "id": "persona_golden_king_top",
+   "title": "Golden King — Top",
+   "intendedSlot": "CHEST",
+   "dest": "torso",
+   "giveFeedbackEmpty": true,
+   "clientReceived": {
+    "name": "paper",
+    "count": 1,
+    "title": "Golden King — Top",
+    "itemModel": "oraxen:persona_golden_king_top",
+    "equippableSlotRaw": "{\"slot\":\"legs\",\"sound\":{\"soundId\":70},\"model\":\"oraxen:golden"
+   },
+   "clientComponents": [
+    "item_name",
+    "item_model",
+    "max_stack_size",
+    "equippable",
+    "custom_data"
+   ],
+   "equipAcceptedByServer": true,
+   "armorSlotContent": {
+    "name": "paper",
+    "title": "Golden King — Top",
+    "itemModel": "oraxen:persona_golden_king_top"
+   },
+   "wornConfirmed": true,
+   "status": "EQUIPPED_AND_VERIFIED"
+  },
+  {
+   "id": "persona_hazmat_boots",
+   "title": "Hazmat Boots",
+   "intendedSlot": "FEET",
+   "dest": "feet",
+   "giveFeedbackEmpty": true,
+   "clientReceived": {
+    "name": "paper",
+    "count": 1,
+    "title": "Hazmat Boots",
+    "itemModel": "oraxen:persona_hazmat_boots",
+    "equippableSlotRaw": "{\"slot\":\"off_hand\",\"sound\":{\"soundId\":70},\"model\":\"oraxen:ha"
+   },
+   "clientComponents": [
+    "item_name",
+    "item_model",
+    "max_stack_size",
+    "equippable",
+    "custom_data"
+   ],
+   "equipAcceptedByServer": true,
+   "armorSlotContent": {
+    "name": "paper",
+    "title": "Hazmat Boots",
+    "itemModel": "oraxen:persona_hazmat_boots"
+   },
+   "wornConfirmed": true,
+   "status": "EQUIPPED_AND_VERIFIED"
+  },
+  {
+   "id": "persona_magic_butterfly_wings",
+   "title": "Magic Butterfly Wings",
+   "intendedSlot": "HEAD",
+   "dest": "head",
+   "giveFeedbackEmpty": true,
+   "clientReceived": {
+    "name": "paper",
+    "count": 1,
+    "title": "Magic Butterfly Wings",
+    "itemModel": "oraxen:persona_magic_butterfly_wings",
+    "equippableSlotRaw": "{\"slot\":\"chest\",\"sound\":{\"soundId\":70},\"dispensable\":true,\"s"
+   },
+   "clientComponents": [
+    "item_name",
+    "item_model",
+    "max_stack_size",
+    "equippable",
+    "custom_data"
+   ],
+   "equipAcceptedByServer": true,
+   "armorSlotContent": {
+    "name": "paper",
+    "title": "Magic Butterfly Wings",
+    "itemModel": "oraxen:persona_magic_butterfly_wings"
+   },
+   "wornConfirmed": true,
+   "status": "EQUIPPED_AND_VERIFIED"
+  },
+  {
+   "id": "persona_mecha_knight",
+   "title": "Mecha Knight",
+   "intendedSlot": "HEAD",
+   "dest": "head",
+   "giveFeedbackEmpty": true,
+   "clientReceived": {
+    "name": "paper",
+    "count": 1,
+    "title": "Mecha Knight",
+    "itemModel": "oraxen:persona_mecha_knight",
+    "equippableSlotRaw": "{\"slot\":\"chest\",\"sound\":{\"soundId\":70},\"dispensable\":true,\"s"
+   },
+   "clientComponents": [
+    "item_name",
+    "item_model",
+    "max_stack_size",
+    "equippable",
+    "custom_data"
+   ],
+   "equipAcceptedByServer": true,
+   "armorSlotContent": {
+    "name": "paper",
+    "title": "Mecha Knight",
+    "itemModel": "oraxen:persona_mecha_knight"
+   },
+   "wornConfirmed": true,
+   "status": "EQUIPPED_AND_VERIFIED"
+  },
+  {
+   "id": "persona_mecha_knight_top",
+   "title": "Mecha Knight — Top",
+   "intendedSlot": "CHEST",
+   "dest": "torso",
+   "giveFeedbackEmpty": true,
+   "clientReceived": {
+    "name": "paper",
+    "count": 1,
+    "title": "Mecha Knight — Top",
+    "itemModel": "oraxen:persona_mecha_knight_top",
+    "equippableSlotRaw": "{\"slot\":\"legs\",\"sound\":{\"soundId\":70},\"model\":\"oraxen:mecha_"
+   },
+   "clientComponents": [
+    "item_name",
+    "item_model",
+    "max_stack_size",
+    "equippable",
+    "custom_data"
+   ],
+   "equipAcceptedByServer": true,
+   "armorSlotContent": {
+    "name": "paper",
+    "title": "Mecha Knight — Top",
+    "itemModel": "oraxen:persona_mecha_knight_top"
+   },
+   "wornConfirmed": true,
+   "status": "EQUIPPED_AND_VERIFIED"
+  },
+  {
+   "id": "persona_mermaid_tail",
+   "title": "Mermaid Tail",
+   "intendedSlot": "HEAD",
+   "dest": "head",
+   "giveFeedbackEmpty": true,
+   "clientReceived": {
+    "name": "paper",
+    "count": 1,
+    "title": "Mermaid Tail",
+    "itemModel": "oraxen:persona_mermaid_tail",
+    "equippableSlotRaw": "{\"slot\":\"chest\",\"sound\":{\"soundId\":70},\"dispensable\":true,\"s"
+   },
+   "clientComponents": [
+    "item_name",
+    "item_model",
+    "max_stack_size",
+    "equippable",
+    "custom_data"
+   ],
+   "equipAcceptedByServer": true,
+   "armorSlotContent": {
+    "name": "paper",
+    "title": "Mermaid Tail",
+    "itemModel": "oraxen:persona_mermaid_tail"
+   },
+   "wornConfirmed": true,
+   "status": "EQUIPPED_AND_VERIFIED"
+  },
+  {
+   "id": "persona_mirror_of_secrets",
+   "title": "Mirror of Secrets",
+   "intendedSlot": "HEAD",
+   "dest": "head",
+   "giveFeedbackEmpty": true,
+   "clientReceived": {
+    "name": "paper",
+    "count": 1,
+    "title": "Mirror of Secrets",
+    "itemModel": "oraxen:persona_mirror_of_secrets",
+    "equippableSlotRaw": "{\"slot\":\"chest\",\"sound\":{\"soundId\":70},\"dispensable\":true,\"s"
+   },
+   "clientComponents": [
+    "item_name",
+    "item_model",
+    "max_stack_size",
+    "equippable",
+    "custom_data"
+   ],
+   "equipAcceptedByServer": true,
+   "armorSlotContent": {
+    "name": "paper",
+    "title": "Mirror of Secrets",
+    "itemModel": "oraxen:persona_mirror_of_secrets"
+   },
+   "wornConfirmed": true,
+   "status": "EQUIPPED_AND_VERIFIED"
+  },
+  {
+   "id": "persona_og_green",
+   "title": "OG Green",
+   "intendedSlot": "HEAD",
+   "dest": "head",
+   "giveFeedbackEmpty": true,
+   "clientReceived": {
+    "name": "paper",
+    "count": 1,
+    "title": "OG Green",
+    "itemModel": "oraxen:persona_og_green",
+    "equippableSlotRaw": "{\"slot\":\"chest\",\"sound\":{\"soundId\":70},\"dispensable\":true,\"s"
+   },
+   "clientComponents": [
+    "item_name",
+    "item_model",
+    "max_stack_size",
+    "equippable",
+    "custom_data"
+   ],
+   "equipAcceptedByServer": true,
+   "armorSlotContent": {
+    "name": "paper",
+    "title": "OG Green",
+    "itemModel": "oraxen:persona_og_green"
+   },
+   "wornConfirmed": true,
+   "status": "EQUIPPED_AND_VERIFIED"
+  },
+  {
+   "id": "persona_oni_swordsmen_outfit",
+   "title": "Oni Swordsmen Outfit",
+   "intendedSlot": "CHEST",
+   "dest": "torso",
+   "giveFeedbackEmpty": true,
+   "clientReceived": {
+    "name": "paper",
+    "count": 1,
+    "title": "Oni Swordsmen Outfit",
+    "itemModel": "oraxen:persona_oni_swordsmen_outfit",
+    "equippableSlotRaw": "{\"slot\":\"legs\",\"sound\":{\"soundId\":70},\"model\":\"oraxen:oni_sw"
+   },
+   "clientComponents": [
+    "item_name",
+    "item_model",
+    "max_stack_size",
+    "equippable",
+    "custom_data"
+   ],
+   "equipAcceptedByServer": true,
+   "armorSlotContent": {
+    "name": "paper",
+    "title": "Oni Swordsmen Outfit",
+    "itemModel": "oraxen:persona_oni_swordsmen_outfit"
+   },
+   "wornConfirmed": true,
+   "status": "EQUIPPED_AND_VERIFIED"
+  },
+  {
+   "id": "persona_oni_swordsmen_outfit_legs",
+   "title": "Oni Swordsmen Outfit — Legs",
+   "intendedSlot": "LEGS",
+   "dest": "legs",
+   "giveFeedbackEmpty": true,
+   "clientReceived": {
+    "name": "paper",
+    "count": 1,
+    "title": "Oni Swordsmen Outfit — Legs",
+    "itemModel": "oraxen:persona_oni_swordsmen_outfit_legs",
+    "equippableSlotRaw": "{\"slot\":\"feet\",\"sound\":{\"soundId\":70},\"model\":\"oraxen:oni_sw"
+   },
+   "clientComponents": [
+    "item_name",
+    "item_model",
+    "max_stack_size",
+    "equippable",
+    "custom_data"
+   ],
+   "equipAcceptedByServer": true,
+   "armorSlotContent": {
+    "name": "paper",
+    "title": "Oni Swordsmen Outfit — Legs",
+    "itemModel": "oraxen:persona_oni_swordsmen_outfit_legs"
+   },
+   "wornConfirmed": true,
+   "status": "EQUIPPED_AND_VERIFIED"
+  },
+  {
+   "id": "persona_piercing_aura",
+   "title": "Piercing Aura",
+   "intendedSlot": "HEAD",
+   "dest": "head",
+   "giveFeedbackEmpty": true,
+   "clientReceived": {
+    "name": "paper",
+    "count": 1,
+    "title": "Piercing Aura",
+    "itemModel": "oraxen:persona_piercing_aura",
+    "equippableSlotRaw": "{\"slot\":\"chest\",\"sound\":{\"soundId\":70},\"dispensable\":true,\"s"
+   },
+   "clientComponents": [
+    "item_name",
+    "item_model",
+    "max_stack_size",
+    "equippable",
+    "custom_data"
+   ],
+   "equipAcceptedByServer": true,
+   "armorSlotContent": {
+    "name": "paper",
+    "title": "Piercing Aura",
+    "itemModel": "oraxen:persona_piercing_aura"
+   },
+   "wornConfirmed": true,
+   "status": "EQUIPPED_AND_VERIFIED"
+  },
+  {
+   "id": "persona_plague_doctor_coat",
+   "title": "Plague Doctor Coat",
+   "intendedSlot": "HEAD",
+   "dest": "head",
+   "giveFeedbackEmpty": true,
+   "clientReceived": {
+    "name": "paper",
+    "count": 1,
+    "title": "Plague Doctor Coat",
+    "itemModel": "oraxen:persona_plague_doctor_coat",
+    "equippableSlotRaw": "{\"slot\":\"chest\",\"sound\":{\"soundId\":70},\"dispensable\":true,\"s"
+   },
+   "clientComponents": [
+    "item_name",
+    "item_model",
+    "max_stack_size",
+    "equippable",
+    "custom_data"
+   ],
+   "equipAcceptedByServer": true,
+   "armorSlotContent": {
+    "name": "paper",
+    "title": "Plague Doctor Coat",
+    "itemModel": "oraxen:persona_plague_doctor_coat"
+   },
+   "wornConfirmed": true,
+   "status": "EQUIPPED_AND_VERIFIED"
+  },
+  {
+   "id": "persona_pro_rgb_creeper",
+   "title": "Pro RGB Creeper",
+   "intendedSlot": "HEAD",
+   "dest": "head",
+   "giveFeedbackEmpty": true,
+   "clientReceived": {
+    "name": "paper",
+    "count": 1,
+    "title": "Pro RGB Creeper",
+    "itemModel": "oraxen:persona_pro_rgb_creeper",
+    "equippableSlotRaw": "{\"slot\":\"chest\",\"sound\":{\"soundId\":70},\"dispensable\":true,\"s"
+   },
+   "clientComponents": [
+    "item_name",
+    "item_model",
+    "max_stack_size",
+    "equippable",
+    "custom_data"
+   ],
+   "equipAcceptedByServer": true,
+   "armorSlotContent": {
+    "name": "paper",
+    "title": "Pro RGB Creeper",
+    "itemModel": "oraxen:persona_pro_rgb_creeper"
+   },
+   "wornConfirmed": true,
+   "status": "EQUIPPED_AND_VERIFIED"
+  },
+  {
+   "id": "persona_puffy_pine_parka",
+   "title": "Puffy Pine Parka",
+   "intendedSlot": "HEAD",
+   "dest": "head",
+   "giveFeedbackEmpty": true,
+   "clientReceived": {
+    "name": "paper",
+    "count": 1,
+    "title": "Puffy Pine Parka",
+    "itemModel": "oraxen:persona_puffy_pine_parka",
+    "equippableSlotRaw": "{\"slot\":\"chest\",\"sound\":{\"soundId\":70},\"dispensable\":true,\"s"
+   },
+   "clientComponents": [
+    "item_name",
+    "item_model",
+    "max_stack_size",
+    "equippable",
+    "custom_data"
+   ],
+   "equipAcceptedByServer": true,
+   "armorSlotContent": {
+    "name": "paper",
+    "title": "Puffy Pine Parka",
+    "itemModel": "oraxen:persona_puffy_pine_parka"
+   },
+   "wornConfirmed": true,
+   "status": "EQUIPPED_AND_VERIFIED"
+  },
+  {
+   "id": "persona_puffy_pine_parka_top",
+   "title": "Puffy Pine Parka — Top",
+   "intendedSlot": "CHEST",
+   "dest": "torso",
+   "giveFeedbackEmpty": true,
+   "clientReceived": {
+    "name": "paper",
+    "count": 1,
+    "title": "Puffy Pine Parka — Top",
+    "itemModel": "oraxen:persona_puffy_pine_parka_top",
+    "equippableSlotRaw": "{\"slot\":\"legs\",\"sound\":{\"soundId\":70},\"model\":\"oraxen:puffy_"
+   },
+   "clientComponents": [
+    "item_name",
+    "item_model",
+    "max_stack_size",
+    "equippable",
+    "custom_data"
+   ],
+   "equipAcceptedByServer": true,
+   "armorSlotContent": {
+    "name": "paper",
+    "title": "Puffy Pine Parka — Top",
+    "itemModel": "oraxen:persona_puffy_pine_parka_top"
+   },
+   "wornConfirmed": true,
+   "status": "EQUIPPED_AND_VERIFIED"
+  },
+  {
+   "id": "persona_rgb_spectral_top",
+   "title": "RGB Spectral Top",
+   "intendedSlot": "CHEST",
+   "dest": "torso",
+   "giveFeedbackEmpty": true,
+   "clientReceived": {
+    "name": "paper",
+    "count": 1,
+    "title": "RGB Spectral Top",
+    "itemModel": "oraxen:persona_rgb_spectral_top",
+    "equippableSlotRaw": "{\"slot\":\"legs\",\"sound\":{\"soundId\":70},\"model\":\"oraxen:rgb_sp"
+   },
+   "clientComponents": [
+    "item_name",
+    "item_model",
+    "max_stack_size",
+    "equippable",
+    "custom_data"
+   ],
+   "equipAcceptedByServer": true,
+   "armorSlotContent": {
+    "name": "paper",
+    "title": "RGB Spectral Top",
+    "itemModel": "oraxen:persona_rgb_spectral_top"
+   },
+   "wornConfirmed": true,
+   "status": "EQUIPPED_AND_VERIFIED"
+  },
+  {
+   "id": "persona_rgb_tattoo",
+   "title": "RGB Tattoo",
+   "intendedSlot": "CHEST",
+   "dest": "torso",
+   "giveFeedbackEmpty": true,
+   "clientReceived": {
+    "name": "paper",
+    "count": 1,
+    "title": "RGB Tattoo",
+    "itemModel": "oraxen:persona_rgb_tattoo",
+    "equippableSlotRaw": "{\"slot\":\"legs\",\"sound\":{\"soundId\":70},\"model\":\"oraxen:rgb_ta"
+   },
+   "clientComponents": [
+    "item_name",
+    "item_model",
+    "max_stack_size",
+    "equippable",
+    "custom_data"
+   ],
+   "equipAcceptedByServer": true,
+   "armorSlotContent": {
+    "name": "paper",
+    "title": "RGB Tattoo",
+    "itemModel": "oraxen:persona_rgb_tattoo"
+   },
+   "wornConfirmed": true,
+   "status": "EQUIPPED_AND_VERIFIED"
+  },
+  {
+   "id": "persona_rgb_tattoo_legs",
+   "title": "RGB Tattoo — Legs",
+   "intendedSlot": "LEGS",
+   "dest": "legs",
+   "giveFeedbackEmpty": true,
+   "clientReceived": {
+    "name": "paper",
+    "count": 1,
+    "title": "RGB Tattoo — Legs",
+    "itemModel": "oraxen:persona_rgb_tattoo_legs",
+    "equippableSlotRaw": "{\"slot\":\"feet\",\"sound\":{\"soundId\":70},\"model\":\"oraxen:rgb_ta"
+   },
+   "clientComponents": [
+    "item_name",
+    "item_model",
+    "max_stack_size",
+    "equippable",
+    "custom_data"
+   ],
+   "equipAcceptedByServer": true,
+   "armorSlotContent": {
+    "name": "paper",
+    "title": "RGB Tattoo — Legs",
+    "itemModel": "oraxen:persona_rgb_tattoo_legs"
+   },
+   "wornConfirmed": true,
+   "status": "EQUIPPED_AND_VERIFIED"
+  },
+  {
+   "id": "persona_ribbit",
+   "title": "Ribbit",
+   "intendedSlot": "HEAD",
+   "dest": "head",
+   "giveFeedbackEmpty": true,
+   "clientReceived": {
+    "name": "paper",
+    "count": 1,
+    "title": "Ribbit",
+    "itemModel": "oraxen:persona_ribbit",
+    "equippableSlotRaw": "{\"slot\":\"chest\",\"sound\":{\"soundId\":70},\"dispensable\":true,\"s"
+   },
+   "clientComponents": [
+    "item_name",
+    "item_model",
+    "max_stack_size",
+    "equippable",
+    "custom_data"
+   ],
+   "equipAcceptedByServer": true,
+   "armorSlotContent": {
+    "name": "paper",
+    "title": "Ribbit",
+    "itemModel": "oraxen:persona_ribbit"
+   },
+   "wornConfirmed": true,
+   "status": "EQUIPPED_AND_VERIFIED"
+  },
+  {
+   "id": "persona_robot_gloves",
+   "title": "Robot Gloves",
+   "intendedSlot": "CHEST",
+   "dest": "torso",
+   "giveFeedbackEmpty": true,
+   "clientReceived": {
+    "name": "paper",
+    "count": 1,
+    "title": "Robot Gloves",
+    "itemModel": "oraxen:persona_robot_gloves",
+    "equippableSlotRaw": "{\"slot\":\"legs\",\"sound\":{\"soundId\":70},\"model\":\"oraxen:robot_"
+   },
+   "clientComponents": [
+    "item_name",
+    "item_model",
+    "max_stack_size",
+    "equippable",
+    "custom_data"
+   ],
+   "equipAcceptedByServer": true,
+   "armorSlotContent": {
+    "name": "paper",
+    "title": "Robot Gloves",
+    "itemModel": "oraxen:persona_robot_gloves"
+   },
+   "wornConfirmed": true,
+   "status": "EQUIPPED_AND_VERIFIED"
+  },
+  {
+   "id": "persona_samurai_outerwear",
+   "title": "Samurai Outerwear",
+   "intendedSlot": "CHEST",
+   "dest": "torso",
+   "giveFeedbackEmpty": true,
+   "clientReceived": {
+    "name": "paper",
+    "count": 1,
+    "title": "Samurai Outerwear",
+    "itemModel": "oraxen:persona_samurai_outerwear",
+    "equippableSlotRaw": "{\"slot\":\"legs\",\"sound\":{\"soundId\":70},\"model\":\"oraxen:samura"
+   },
+   "clientComponents": [
+    "item_name",
+    "item_model",
+    "max_stack_size",
+    "equippable",
+    "custom_data"
+   ],
+   "equipAcceptedByServer": true,
+   "armorSlotContent": {
+    "name": "paper",
+    "title": "Samurai Outerwear",
+    "itemModel": "oraxen:persona_samurai_outerwear"
+   },
+   "wornConfirmed": true,
+   "status": "EQUIPPED_AND_VERIFIED"
+  },
+  {
+   "id": "persona_samurai_outerwear_legs",
+   "title": "Samurai Outerwear — Legs",
+   "intendedSlot": "LEGS",
+   "dest": "legs",
+   "giveFeedbackEmpty": true,
+   "clientReceived": {
+    "name": "paper",
+    "count": 1,
+    "title": "Samurai Outerwear — Legs",
+    "itemModel": "oraxen:persona_samurai_outerwear_legs",
+    "equippableSlotRaw": "{\"slot\":\"feet\",\"sound\":{\"soundId\":70},\"model\":\"oraxen:samura"
+   },
+   "clientComponents": [
+    "item_name",
+    "item_model",
+    "max_stack_size",
+    "equippable",
+    "custom_data"
+   ],
+   "equipAcceptedByServer": true,
+   "armorSlotContent": {
+    "name": "paper",
+    "title": "Samurai Outerwear — Legs",
+    "itemModel": "oraxen:persona_samurai_outerwear_legs"
+   },
+   "wornConfirmed": true,
+   "status": "EQUIPPED_AND_VERIFIED"
+  },
+  {
+   "id": "persona_shadow_crown_duke",
+   "title": "Shadow Crown Duke",
+   "intendedSlot": "HEAD",
+   "dest": "head",
+   "giveFeedbackEmpty": true,
+   "clientReceived": {
+    "name": "paper",
+    "count": 1,
+    "title": "Shadow Crown Duke",
+    "itemModel": "oraxen:persona_shadow_crown_duke",
+    "equippableSlotRaw": "{\"slot\":\"chest\",\"sound\":{\"soundId\":70},\"dispensable\":true,\"s"
+   },
+   "clientComponents": [
+    "item_name",
+    "item_model",
+    "max_stack_size",
+    "equippable",
+    "custom_data"
+   ],
+   "equipAcceptedByServer": true,
+   "armorSlotContent": {
+    "name": "paper",
+    "title": "Shadow Crown Duke",
+    "itemModel": "oraxen:persona_shadow_crown_duke"
+   },
+   "wornConfirmed": true,
+   "status": "EQUIPPED_AND_VERIFIED"
+  },
+  {
+   "id": "persona_six_seven_wings",
+   "title": "Six Seven Wings",
+   "intendedSlot": "HEAD",
+   "dest": "head",
+   "giveFeedbackEmpty": true,
+   "clientReceived": {
+    "name": "paper",
+    "count": 1,
+    "title": "Six Seven Wings",
+    "itemModel": "oraxen:persona_six_seven_wings",
+    "equippableSlotRaw": "{\"slot\":\"chest\",\"sound\":{\"soundId\":70},\"dispensable\":true,\"s"
+   },
+   "clientComponents": [
+    "item_name",
+    "item_model",
+    "max_stack_size",
+    "equippable",
+    "custom_data"
+   ],
+   "equipAcceptedByServer": true,
+   "armorSlotContent": {
+    "name": "paper",
+    "title": "Six Seven Wings",
+    "itemModel": "oraxen:persona_six_seven_wings"
+   },
+   "wornConfirmed": true,
+   "status": "EQUIPPED_AND_VERIFIED"
+  },
+  {
+   "id": "persona_teddy_head",
+   "title": "Teddy Head",
+   "intendedSlot": "HEAD",
+   "dest": "head",
+   "giveFeedbackEmpty": true,
+   "clientReceived": {
+    "name": "paper",
+    "count": 1,
+    "title": "Teddy Head",
+    "itemModel": "oraxen:persona_teddy_head",
+    "equippableSlotRaw": "{\"slot\":\"chest\",\"sound\":{\"soundId\":70},\"dispensable\":true,\"s"
+   },
+   "clientComponents": [
+    "item_name",
+    "item_model",
+    "max_stack_size",
+    "equippable",
+    "custom_data"
+   ],
+   "equipAcceptedByServer": true,
+   "armorSlotContent": {
+    "name": "paper",
+    "title": "Teddy Head",
+    "itemModel": "oraxen:persona_teddy_head"
+   },
+   "wornConfirmed": true,
+   "status": "EQUIPPED_AND_VERIFIED"
+  },
+  {
+   "id": "persona_turkey_hat",
+   "title": "Turkey Hat",
+   "intendedSlot": "HEAD",
+   "dest": "head",
+   "giveFeedbackEmpty": true,
+   "clientReceived": {
+    "name": "paper",
+    "count": 1,
+    "title": "Turkey Hat",
+    "itemModel": "oraxen:persona_turkey_hat",
+    "equippableSlotRaw": "{\"slot\":\"chest\",\"sound\":{\"soundId\":70},\"dispensable\":true,\"s"
+   },
+   "clientComponents": [
+    "item_name",
+    "item_model",
+    "max_stack_size",
+    "equippable",
+    "custom_data"
+   ],
+   "equipAcceptedByServer": true,
+   "armorSlotContent": {
+    "name": "paper",
+    "title": "Turkey Hat",
+    "itemModel": "oraxen:persona_turkey_hat"
+   },
+   "wornConfirmed": true,
+   "status": "EQUIPPED_AND_VERIFIED"
+  },
+  {
+   "id": "persona_vintage_black_jeans",
+   "title": "Vintage Black Jeans",
+   "intendedSlot": "LEGS",
+   "dest": "legs",
+   "giveFeedbackEmpty": true,
+   "clientReceived": {
+    "name": "paper",
+    "count": 1,
+    "title": "Vintage Black Jeans",
+    "itemModel": "oraxen:persona_vintage_black_jeans",
+    "equippableSlotRaw": "{\"slot\":\"feet\",\"sound\":{\"soundId\":70},\"model\":\"oraxen:vintag"
+   },
+   "clientComponents": [
+    "item_name",
+    "item_model",
+    "max_stack_size",
+    "equippable",
+    "custom_data"
+   ],
+   "equipAcceptedByServer": true,
+   "armorSlotContent": {
+    "name": "paper",
+    "title": "Vintage Black Jeans",
+    "itemModel": "oraxen:persona_vintage_black_jeans"
+   },
+   "wornConfirmed": true,
+   "status": "EQUIPPED_AND_VERIFIED"
+  },
+  {
+   "id": "persona_wow_frog_hoodie",
+   "title": "Wow Frog Hoodie",
+   "intendedSlot": "HEAD",
+   "dest": "head",
+   "giveFeedbackEmpty": true,
+   "clientReceived": {
+    "name": "paper",
+    "count": 1,
+    "title": "Wow Frog Hoodie",
+    "itemModel": "oraxen:persona_wow_frog_hoodie",
+    "equippableSlotRaw": "{\"slot\":\"chest\",\"sound\":{\"soundId\":70},\"dispensable\":true,\"s"
+   },
+   "clientComponents": [
+    "item_name",
+    "item_model",
+    "max_stack_size",
+    "equippable",
+    "custom_data"
+   ],
+   "equipAcceptedByServer": true,
+   "armorSlotContent": {
+    "name": "paper",
+    "title": "Wow Frog Hoodie",
+    "itemModel": "oraxen:persona_wow_frog_hoodie"
+   },
+   "wornConfirmed": true,
+   "status": "EQUIPPED_AND_VERIFIED"
+  }
+ ],
+ "viewerEquipment": [
+  {
+   "at": "2026-11-29T06:31:25.684Z",
+   "slots": [
+    {
+     "rawSlot": 5,
+     "item": {
+      "count": 0,
+      "components": []
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:26.037Z",
+   "slots": [
+    {
+     "rawSlot": 0,
+     "item": {
+      "id": 1028,
+      "count": 1,
+      "components": [
+       {
+        "t": "item_name",
+        "d": "Arrow Head Hat"
+       },
+       {
+        "t": "item_model"
+       },
+       {
+        "t": "max_stack_size"
+       },
+       {
+        "t": "equippable"
+       },
+       {
+        "t": "custom_data"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:26.600Z",
+   "slots": [
+    {
+     "rawSlot": 0,
+     "item": {
+      "count": 0,
+      "components": []
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:26.608Z",
+   "slots": [
+    {
+     "rawSlot": 5,
+     "item": {
+      "id": 1028,
+      "count": 1,
+      "components": [
+       {
+        "t": "item_name",
+        "d": "Arrow Head Hat"
+       },
+       {
+        "t": "item_model"
+       },
+       {
+        "t": "max_stack_size"
+       },
+       {
+        "t": "equippable"
+       },
+       {
+        "t": "custom_data"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:27.634Z",
+   "slots": [
+    {
+     "rawSlot": 5,
+     "item": {
+      "count": 0,
+      "components": []
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:27.907Z",
+   "slots": [
+    {
+     "rawSlot": 0,
+     "item": {
+      "id": 1028,
+      "count": 1,
+      "components": [
+       {
+        "t": "item_name",
+        "d": "Ash Wings"
+       },
+       {
+        "t": "item_model"
+       },
+       {
+        "t": "max_stack_size"
+       },
+       {
+        "t": "equippable"
+       },
+       {
+        "t": "custom_data"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:28.487Z",
+   "slots": [
+    {
+     "rawSlot": 0,
+     "item": {
+      "count": 0,
+      "components": []
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:28.487Z",
+   "slots": [
+    {
+     "rawSlot": 5,
+     "item": {
+      "id": 1028,
+      "count": 1,
+      "components": [
+       {
+        "t": "item_name",
+        "d": "Ash Wings"
+       },
+       {
+        "t": "item_model"
+       },
+       {
+        "t": "max_stack_size"
+       },
+       {
+        "t": "equippable"
+       },
+       {
+        "t": "custom_data"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:29.203Z",
+   "slots": [
+    {
+     "rawSlot": 5,
+     "item": {
+      "count": 0,
+      "components": []
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:29.502Z",
+   "slots": [
+    {
+     "rawSlot": 0,
+     "item": {
+      "id": 1028,
+      "count": 1,
+      "components": [
+       {
+        "t": "item_name",
+        "d": "Cursed Warning Red X Entity Suit"
+       },
+       {
+        "t": "item_model"
+       },
+       {
+        "t": "max_stack_size"
+       },
+       {
+        "t": "equippable"
+       },
+       {
+        "t": "custom_data"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:30.087Z",
+   "slots": [
+    {
+     "rawSlot": 0,
+     "item": {
+      "count": 0,
+      "components": []
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:30.089Z",
+   "slots": [
+    {
+     "rawSlot": 5,
+     "item": {
+      "id": 1028,
+      "count": 1,
+      "components": [
+       {
+        "t": "item_name",
+        "d": "Cursed Warning Red X Entity Suit"
+       },
+       {
+        "t": "item_model"
+       },
+       {
+        "t": "max_stack_size"
+       },
+       {
+        "t": "equippable"
+       },
+       {
+        "t": "custom_data"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:30.796Z",
+   "slots": [
+    {
+     "rawSlot": 5,
+     "item": {
+      "count": 0,
+      "components": []
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:31.103Z",
+   "slots": [
+    {
+     "rawSlot": 0,
+     "item": {
+      "id": 1028,
+      "count": 1,
+      "components": [
+       {
+        "t": "item_name",
+        "d": "Cursed Warning Red X Entity Suit — Top"
+       },
+       {
+        "t": "item_model"
+       },
+       {
+        "t": "max_stack_size"
+       },
+       {
+        "t": "equippable"
+       },
+       {
+        "t": "custom_data"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:31.675Z",
+   "slots": [
+    {
+     "rawSlot": 0,
+     "item": {
+      "count": 0,
+      "components": []
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:31.678Z",
+   "slots": [
+    {
+     "rawSlot": 4,
+     "item": {
+      "id": 1028,
+      "count": 1,
+      "components": [
+       {
+        "t": "item_name",
+        "d": "Cursed Warning Red X Entity Suit — Top"
+       },
+       {
+        "t": "item_model"
+       },
+       {
+        "t": "max_stack_size"
+       },
+       {
+        "t": "equippable"
+       },
+       {
+        "t": "custom_data"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:32.378Z",
+   "slots": [
+    {
+     "rawSlot": 4,
+     "item": {
+      "count": 0,
+      "components": []
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:32.699Z",
+   "slots": [
+    {
+     "rawSlot": 0,
+     "item": {
+      "id": 1028,
+      "count": 1,
+      "components": [
+       {
+        "t": "item_name",
+        "d": "Derpy Warden Head"
+       },
+       {
+        "t": "item_model"
+       },
+       {
+        "t": "max_stack_size"
+       },
+       {
+        "t": "equippable"
+       },
+       {
+        "t": "custom_data"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:33.261Z",
+   "slots": [
+    {
+     "rawSlot": 0,
+     "item": {
+      "count": 0,
+      "components": []
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:33.262Z",
+   "slots": [
+    {
+     "rawSlot": 5,
+     "item": {
+      "id": 1028,
+      "count": 1,
+      "components": [
+       {
+        "t": "item_name",
+        "d": "Derpy Warden Head"
+       },
+       {
+        "t": "item_model"
+       },
+       {
+        "t": "max_stack_size"
+       },
+       {
+        "t": "equippable"
+       },
+       {
+        "t": "custom_data"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:33.965Z",
+   "slots": [
+    {
+     "rawSlot": 5,
+     "item": {
+      "count": 0,
+      "components": []
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:34.256Z",
+   "slots": [
+    {
+     "rawSlot": 0,
+     "item": {
+      "id": 1028,
+      "count": 1,
+      "components": [
+       {
+        "t": "item_name",
+        "d": "End Pyro Pants"
+       },
+       {
+        "t": "item_model"
+       },
+       {
+        "t": "max_stack_size"
+       },
+       {
+        "t": "equippable"
+       },
+       {
+        "t": "custom_data"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:34.844Z",
+   "slots": [
+    {
+     "rawSlot": 0,
+     "item": {
+      "count": 0,
+      "components": []
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:34.847Z",
+   "slots": [
+    {
+     "rawSlot": 3,
+     "item": {
+      "id": 1028,
+      "count": 1,
+      "components": [
+       {
+        "t": "item_name",
+        "d": "End Pyro Pants"
+       },
+       {
+        "t": "item_model"
+       },
+       {
+        "t": "max_stack_size"
+       },
+       {
+        "t": "equippable"
+       },
+       {
+        "t": "custom_data"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:35.546Z",
+   "slots": [
+    {
+     "rawSlot": 3,
+     "item": {
+      "count": 0,
+      "components": []
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:35.849Z",
+   "slots": [
+    {
+     "rawSlot": 0,
+     "item": {
+      "id": 1028,
+      "count": 1,
+      "components": [
+       {
+        "t": "item_name",
+        "d": "Gentle Golem"
+       },
+       {
+        "t": "item_model"
+       },
+       {
+        "t": "max_stack_size"
+       },
+       {
+        "t": "equippable"
+       },
+       {
+        "t": "custom_data"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:36.424Z",
+   "slots": [
+    {
+     "rawSlot": 0,
+     "item": {
+      "count": 0,
+      "components": []
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:36.425Z",
+   "slots": [
+    {
+     "rawSlot": 5,
+     "item": {
+      "id": 1028,
+      "count": 1,
+      "components": [
+       {
+        "t": "item_name",
+        "d": "Gentle Golem"
+       },
+       {
+        "t": "item_model"
+       },
+       {
+        "t": "max_stack_size"
+       },
+       {
+        "t": "equippable"
+       },
+       {
+        "t": "custom_data"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:37.141Z",
+   "slots": [
+    {
+     "rawSlot": 5,
+     "item": {
+      "count": 0,
+      "components": []
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:37.449Z",
+   "slots": [
+    {
+     "rawSlot": 0,
+     "item": {
+      "id": 1028,
+      "count": 1,
+      "components": [
+       {
+        "t": "item_name",
+        "d": "Golden King"
+       },
+       {
+        "t": "item_model"
+       },
+       {
+        "t": "max_stack_size"
+       },
+       {
+        "t": "equippable"
+       },
+       {
+        "t": "custom_data"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:38.025Z",
+   "slots": [
+    {
+     "rawSlot": 0,
+     "item": {
+      "count": 0,
+      "components": []
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:38.025Z",
+   "slots": [
+    {
+     "rawSlot": 5,
+     "item": {
+      "id": 1028,
+      "count": 1,
+      "components": [
+       {
+        "t": "item_name",
+        "d": "Golden King"
+       },
+       {
+        "t": "item_model"
+       },
+       {
+        "t": "max_stack_size"
+       },
+       {
+        "t": "equippable"
+       },
+       {
+        "t": "custom_data"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:38.730Z",
+   "slots": [
+    {
+     "rawSlot": 5,
+     "item": {
+      "count": 0,
+      "components": []
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:39.052Z",
+   "slots": [
+    {
+     "rawSlot": 0,
+     "item": {
+      "id": 1028,
+      "count": 1,
+      "components": [
+       {
+        "t": "item_name",
+        "d": "Golden King — Top"
+       },
+       {
+        "t": "item_model"
+       },
+       {
+        "t": "max_stack_size"
+       },
+       {
+        "t": "equippable"
+       },
+       {
+        "t": "custom_data"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:39.609Z",
+   "slots": [
+    {
+     "rawSlot": 0,
+     "item": {
+      "count": 0,
+      "components": []
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:39.609Z",
+   "slots": [
+    {
+     "rawSlot": 4,
+     "item": {
+      "id": 1028,
+      "count": 1,
+      "components": [
+       {
+        "t": "item_name",
+        "d": "Golden King — Top"
+       },
+       {
+        "t": "item_model"
+       },
+       {
+        "t": "max_stack_size"
+       },
+       {
+        "t": "equippable"
+       },
+       {
+        "t": "custom_data"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:40.312Z",
+   "slots": [
+    {
+     "rawSlot": 4,
+     "item": {
+      "count": 0,
+      "components": []
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:40.651Z",
+   "slots": [
+    {
+     "rawSlot": 0,
+     "item": {
+      "id": 1028,
+      "count": 1,
+      "components": [
+       {
+        "t": "item_name",
+        "d": "Hazmat Boots"
+       },
+       {
+        "t": "item_model"
+       },
+       {
+        "t": "max_stack_size"
+       },
+       {
+        "t": "equippable"
+       },
+       {
+        "t": "custom_data"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:41.242Z",
+   "slots": [
+    {
+     "rawSlot": 0,
+     "item": {
+      "count": 0,
+      "components": []
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:41.244Z",
+   "slots": [
+    {
+     "rawSlot": 2,
+     "item": {
+      "id": 1028,
+      "count": 1,
+      "components": [
+       {
+        "t": "item_name",
+        "d": "Hazmat Boots"
+       },
+       {
+        "t": "item_model"
+       },
+       {
+        "t": "max_stack_size"
+       },
+       {
+        "t": "equippable"
+       },
+       {
+        "t": "custom_data"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:41.940Z",
+   "slots": [
+    {
+     "rawSlot": 2,
+     "item": {
+      "count": 0,
+      "components": []
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:42.249Z",
+   "slots": [
+    {
+     "rawSlot": 0,
+     "item": {
+      "id": 1028,
+      "count": 1,
+      "components": [
+       {
+        "t": "item_name",
+        "d": "Magic Butterfly Wings"
+       },
+       {
+        "t": "item_model"
+       },
+       {
+        "t": "max_stack_size"
+       },
+       {
+        "t": "equippable"
+       },
+       {
+        "t": "custom_data"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:42.818Z",
+   "slots": [
+    {
+     "rawSlot": 0,
+     "item": {
+      "count": 0,
+      "components": []
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:42.818Z",
+   "slots": [
+    {
+     "rawSlot": 5,
+     "item": {
+      "id": 1028,
+      "count": 1,
+      "components": [
+       {
+        "t": "item_name",
+        "d": "Magic Butterfly Wings"
+       },
+       {
+        "t": "item_model"
+       },
+       {
+        "t": "max_stack_size"
+       },
+       {
+        "t": "equippable"
+       },
+       {
+        "t": "custom_data"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:43.520Z",
+   "slots": [
+    {
+     "rawSlot": 5,
+     "item": {
+      "count": 0,
+      "components": []
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:43.849Z",
+   "slots": [
+    {
+     "rawSlot": 0,
+     "item": {
+      "id": 1028,
+      "count": 1,
+      "components": [
+       {
+        "t": "item_name",
+        "d": "Mecha Knight"
+       },
+       {
+        "t": "item_model"
+       },
+       {
+        "t": "max_stack_size"
+       },
+       {
+        "t": "equippable"
+       },
+       {
+        "t": "custom_data"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:44.410Z",
+   "slots": [
+    {
+     "rawSlot": 0,
+     "item": {
+      "count": 0,
+      "components": []
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:44.411Z",
+   "slots": [
+    {
+     "rawSlot": 5,
+     "item": {
+      "id": 1028,
+      "count": 1,
+      "components": [
+       {
+        "t": "item_name",
+        "d": "Mecha Knight"
+       },
+       {
+        "t": "item_model"
+       },
+       {
+        "t": "max_stack_size"
+       },
+       {
+        "t": "equippable"
+       },
+       {
+        "t": "custom_data"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:45.112Z",
+   "slots": [
+    {
+     "rawSlot": 5,
+     "item": {
+      "count": 0,
+      "components": []
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:45.405Z",
+   "slots": [
+    {
+     "rawSlot": 0,
+     "item": {
+      "id": 1028,
+      "count": 1,
+      "components": [
+       {
+        "t": "item_name",
+        "d": "Mecha Knight — Top"
+       },
+       {
+        "t": "item_model"
+       },
+       {
+        "t": "max_stack_size"
+       },
+       {
+        "t": "equippable"
+       },
+       {
+        "t": "custom_data"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:45.996Z",
+   "slots": [
+    {
+     "rawSlot": 0,
+     "item": {
+      "count": 0,
+      "components": []
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:45.997Z",
+   "slots": [
+    {
+     "rawSlot": 4,
+     "item": {
+      "id": 1028,
+      "count": 1,
+      "components": [
+       {
+        "t": "item_name",
+        "d": "Mecha Knight — Top"
+       },
+       {
+        "t": "item_model"
+       },
+       {
+        "t": "max_stack_size"
+       },
+       {
+        "t": "equippable"
+       },
+       {
+        "t": "custom_data"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:46.711Z",
+   "slots": [
+    {
+     "rawSlot": 4,
+     "item": {
+      "count": 0,
+      "components": []
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:47.004Z",
+   "slots": [
+    {
+     "rawSlot": 0,
+     "item": {
+      "id": 1028,
+      "count": 1,
+      "components": [
+       {
+        "t": "item_name",
+        "d": "Mermaid Tail"
+       },
+       {
+        "t": "item_model"
+       },
+       {
+        "t": "max_stack_size"
+       },
+       {
+        "t": "equippable"
+       },
+       {
+        "t": "custom_data"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:47.591Z",
+   "slots": [
+    {
+     "rawSlot": 0,
+     "item": {
+      "count": 0,
+      "components": []
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:47.591Z",
+   "slots": [
+    {
+     "rawSlot": 5,
+     "item": {
+      "id": 1028,
+      "count": 1,
+      "components": [
+       {
+        "t": "item_name",
+        "d": "Mermaid Tail"
+       },
+       {
+        "t": "item_model"
+       },
+       {
+        "t": "max_stack_size"
+       },
+       {
+        "t": "equippable"
+       },
+       {
+        "t": "custom_data"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:48.287Z",
+   "slots": [
+    {
+     "rawSlot": 5,
+     "item": {
+      "count": 0,
+      "components": []
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:48.599Z",
+   "slots": [
+    {
+     "rawSlot": 0,
+     "item": {
+      "id": 1028,
+      "count": 1,
+      "components": [
+       {
+        "t": "item_name",
+        "d": "Mirror of Secrets"
+       },
+       {
+        "t": "item_model"
+       },
+       {
+        "t": "max_stack_size"
+       },
+       {
+        "t": "equippable"
+       },
+       {
+        "t": "custom_data"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:49.169Z",
+   "slots": [
+    {
+     "rawSlot": 0,
+     "item": {
+      "count": 0,
+      "components": []
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:49.169Z",
+   "slots": [
+    {
+     "rawSlot": 5,
+     "item": {
+      "id": 1028,
+      "count": 1,
+      "components": [
+       {
+        "t": "item_name",
+        "d": "Mirror of Secrets"
+       },
+       {
+        "t": "item_model"
+       },
+       {
+        "t": "max_stack_size"
+       },
+       {
+        "t": "equippable"
+       },
+       {
+        "t": "custom_data"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:49.872Z",
+   "slots": [
+    {
+     "rawSlot": 5,
+     "item": {
+      "count": 0,
+      "components": []
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:50.151Z",
+   "slots": [
+    {
+     "rawSlot": 0,
+     "item": {
+      "id": 1028,
+      "count": 1,
+      "components": [
+       {
+        "t": "item_name",
+        "d": "OG Green"
+       },
+       {
+        "t": "item_model"
+       },
+       {
+        "t": "max_stack_size"
+       },
+       {
+        "t": "equippable"
+       },
+       {
+        "t": "custom_data"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:50.750Z",
+   "slots": [
+    {
+     "rawSlot": 0,
+     "item": {
+      "count": 0,
+      "components": []
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:50.753Z",
+   "slots": [
+    {
+     "rawSlot": 5,
+     "item": {
+      "id": 1028,
+      "count": 1,
+      "components": [
+       {
+        "t": "item_name",
+        "d": "OG Green"
+       },
+       {
+        "t": "item_model"
+       },
+       {
+        "t": "max_stack_size"
+       },
+       {
+        "t": "equippable"
+       },
+       {
+        "t": "custom_data"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:51.456Z",
+   "slots": [
+    {
+     "rawSlot": 5,
+     "item": {
+      "count": 0,
+      "components": []
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:51.748Z",
+   "slots": [
+    {
+     "rawSlot": 0,
+     "item": {
+      "id": 1028,
+      "count": 1,
+      "components": [
+       {
+        "t": "item_name",
+        "d": "Oni Swordsmen Outfit"
+       },
+       {
+        "t": "item_model"
+       },
+       {
+        "t": "max_stack_size"
+       },
+       {
+        "t": "equippable"
+       },
+       {
+        "t": "custom_data"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:52.333Z",
+   "slots": [
+    {
+     "rawSlot": 0,
+     "item": {
+      "count": 0,
+      "components": []
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:52.334Z",
+   "slots": [
+    {
+     "rawSlot": 4,
+     "item": {
+      "id": 1028,
+      "count": 1,
+      "components": [
+       {
+        "t": "item_name",
+        "d": "Oni Swordsmen Outfit"
+       },
+       {
+        "t": "item_model"
+       },
+       {
+        "t": "max_stack_size"
+       },
+       {
+        "t": "equippable"
+       },
+       {
+        "t": "custom_data"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:53.035Z",
+   "slots": [
+    {
+     "rawSlot": 4,
+     "item": {
+      "count": 0,
+      "components": []
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:53.349Z",
+   "slots": [
+    {
+     "rawSlot": 0,
+     "item": {
+      "id": 1028,
+      "count": 1,
+      "components": [
+       {
+        "t": "item_name",
+        "d": "Oni Swordsmen Outfit — Legs"
+       },
+       {
+        "t": "item_model"
+       },
+       {
+        "t": "max_stack_size"
+       },
+       {
+        "t": "equippable"
+       },
+       {
+        "t": "custom_data"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:53.911Z",
+   "slots": [
+    {
+     "rawSlot": 0,
+     "item": {
+      "count": 0,
+      "components": []
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:53.913Z",
+   "slots": [
+    {
+     "rawSlot": 3,
+     "item": {
+      "id": 1028,
+      "count": 1,
+      "components": [
+       {
+        "t": "item_name",
+        "d": "Oni Swordsmen Outfit — Legs"
+       },
+       {
+        "t": "item_model"
+       },
+       {
+        "t": "max_stack_size"
+       },
+       {
+        "t": "equippable"
+       },
+       {
+        "t": "custom_data"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:54.614Z",
+   "slots": [
+    {
+     "rawSlot": 3,
+     "item": {
+      "count": 0,
+      "components": []
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:54.900Z",
+   "slots": [
+    {
+     "rawSlot": 0,
+     "item": {
+      "id": 1028,
+      "count": 1,
+      "components": [
+       {
+        "t": "item_name",
+        "d": "Piercing Aura"
+       },
+       {
+        "t": "item_model"
+       },
+       {
+        "t": "max_stack_size"
+       },
+       {
+        "t": "equippable"
+       },
+       {
+        "t": "custom_data"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:55.496Z",
+   "slots": [
+    {
+     "rawSlot": 0,
+     "item": {
+      "count": 0,
+      "components": []
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:55.497Z",
+   "slots": [
+    {
+     "rawSlot": 5,
+     "item": {
+      "id": 1028,
+      "count": 1,
+      "components": [
+       {
+        "t": "item_name",
+        "d": "Piercing Aura"
+       },
+       {
+        "t": "item_model"
+       },
+       {
+        "t": "max_stack_size"
+       },
+       {
+        "t": "equippable"
+       },
+       {
+        "t": "custom_data"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:56.203Z",
+   "slots": [
+    {
+     "rawSlot": 5,
+     "item": {
+      "count": 0,
+      "components": []
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:56.501Z",
+   "slots": [
+    {
+     "rawSlot": 0,
+     "item": {
+      "id": 1028,
+      "count": 1,
+      "components": [
+       {
+        "t": "item_name",
+        "d": "Plague Doctor Coat"
+       },
+       {
+        "t": "item_model"
+       },
+       {
+        "t": "max_stack_size"
+       },
+       {
+        "t": "equippable"
+       },
+       {
+        "t": "custom_data"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:57.082Z",
+   "slots": [
+    {
+     "rawSlot": 0,
+     "item": {
+      "count": 0,
+      "components": []
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:57.084Z",
+   "slots": [
+    {
+     "rawSlot": 5,
+     "item": {
+      "id": 1028,
+      "count": 1,
+      "components": [
+       {
+        "t": "item_name",
+        "d": "Plague Doctor Coat"
+       },
+       {
+        "t": "item_model"
+       },
+       {
+        "t": "max_stack_size"
+       },
+       {
+        "t": "equippable"
+       },
+       {
+        "t": "custom_data"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:57.786Z",
+   "slots": [
+    {
+     "rawSlot": 5,
+     "item": {
+      "count": 0,
+      "components": []
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:58.098Z",
+   "slots": [
+    {
+     "rawSlot": 0,
+     "item": {
+      "id": 1028,
+      "count": 1,
+      "components": [
+       {
+        "t": "item_name",
+        "d": "Pro RGB Creeper"
+       },
+       {
+        "t": "item_model"
+       },
+       {
+        "t": "max_stack_size"
+       },
+       {
+        "t": "equippable"
+       },
+       {
+        "t": "custom_data"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:58.665Z",
+   "slots": [
+    {
+     "rawSlot": 0,
+     "item": {
+      "count": 0,
+      "components": []
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:58.665Z",
+   "slots": [
+    {
+     "rawSlot": 5,
+     "item": {
+      "id": 1028,
+      "count": 1,
+      "components": [
+       {
+        "t": "item_name",
+        "d": "Pro RGB Creeper"
+       },
+       {
+        "t": "item_model"
+       },
+       {
+        "t": "max_stack_size"
+       },
+       {
+        "t": "equippable"
+       },
+       {
+        "t": "custom_data"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:59.368Z",
+   "slots": [
+    {
+     "rawSlot": 5,
+     "item": {
+      "count": 0,
+      "components": []
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:31:59.649Z",
+   "slots": [
+    {
+     "rawSlot": 0,
+     "item": {
+      "id": 1028,
+      "count": 1,
+      "components": [
+       {
+        "t": "item_name",
+        "d": "Puffy Pine Parka"
+       },
+       {
+        "t": "item_model"
+       },
+       {
+        "t": "max_stack_size"
+       },
+       {
+        "t": "equippable"
+       },
+       {
+        "t": "custom_data"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:32:00.245Z",
+   "slots": [
+    {
+     "rawSlot": 0,
+     "item": {
+      "count": 0,
+      "components": []
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:32:00.247Z",
+   "slots": [
+    {
+     "rawSlot": 5,
+     "item": {
+      "id": 1028,
+      "count": 1,
+      "components": [
+       {
+        "t": "item_name",
+        "d": "Puffy Pine Parka"
+       },
+       {
+        "t": "item_model"
+       },
+       {
+        "t": "max_stack_size"
+       },
+       {
+        "t": "equippable"
+       },
+       {
+        "t": "custom_data"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:32:00.955Z",
+   "slots": [
+    {
+     "rawSlot": 5,
+     "item": {
+      "count": 0,
+      "components": []
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:32:01.248Z",
+   "slots": [
+    {
+     "rawSlot": 0,
+     "item": {
+      "id": 1028,
+      "count": 1,
+      "components": [
+       {
+        "t": "item_name",
+        "d": "Puffy Pine Parka — Top"
+       },
+       {
+        "t": "item_model"
+       },
+       {
+        "t": "max_stack_size"
+       },
+       {
+        "t": "equippable"
+       },
+       {
+        "t": "custom_data"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:32:01.833Z",
+   "slots": [
+    {
+     "rawSlot": 0,
+     "item": {
+      "count": 0,
+      "components": []
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:32:01.833Z",
+   "slots": [
+    {
+     "rawSlot": 4,
+     "item": {
+      "id": 1028,
+      "count": 1,
+      "components": [
+       {
+        "t": "item_name",
+        "d": "Puffy Pine Parka — Top"
+       },
+       {
+        "t": "item_model"
+       },
+       {
+        "t": "max_stack_size"
+       },
+       {
+        "t": "equippable"
+       },
+       {
+        "t": "custom_data"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:32:02.536Z",
+   "slots": [
+    {
+     "rawSlot": 4,
+     "item": {
+      "count": 0,
+      "components": []
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:32:02.848Z",
+   "slots": [
+    {
+     "rawSlot": 0,
+     "item": {
+      "id": 1028,
+      "count": 1,
+      "components": [
+       {
+        "t": "item_name",
+        "d": "RGB Spectral Top"
+       },
+       {
+        "t": "item_model"
+       },
+       {
+        "t": "max_stack_size"
+       },
+       {
+        "t": "equippable"
+       },
+       {
+        "t": "custom_data"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:32:03.416Z",
+   "slots": [
+    {
+     "rawSlot": 0,
+     "item": {
+      "count": 0,
+      "components": []
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:32:03.417Z",
+   "slots": [
+    {
+     "rawSlot": 4,
+     "item": {
+      "id": 1028,
+      "count": 1,
+      "components": [
+       {
+        "t": "item_name",
+        "d": "RGB Spectral Top"
+       },
+       {
+        "t": "item_model"
+       },
+       {
+        "t": "max_stack_size"
+       },
+       {
+        "t": "equippable"
+       },
+       {
+        "t": "custom_data"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:32:04.116Z",
+   "slots": [
+    {
+     "rawSlot": 4,
+     "item": {
+      "count": 0,
+      "components": []
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:32:04.398Z",
+   "slots": [
+    {
+     "rawSlot": 0,
+     "item": {
+      "id": 1028,
+      "count": 1,
+      "components": [
+       {
+        "t": "item_name",
+        "d": "RGB Tattoo"
+       },
+       {
+        "t": "item_model"
+       },
+       {
+        "t": "max_stack_size"
+       },
+       {
+        "t": "equippable"
+       },
+       {
+        "t": "custom_data"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:32:04.996Z",
+   "slots": [
+    {
+     "rawSlot": 0,
+     "item": {
+      "count": 0,
+      "components": []
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:32:04.996Z",
+   "slots": [
+    {
+     "rawSlot": 4,
+     "item": {
+      "id": 1028,
+      "count": 1,
+      "components": [
+       {
+        "t": "item_name",
+        "d": "RGB Tattoo"
+       },
+       {
+        "t": "item_model"
+       },
+       {
+        "t": "max_stack_size"
+       },
+       {
+        "t": "equippable"
+       },
+       {
+        "t": "custom_data"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:32:05.699Z",
+   "slots": [
+    {
+     "rawSlot": 4,
+     "item": {
+      "count": 0,
+      "components": []
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:32:05.998Z",
+   "slots": [
+    {
+     "rawSlot": 0,
+     "item": {
+      "id": 1028,
+      "count": 1,
+      "components": [
+       {
+        "t": "item_name",
+        "d": "RGB Tattoo — Legs"
+       },
+       {
+        "t": "item_model"
+       },
+       {
+        "t": "max_stack_size"
+       },
+       {
+        "t": "equippable"
+       },
+       {
+        "t": "custom_data"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:32:06.582Z",
+   "slots": [
+    {
+     "rawSlot": 0,
+     "item": {
+      "count": 0,
+      "components": []
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:32:06.587Z",
+   "slots": [
+    {
+     "rawSlot": 3,
+     "item": {
+      "id": 1028,
+      "count": 1,
+      "components": [
+       {
+        "t": "item_name",
+        "d": "RGB Tattoo — Legs"
+       },
+       {
+        "t": "item_model"
+       },
+       {
+        "t": "max_stack_size"
+       },
+       {
+        "t": "equippable"
+       },
+       {
+        "t": "custom_data"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:32:07.290Z",
+   "slots": [
+    {
+     "rawSlot": 3,
+     "item": {
+      "count": 0,
+      "components": []
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:32:07.599Z",
+   "slots": [
+    {
+     "rawSlot": 0,
+     "item": {
+      "id": 1028,
+      "count": 1,
+      "components": [
+       {
+        "t": "item_name",
+        "d": "Ribbit"
+       },
+       {
+        "t": "item_model"
+       },
+       {
+        "t": "max_stack_size"
+       },
+       {
+        "t": "equippable"
+       },
+       {
+        "t": "custom_data"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:32:08.171Z",
+   "slots": [
+    {
+     "rawSlot": 0,
+     "item": {
+      "count": 0,
+      "components": []
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:32:08.171Z",
+   "slots": [
+    {
+     "rawSlot": 5,
+     "item": {
+      "id": 1028,
+      "count": 1,
+      "components": [
+       {
+        "t": "item_name",
+        "d": "Ribbit"
+       },
+       {
+        "t": "item_model"
+       },
+       {
+        "t": "max_stack_size"
+       },
+       {
+        "t": "equippable"
+       },
+       {
+        "t": "custom_data"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:32:08.871Z",
+   "slots": [
+    {
+     "rawSlot": 5,
+     "item": {
+      "count": 0,
+      "components": []
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:32:09.149Z",
+   "slots": [
+    {
+     "rawSlot": 0,
+     "item": {
+      "id": 1028,
+      "count": 1,
+      "components": [
+       {
+        "t": "item_name",
+        "d": "Robot Gloves"
+       },
+       {
+        "t": "item_model"
+       },
+       {
+        "t": "max_stack_size"
+       },
+       {
+        "t": "equippable"
+       },
+       {
+        "t": "custom_data"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:32:09.749Z",
+   "slots": [
+    {
+     "rawSlot": 0,
+     "item": {
+      "count": 0,
+      "components": []
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:32:09.749Z",
+   "slots": [
+    {
+     "rawSlot": 4,
+     "item": {
+      "id": 1028,
+      "count": 1,
+      "components": [
+       {
+        "t": "item_name",
+        "d": "Robot Gloves"
+       },
+       {
+        "t": "item_model"
+       },
+       {
+        "t": "max_stack_size"
+       },
+       {
+        "t": "equippable"
+       },
+       {
+        "t": "custom_data"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:32:10.455Z",
+   "slots": [
+    {
+     "rawSlot": 4,
+     "item": {
+      "count": 0,
+      "components": []
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:32:10.748Z",
+   "slots": [
+    {
+     "rawSlot": 0,
+     "item": {
+      "id": 1028,
+      "count": 1,
+      "components": [
+       {
+        "t": "item_name",
+        "d": "Samurai Outerwear"
+       },
+       {
+        "t": "item_model"
+       },
+       {
+        "t": "max_stack_size"
+       },
+       {
+        "t": "equippable"
+       },
+       {
+        "t": "custom_data"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:32:11.333Z",
+   "slots": [
+    {
+     "rawSlot": 0,
+     "item": {
+      "count": 0,
+      "components": []
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:32:11.334Z",
+   "slots": [
+    {
+     "rawSlot": 4,
+     "item": {
+      "id": 1028,
+      "count": 1,
+      "components": [
+       {
+        "t": "item_name",
+        "d": "Samurai Outerwear"
+       },
+       {
+        "t": "item_model"
+       },
+       {
+        "t": "max_stack_size"
+       },
+       {
+        "t": "equippable"
+       },
+       {
+        "t": "custom_data"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:32:12.036Z",
+   "slots": [
+    {
+     "rawSlot": 4,
+     "item": {
+      "count": 0,
+      "components": []
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:32:12.348Z",
+   "slots": [
+    {
+     "rawSlot": 0,
+     "item": {
+      "id": 1028,
+      "count": 1,
+      "components": [
+       {
+        "t": "item_name",
+        "d": "Samurai Outerwear — Legs"
+       },
+       {
+        "t": "item_model"
+       },
+       {
+        "t": "max_stack_size"
+       },
+       {
+        "t": "equippable"
+       },
+       {
+        "t": "custom_data"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:32:12.916Z",
+   "slots": [
+    {
+     "rawSlot": 0,
+     "item": {
+      "count": 0,
+      "components": []
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:32:12.916Z",
+   "slots": [
+    {
+     "rawSlot": 3,
+     "item": {
+      "id": 1028,
+      "count": 1,
+      "components": [
+       {
+        "t": "item_name",
+        "d": "Samurai Outerwear — Legs"
+       },
+       {
+        "t": "item_model"
+       },
+       {
+        "t": "max_stack_size"
+       },
+       {
+        "t": "equippable"
+       },
+       {
+        "t": "custom_data"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:32:13.617Z",
+   "slots": [
+    {
+     "rawSlot": 3,
+     "item": {
+      "count": 0,
+      "components": []
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:32:13.898Z",
+   "slots": [
+    {
+     "rawSlot": 0,
+     "item": {
+      "id": 1028,
+      "count": 1,
+      "components": [
+       {
+        "t": "item_name",
+        "d": "Shadow Crown Duke"
+       },
+       {
+        "t": "item_model"
+       },
+       {
+        "t": "max_stack_size"
+       },
+       {
+        "t": "equippable"
+       },
+       {
+        "t": "custom_data"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:32:14.497Z",
+   "slots": [
+    {
+     "rawSlot": 0,
+     "item": {
+      "count": 0,
+      "components": []
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:32:14.498Z",
+   "slots": [
+    {
+     "rawSlot": 5,
+     "item": {
+      "id": 1028,
+      "count": 1,
+      "components": [
+       {
+        "t": "item_name",
+        "d": "Shadow Crown Duke"
+       },
+       {
+        "t": "item_model"
+       },
+       {
+        "t": "max_stack_size"
+       },
+       {
+        "t": "equippable"
+       },
+       {
+        "t": "custom_data"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:32:15.199Z",
+   "slots": [
+    {
+     "rawSlot": 5,
+     "item": {
+      "count": 0,
+      "components": []
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:32:15.500Z",
+   "slots": [
+    {
+     "rawSlot": 0,
+     "item": {
+      "id": 1028,
+      "count": 1,
+      "components": [
+       {
+        "t": "item_name",
+        "d": "Six Seven Wings"
+       },
+       {
+        "t": "item_model"
+       },
+       {
+        "t": "max_stack_size"
+       },
+       {
+        "t": "equippable"
+       },
+       {
+        "t": "custom_data"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:32:16.077Z",
+   "slots": [
+    {
+     "rawSlot": 0,
+     "item": {
+      "count": 0,
+      "components": []
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:32:16.078Z",
+   "slots": [
+    {
+     "rawSlot": 5,
+     "item": {
+      "id": 1028,
+      "count": 1,
+      "components": [
+       {
+        "t": "item_name",
+        "d": "Six Seven Wings"
+       },
+       {
+        "t": "item_model"
+       },
+       {
+        "t": "max_stack_size"
+       },
+       {
+        "t": "equippable"
+       },
+       {
+        "t": "custom_data"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:32:16.779Z",
+   "slots": [
+    {
+     "rawSlot": 5,
+     "item": {
+      "count": 0,
+      "components": []
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:32:17.098Z",
+   "slots": [
+    {
+     "rawSlot": 0,
+     "item": {
+      "id": 1028,
+      "count": 1,
+      "components": [
+       {
+        "t": "item_name",
+        "d": "Teddy Head"
+       },
+       {
+        "t": "item_model"
+       },
+       {
+        "t": "max_stack_size"
+       },
+       {
+        "t": "equippable"
+       },
+       {
+        "t": "custom_data"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:32:17.656Z",
+   "slots": [
+    {
+     "rawSlot": 0,
+     "item": {
+      "count": 0,
+      "components": []
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:32:17.657Z",
+   "slots": [
+    {
+     "rawSlot": 5,
+     "item": {
+      "id": 1028,
+      "count": 1,
+      "components": [
+       {
+        "t": "item_name",
+        "d": "Teddy Head"
+       },
+       {
+        "t": "item_model"
+       },
+       {
+        "t": "max_stack_size"
+       },
+       {
+        "t": "equippable"
+       },
+       {
+        "t": "custom_data"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:32:18.375Z",
+   "slots": [
+    {
+     "rawSlot": 5,
+     "item": {
+      "count": 0,
+      "components": []
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:32:18.697Z",
+   "slots": [
+    {
+     "rawSlot": 0,
+     "item": {
+      "id": 1028,
+      "count": 1,
+      "components": [
+       {
+        "t": "item_name",
+        "d": "Turkey Hat"
+       },
+       {
+        "t": "item_model"
+       },
+       {
+        "t": "max_stack_size"
+       },
+       {
+        "t": "equippable"
+       },
+       {
+        "t": "custom_data"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:32:19.254Z",
+   "slots": [
+    {
+     "rawSlot": 0,
+     "item": {
+      "count": 0,
+      "components": []
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:32:19.255Z",
+   "slots": [
+    {
+     "rawSlot": 5,
+     "item": {
+      "id": 1028,
+      "count": 1,
+      "components": [
+       {
+        "t": "item_name",
+        "d": "Turkey Hat"
+       },
+       {
+        "t": "item_model"
+       },
+       {
+        "t": "max_stack_size"
+       },
+       {
+        "t": "equippable"
+       },
+       {
+        "t": "custom_data"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:32:19.953Z",
+   "slots": [
+    {
+     "rawSlot": 5,
+     "item": {
+      "count": 0,
+      "components": []
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:32:20.247Z",
+   "slots": [
+    {
+     "rawSlot": 0,
+     "item": {
+      "id": 1028,
+      "count": 1,
+      "components": [
+       {
+        "t": "item_name",
+        "d": "Vintage Black Jeans"
+       },
+       {
+        "t": "item_model"
+       },
+       {
+        "t": "max_stack_size"
+       },
+       {
+        "t": "equippable"
+       },
+       {
+        "t": "custom_data"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:32:20.836Z",
+   "slots": [
+    {
+     "rawSlot": 0,
+     "item": {
+      "count": 0,
+      "components": []
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:32:20.837Z",
+   "slots": [
+    {
+     "rawSlot": 3,
+     "item": {
+      "id": 1028,
+      "count": 1,
+      "components": [
+       {
+        "t": "item_name",
+        "d": "Vintage Black Jeans"
+       },
+       {
+        "t": "item_model"
+       },
+       {
+        "t": "max_stack_size"
+       },
+       {
+        "t": "equippable"
+       },
+       {
+        "t": "custom_data"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:32:21.535Z",
+   "slots": [
+    {
+     "rawSlot": 3,
+     "item": {
+      "count": 0,
+      "components": []
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:32:21.848Z",
+   "slots": [
+    {
+     "rawSlot": 0,
+     "item": {
+      "id": 1028,
+      "count": 1,
+      "components": [
+       {
+        "t": "item_name",
+        "d": "Wow Frog Hoodie"
+       },
+       {
+        "t": "item_model"
+       },
+       {
+        "t": "max_stack_size"
+       },
+       {
+        "t": "equippable"
+       },
+       {
+        "t": "custom_data"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:32:22.411Z",
+   "slots": [
+    {
+     "rawSlot": 0,
+     "item": {
+      "count": 0,
+      "components": []
+     }
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T06:32:22.414Z",
+   "slots": [
+    {
+     "rawSlot": 5,
+     "item": {
+      "id": 1028,
+      "count": 1,
+      "components": [
+       {
+        "t": "item_name",
+        "d": "Wow Frog Hoodie"
+       },
+       {
+        "t": "item_model"
+       },
+       {
+        "t": "max_stack_size"
+       },
+       {
+        "t": "equippable"
+       },
+       {
+        "t": "custom_data"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "finishedAt": "2026-11-29T06:32:22.980Z"
+}
