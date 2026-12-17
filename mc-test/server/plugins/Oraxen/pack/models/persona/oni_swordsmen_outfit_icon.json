@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "persona/oni_swordsmen_outfit/_icon"
+  }
+}

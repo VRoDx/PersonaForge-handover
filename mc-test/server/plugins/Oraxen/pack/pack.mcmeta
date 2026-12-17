@@ -1,0 +1,11 @@
+{
+  "pack": {
+    "pack_format": 75,
+    "description": "§9§lOraxen §8| §7Extend the Game §7www§8.§7oraxen§8.§7com",
+    "min_format": 75,
+    "max_format": 75
+  },
+  "overlays": {
+    "entries": []
+  }
+}

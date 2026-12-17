@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "persona/plague_doctor_coat/texture_plague_doctor_c"
+  }
+}

@@ -1,0 +1,411 @@
+persona_arrow_head_hat:
+  itemname: <white>Arrow Head Hat
+  material: PAPER
+  unstackable: true
+  pack:
+    model: persona/arrow_head_hat
+    gui_model: persona/arrow_head_hat_icon
+  components:
+    max_stack_size: 1
+    equippable:
+      slot: HEAD
+persona_ash_wings:
+  itemname: <white>Ash Wings
+  material: PAPER
+  unstackable: true
+  pack:
+    model: persona/ash_wings
+    gui_model: persona/ash_wings_icon
+  components:
+    max_stack_size: 1
+    equippable:
+      slot: HEAD
+persona_cursed_warning_red_x_entity_suit:
+  itemname: <white>Cursed Warning Red X Entity Suit
+  material: PAPER
+  unstackable: true
+  pack:
+    model: persona/cursed_warning_red_x_entity_suit
+    gui_model: persona/cursed_warning_red_x_entity_suit_icon
+  components:
+    max_stack_size: 1
+    equippable:
+      slot: HEAD
+persona_cursed_warning_red_x_entity_suit_top:
+  itemname: <white>Cursed Warning Red X Entity Suit — Top
+  material: PAPER
+  unstackable: true
+  pack:
+    model: persona/cursed_warning_red_x_entity_suit_top
+    gui_model: persona/cursed_warning_red_x_entity_suit_top_icon
+  components:
+    max_stack_size: 1
+    equippable:
+      slot: CHEST
+      model: oraxen:cursed_warning_red_x_entity_suit_top
+persona_derpy_warden_head:
+  itemname: <white>Derpy Warden Head
+  material: PAPER
+  unstackable: true
+  pack:
+    model: persona/derpy_warden_head
+    gui_model: persona/derpy_warden_head_icon
+  components:
+    max_stack_size: 1
+    equippable:
+      slot: HEAD
+persona_end_pyro_pants:
+  itemname: <white>End Pyro Pants
+  material: PAPER
+  unstackable: true
+  pack:
+    model: persona/end_pyro_pants
+    gui_model: persona/end_pyro_pants_icon
+  components:
+    max_stack_size: 1
+    equippable:
+      slot: LEGS
+      model: oraxen:end_pyro_pants
+persona_gentle_golem:
+  itemname: <white>Gentle Golem
+  material: PAPER
+  unstackable: true
+  pack:
+    model: persona/gentle_golem
+    gui_model: persona/gentle_golem_icon
+  components:
+    max_stack_size: 1
+    equippable:
+      slot: HEAD
+persona_golden_king:
+  itemname: <white>Golden King
+  material: PAPER
+  unstackable: true
+  pack:
+    model: persona/golden_king
+    gui_model: persona/golden_king_icon
+  components:
+    max_stack_size: 1
+    equippable:
+      slot: HEAD
+persona_golden_king_top:
+  itemname: <white>Golden King — Top
+  material: PAPER
+  unstackable: true
+  pack:
+    model: persona/golden_king_top
+    gui_model: persona/golden_king_top_icon
+  components:
+    max_stack_size: 1
+    equippable:
+      slot: CHEST
+      model: oraxen:golden_king_top
+persona_hazmat_boots:
+  itemname: <white>Hazmat Boots
+  material: PAPER
+  unstackable: true
+  pack:
+    model: persona/hazmat_boots
+    gui_model: persona/hazmat_boots_icon
+  components:
+    max_stack_size: 1
+    equippable:
+      slot: FEET
+      model: oraxen:hazmat_boots
+persona_magic_butterfly_wings:
+  itemname: <white>Magic Butterfly Wings
+  material: PAPER
+  unstackable: true
+  pack:
+    model: persona/magic_butterfly_wings
+    gui_model: persona/magic_butterfly_wings_icon
+  components:
+    max_stack_size: 1
+    equippable:
+      slot: HEAD
+persona_mecha_knight:
+  itemname: <white>Mecha Knight
+  material: PAPER
+  unstackable: true
+  pack:
+    model: persona/mecha_knight
+    gui_model: persona/mecha_knight_icon
+  components:
+    max_stack_size: 1
+    equippable:
+      slot: HEAD
+persona_mecha_knight_top:
+  itemname: <white>Mecha Knight — Top
+  material: PAPER
+  unstackable: true
+  pack:
+    model: persona/mecha_knight_top
+    gui_model: persona/mecha_knight_top_icon
+  components:
+    max_stack_size: 1
+    equippable:
+      slot: CHEST
+      model: oraxen:mecha_knight_top
+persona_mermaid_tail:
+  itemname: <white>Mermaid Tail
+  material: PAPER
+  unstackable: true
+  pack:
+    model: persona/mermaid_tail
+    gui_model: persona/mermaid_tail_icon
+  components:
+    max_stack_size: 1
+    equippable:
+      slot: HEAD
+persona_mirror_of_secrets:
+  itemname: <white>Mirror of Secrets
+  material: PAPER
+  unstackable: true
+  pack:
+    model: persona/mirror_of_secrets
+    gui_model: persona/mirror_of_secrets_icon
+  components:
+    max_stack_size: 1
+    equippable:
+      slot: HEAD
+persona_og_green:
+  itemname: <white>OG Green
+  material: PAPER
+  unstackable: true
+  pack:
+    model: persona/og_green
+    gui_model: persona/og_green_icon
+  components:
+    max_stack_size: 1
+    equippable:
+      slot: HEAD
+persona_oni_swordsmen_outfit:
+  itemname: <white>Oni Swordsmen Outfit
+  material: PAPER
+  unstackable: true
+  pack:
+    model: persona/oni_swordsmen_outfit
+    gui_model: persona/oni_swordsmen_outfit_icon
+  components:
+    max_stack_size: 1
+    equippable:
+      slot: CHEST
+      model: oraxen:oni_swordsmen_outfit
+persona_oni_swordsmen_outfit_legs:
+  itemname: <white>Oni Swordsmen Outfit — Legs
+  material: PAPER
+  unstackable: true
+  pack:
+    model: persona/oni_swordsmen_outfit_legs
+    gui_model: persona/oni_swordsmen_outfit_legs_icon
+  components:
+    max_stack_size: 1
+    equippable:
+      slot: LEGS
+      model: oraxen:oni_swordsmen_outfit_legs
+persona_piercing_aura:
+  itemname: <white>Piercing Aura
+  material: PAPER
+  unstackable: true
+  pack:
+    model: persona/piercing_aura
+    gui_model: persona/piercing_aura_icon
+  components:
+    max_stack_size: 1
+    equippable:
+      slot: HEAD
+persona_plague_doctor_coat:
+  itemname: <white>Plague Doctor Coat
+  material: PAPER
+  unstackable: true
+  pack:
+    model: persona/plague_doctor_coat
+    gui_model: persona/plague_doctor_coat_icon
+  components:
+    max_stack_size: 1
+    equippable:
+      slot: HEAD
+persona_pro_rgb_creeper:
+  itemname: <white>Pro RGB Creeper
+  material: PAPER
+  unstackable: true
+  pack:
+    model: persona/pro_rgb_creeper
+    gui_model: persona/pro_rgb_creeper_icon
+  components:
+    max_stack_size: 1
+    equippable:
+      slot: HEAD
+persona_puffy_pine_parka:
+  itemname: <white>Puffy Pine Parka
+  material: PAPER
+  unstackable: true
+  pack:
+    model: persona/puffy_pine_parka
+    gui_model: persona/puffy_pine_parka_icon
+  components:
+    max_stack_size: 1
+    equippable:
+      slot: HEAD
+persona_puffy_pine_parka_top:
+  itemname: <white>Puffy Pine Parka — Top
+  material: PAPER
+  unstackable: true
+  pack:
+    model: persona/puffy_pine_parka_top
+    gui_model: persona/puffy_pine_parka_top_icon
+  components:
+    max_stack_size: 1
+    equippable:
+      slot: CHEST
+      model: oraxen:puffy_pine_parka_top
+persona_rgb_spectral_top:
+  itemname: <white>RGB Spectral Top
+  material: PAPER
+  unstackable: true
+  pack:
+    model: persona/rgb_spectral_top
+    gui_model: persona/rgb_spectral_top_icon
+  components:
+    max_stack_size: 1
+    equippable:
+      slot: CHEST
+      model: oraxen:rgb_spectral_top
+persona_rgb_tattoo:
+  itemname: <white>RGB Tattoo
+  material: PAPER
+  unstackable: true
+  pack:
+    model: persona/rgb_tattoo
+    gui_model: persona/rgb_tattoo_icon
+  components:
+    max_stack_size: 1
+    equippable:
+      slot: CHEST
+      model: oraxen:rgb_tattoo
+persona_rgb_tattoo_legs:
+  itemname: <white>RGB Tattoo — Legs
+  material: PAPER
+  unstackable: true
+  pack:
+    model: persona/rgb_tattoo_legs
+    gui_model: persona/rgb_tattoo_legs_icon
+  components:
+    max_stack_size: 1
+    equippable:
+      slot: LEGS
+      model: oraxen:rgb_tattoo_legs
+persona_ribbit:
+  itemname: <white>Ribbit
+  material: PAPER
+  unstackable: true
+  pack:
+    model: persona/ribbit
+    gui_model: persona/ribbit_icon
+  components:
+    max_stack_size: 1
+    equippable:
+      slot: HEAD
+persona_robot_gloves:
+  itemname: <white>Robot Gloves
+  material: PAPER
+  unstackable: true
+  pack:
+    model: persona/robot_gloves
+    gui_model: persona/robot_gloves_icon
+  components:
+    max_stack_size: 1
+    equippable:
+      slot: CHEST
+      model: oraxen:robot_gloves
+persona_samurai_outerwear:
+  itemname: <white>Samurai Outerwear
+  material: PAPER
+  unstackable: true
+  pack:
+    model: persona/samurai_outerwear
+    gui_model: persona/samurai_outerwear_icon
+  components:
+    max_stack_size: 1
+    equippable:
+      slot: CHEST
+      model: oraxen:samurai_outerwear
+persona_samurai_outerwear_legs:
+  itemname: <white>Samurai Outerwear — Legs
+  material: PAPER
+  unstackable: true
+  pack:
+    model: persona/samurai_outerwear_legs
+    gui_model: persona/samurai_outerwear_legs_icon
+  components:
+    max_stack_size: 1
+    equippable:
+      slot: LEGS
+      model: oraxen:samurai_outerwear_legs
+persona_shadow_crown_duke:
+  itemname: <white>Shadow Crown Duke
+  material: PAPER
+  unstackable: true
+  pack:
+    model: persona/shadow_crown_duke
+    gui_model: persona/shadow_crown_duke_icon
+  components:
+    max_stack_size: 1
+    equippable:
+      slot: HEAD
+persona_six_seven_wings:
+  itemname: <white>Six Seven Wings
+  material: PAPER
+  unstackable: true
+  pack:
+    model: persona/six_seven_wings
+    gui_model: persona/six_seven_wings_icon
+  components:
+    max_stack_size: 1
+    equippable:
+      slot: HEAD
+persona_teddy_head:
+  itemname: <white>Teddy Head
+  material: PAPER
+  unstackable: true
+  pack:
+    model: persona/teddy_head
+    gui_model: persona/teddy_head_icon
+  components:
+    max_stack_size: 1
+    equippable:
+      slot: HEAD
+persona_turkey_hat:
+  itemname: <white>Turkey Hat
+  material: PAPER
+  unstackable: true
+  pack:
+    model: persona/turkey_hat
+    gui_model: persona/turkey_hat_icon
+  components:
+    max_stack_size: 1
+    equippable:
+      slot: HEAD
+persona_vintage_black_jeans:
+  itemname: <white>Vintage Black Jeans
+  material: PAPER
+  unstackable: true
+  pack:
+    model: persona/vintage_black_jeans
+    gui_model: persona/vintage_black_jeans_icon
+  components:
+    max_stack_size: 1
+    equippable:
+      slot: LEGS
+      model: oraxen:vintage_black_jeans
+persona_wow_frog_hoodie:
+  itemname: <white>Wow Frog Hoodie
+  material: PAPER
+  unstackable: true
+  pack:
+    model: persona/wow_frog_hoodie
+    gui_model: persona/wow_frog_hoodie_icon
+  components:
+    max_stack_size: 1
+    equippable:
+      slot: HEAD
