@@ -1,0 +1,14 @@
+1. **Same cosmetic present?** No. The Java screenshots show only the player; there is no large silver-framed mirror anywhere on the body. Only a tiny green blob (likely a small item fragment or the green element from the reference's lower-left corner) appears near the right arm / right side of the torso.
+
+2. **Geometry:** Severely incomplete. The reference cosmetic is a large rectangular mirror (~torso-sized) with a grey/silver frame and gold corner brackets. In Java, none of this is visible — no frame, no glass panel, no gold corners. The only visible element is a small green cube/object floating near the right arm (visible in front/back/left/right views, offset to the side of the body rather than covering the torso). This could be a fragment of the cosmetic (the small green square from the reference) rendered detached, or an unrelated item.
+
+3. **Texture:** UNVERIFIED for the mirror — the mirror panel and frame are not rendered at all. The small green blob is plain green; its texture matches the green accent element roughly, but it's too small to judge UV fidelity.
+
+4. **Attachment:** Wrong. The cosmetic should cover/wear on the back or torso (large panel behind/on the player). The visible green fragment attaches near the right hand/arm, not the back or torso as the mirror would be.
+
+5. **Differences:**
+   - All views: entire mirror body (frame, glass, gold brackets) missing — **critical**; could only partly be a renderer/visibility issue at this scale, but a torso-sized cosmetic would be clearly visible in all four views, so this is a conversion defect (model not applied / wrong attachment slot / scaled to zero).
+   - All views: small green fragment floating near right arm — **major** (mispositioned remnant); not explainable as renderer difference.
+   - Frame/glass texture: UNVERIFIED (not present).
+
+6. **VERDICT: FAIL**

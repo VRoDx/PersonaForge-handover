@@ -1,0 +1,30 @@
+## Inspection Report — "Mirror of Secrets" (Oraxen 1.220.1, Java 1.21.11)
+
+### Reference row (REF f0–f3)
+- The mirror surface shows an animated pattern: an empty/white shimmering glass state alternating with a bright green blob (reflection effect) appearing inside the frame.
+- Green particles/shards appear below the mirror in f0/f2 and inside the glass in f1/f3.
+- Clear color/region change over time → reference definitively animates on a ~2-phase cycle.
+
+### Java row (JAVA t0–t3)
+- The player ("Personalearer") is shown from the front at grass-level. What appears to be the cosmetic sits on the head/shoulder area as a small green/gray mass, but **the mirror face (the animated glass surface) is not clearly resolvable at this resolution/angle** — no light-blue framed glass plane is identifiable in any Java frame.
+- Across t0→t3 the visible pixels of the player and cosmetic are **pixel-for-pixel identical**: no color cycling, no green blob appearing/disappearing, no shimmer, no particles.
+- The recording spans two animation cycles per the brief, so if the cosmetic were animating at reference speed, a phase change *should* be visible between frames. None is observed.
+
+### Findings
+1. **Animation playing in Java?** No observable change over time → appears frozen. However, since the animated mirror face is not clearly visible in the Java framing, the animated surface itself is **UNVERIFIED**; what *is* verifiable (the green/gray cosmetic mass) is static.
+2. **Match with reference?** Cannot confirm same regions animating — the key animated region (mirror glass) is not resolvable.
+3. **Speed/cycle:** Cannot be assessed (UNVERIFIED), but no phase change over two cycles is consistent with a frozen state.
+4. **Looping:** Cannot be assessed (UNVERIFIED).
+5. **Frozen parts / missing elements:** The green shard/particle effect visible in the reference is absent in all Java frames. No snapping or flicker — because nothing changes at all.
+
+### Differences table
+| Frame | Component | Issue | Severity |
+|---|---|---|---|
+| JAVA t0–t3 (all) | Cosmetic overall | No visible animation across two cycles; static in all verifiable regions | High |
+| JAVA t0–t3 (all) | Green shard particles | Missing vs. REF f0/f2 | Medium |
+| JAVA t0–t3 (all) | Mirror glass surface | Animated face not resolvable in capture — UNVERIFIED, cannot confirm or deny animation | High (blocks verification) |
+
+Rendering-engine differences (lighting, perspective, HUD nametag) are noted but are **not** conversion defects.
+
+### VERDICT
+**ANIM_STATIC_IN_JAVA** — the reference clearly animates (2-phase mirror shimmer + particles), while all reliably inspectable Java regions are frozen across two cycles; the mirror face itself is UNVERIFIED due to capture resolution/angle, but no evidence of animation exists anywhere in the Java frames.
