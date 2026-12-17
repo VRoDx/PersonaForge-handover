@@ -1,0 +1,24 @@
+equipments:
+  persona:shirt_legs:
+    type: component
+    humanoid_leggings: persona:entity/equipment/humanoid_leggings/shirt_legs
+items:
+  persona:shirt_legs:
+    material: paper
+    model:
+      type: minecraft:select
+      property: minecraft:display_context
+      cases:
+        - when:
+            - gui
+          model:
+            type: minecraft:model
+            path: persona:item/persona/shirt_legs_icon
+      fallback:
+        type: minecraft:model
+        path: persona:item/persona/shirt_legs
+    data:
+      item-name: <!i><white>shirt — Legs
+      equippable:
+        slot: legs
+        asset_id: persona:shirt_legs

@@ -1,0 +1,59 @@
+persona_static_cap:
+  itemname: <white>Static Cap
+  material: PAPER
+  Pack:
+    model: persona:item/persona/static_cap
+  Components:
+    max_stack_size: 1
+    item_model: persona:static_cap
+    equippable:
+      slot: HEAD
+persona_wing:
+  itemname: <white>wing
+  material: PAPER
+  Pack:
+    model: persona:item/persona/wing
+  Components:
+    max_stack_size: 1
+    item_model: persona:wing
+    equippable:
+      slot: HEAD
+persona_pants:
+  itemname: <white>pants
+  material: PAPER
+  Pack:
+    model: persona:item/persona/pants
+  Components:
+    max_stack_size: 1
+    item_model: persona:pants
+    equippable:
+      slot: LEGS
+  CustomArmor:
+    id: pants
+    layer2: persona:item/persona/pants_armor_layer_2
+persona_shirt:
+  itemname: <white>shirt
+  material: PAPER
+  Pack:
+    model: persona:item/persona/shirt
+  Components:
+    max_stack_size: 1
+    item_model: persona:shirt
+    equippable:
+      slot: CHEST
+  CustomArmor:
+    id: shirt
+    layer1: persona:item/persona/shirt_armor_layer_1
+persona_shirt_legs:
+  itemname: <white>shirt — Legs
+  material: PAPER
+  Pack:
+    model: persona:item/persona/shirt_legs
+  Components:
+    max_stack_size: 1
+    item_model: persona:shirt_legs
+    equippable:
+      slot: LEGS
+  CustomArmor:
+    id: shirt_legs
+    layer2: persona:item/persona/shirt_legs_armor_layer_2

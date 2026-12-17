@@ -1,0 +1,10 @@
+title: <black>Persona Back Cosmetics
+rows: 1
+items:
+  persona_wings:
+    slots:
+      - 0
+    item:
+      material: hmccosmetics:persona_wings
+    type: cosmetic
+    cosmetic: persona_wings

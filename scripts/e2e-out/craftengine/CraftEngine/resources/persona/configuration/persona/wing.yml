@@ -1,0 +1,19 @@
+items:
+  persona:wing:
+    material: paper
+    model:
+      type: minecraft:select
+      property: minecraft:display_context
+      cases:
+        - when:
+            - gui
+          model:
+            type: minecraft:model
+            path: persona:item/persona/wing_icon
+      fallback:
+        type: minecraft:model
+        path: persona:item/persona/wing
+    data:
+      item-name: <!i><white>wing
+      equippable:
+        slot: head

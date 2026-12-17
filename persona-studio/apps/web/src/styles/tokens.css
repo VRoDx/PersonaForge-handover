@@ -1,0 +1,220 @@
+/* Design tokens — three layers: primitive → semantic → component.
+   Components must only reference semantic or component tokens. */
+
+/* ───────── 1. Primitives (raw values) ───────── */
+:root {
+  --color-ink-1000: #05050d;
+  --color-ink-950: #080913;
+  --color-ink-900: #0d0e1d;
+  --color-ink-850: #131530;
+  --color-ink-800: #1a1d3f;
+  --color-ink-700: #272b57;
+  --color-ink-600: #3a3f78;
+
+  --color-slate-50: #f3f4ff;
+  --color-slate-200: #d6d9f2;
+  --color-slate-300: #b3b8da;
+  --color-slate-400: #9298be;
+  --color-slate-500: #7a80a8;
+
+  --color-violet-300: #c4b5fd;
+  --color-violet-400: #a78bfa;
+  --color-violet-500: #8b5cf6;
+  --color-violet-600: #7c3aed;
+  --color-cyan-300: #67e8f9;
+  --color-cyan-400: #22d3ee;
+  --color-cyan-500: #06b6d4;
+  --color-green-400: #4ade80;
+  --color-amber-400: #fbbf24;
+  --color-rose-400: #fb7185;
+  --color-blue-400: #60a5fa;
+  --color-pink-400: #f472b6;
+  --color-orange-400: #fb923c;
+  --color-lime-400: #a3e635;
+  --color-yellow-300: #fde047;
+  --color-teal-300: #5eead4;
+  --color-fuchsia-400: #e879f9;
+  --color-sand-400: #d6b48a;
+  --color-white: #ffffff;
+  --color-black: #000000;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 22px;
+  --radius-full: 999px;
+
+  --font-sans: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, Consolas, monospace;
+
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.8125rem;
+  --font-size-md: 0.9375rem;
+  --font-size-lg: 1.0625rem;
+  --font-size-xl: 1.375rem;
+  --font-size-2xl: 1.75rem;
+  --font-size-3xl: 2.5rem;
+  --line-tight: 1.2;
+  --line-normal: 1.5;
+
+  --duration-fast: 120ms;
+  --duration-normal: 220ms;
+  --duration-slow: 420ms;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+/* ───────── 2. Semantic (purpose aliases) ───────── */
+:root {
+  color-scheme: dark;
+
+  --color-bg: var(--color-ink-950);
+  --color-bg-raised: var(--color-ink-900);
+  --color-surface: var(--color-ink-850);
+  --color-surface-2: var(--color-ink-800);
+  --color-surface-3: var(--color-ink-700);
+  --color-viewport: var(--color-ink-900);
+  --color-border: color-mix(in srgb, var(--color-violet-300) 14%, transparent);
+  --color-border-strong: color-mix(in srgb, var(--color-violet-300) 28%, transparent);
+  --color-divider: color-mix(in srgb, var(--color-slate-200) 8%, transparent);
+
+  --color-text: var(--color-slate-50);
+  --color-text-muted: var(--color-slate-300);
+  --color-text-faint: var(--color-slate-400);
+  --color-text-on-primary: var(--color-ink-1000);
+
+  --color-primary: var(--color-violet-400);
+  --color-primary-strong: var(--color-violet-500);
+  --color-primary-soft: color-mix(in srgb, var(--color-violet-400) 16%, transparent);
+  --color-accent: var(--color-cyan-400);
+  --color-accent-soft: color-mix(in srgb, var(--color-cyan-400) 14%, transparent);
+  --gradient-brand: linear-gradient(120deg, var(--color-violet-400), var(--color-cyan-400));
+  --gradient-brand-hover: linear-gradient(120deg, var(--color-violet-300), var(--color-cyan-300));
+  --gradient-text: linear-gradient(100deg, var(--color-violet-300), var(--color-cyan-300) 70%);
+
+  --color-success: var(--color-green-400);
+  --color-warning: var(--color-amber-400);
+  --color-danger: var(--color-rose-400);
+  --color-info: var(--color-blue-400);
+  --color-success-soft: color-mix(in srgb, var(--color-success) 14%, transparent);
+  --color-warning-soft: color-mix(in srgb, var(--color-warning) 14%, transparent);
+  --color-danger-soft: color-mix(in srgb, var(--color-danger) 14%, transparent);
+  --color-info-soft: color-mix(in srgb, var(--color-info) 14%, transparent);
+
+  --color-focus: var(--color-cyan-300);
+  --color-overlay: color-mix(in srgb, var(--color-ink-1000) 62%, transparent);
+  --color-glass: color-mix(in srgb, var(--color-ink-900) 72%, transparent);
+  --color-glass-border: color-mix(in srgb, var(--color-slate-200) 12%, transparent);
+  --color-hover: color-mix(in srgb, var(--color-slate-50) 6%, transparent);
+  --color-checker-a: var(--color-ink-800);
+  --color-checker-b: var(--color-ink-700);
+
+  --shadow-1: 0 1px 2px color-mix(in srgb, var(--color-black) 45%, transparent);
+  --shadow-2: 0 8px 24px -8px color-mix(in srgb, var(--color-black) 65%, transparent);
+  --shadow-3: 0 24px 60px -16px color-mix(in srgb, var(--color-black) 80%, transparent);
+  --shadow-glow: 0 0 0 1px color-mix(in srgb, var(--color-violet-400) 55%, transparent), 0 10px 36px -10px color-mix(in srgb, var(--color-violet-500) 65%, transparent);
+  --blur-glass: saturate(160%) blur(18px);
+
+  /* category hues */
+  --cat-head: var(--color-orange-400);
+  --cat-face: var(--color-pink-400);
+  --cat-back: var(--color-violet-300);
+  --cat-body: var(--color-blue-400);
+  --cat-legs: var(--color-cyan-300);
+  --cat-feet: var(--color-lime-400);
+  --cat-arms: var(--color-yellow-300);
+  --cat-full_body: var(--color-fuchsia-400);
+  --cat-held: var(--color-sand-400);
+  --cat-emote: var(--color-teal-300);
+
+  /* layout */
+  --appbar-h: 56px;
+  --tabbar-h: 64px;
+  --sidebar-w: 244px;
+  --sidebar-w-collapsed: 76px;
+  --page-max: 1240px;
+  --touch-min: 36px;
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-right: env(safe-area-inset-right, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-left: env(safe-area-inset-left, 0px);
+}
+@media (pointer: coarse) {
+  :root { --touch-min: 44px; }
+}
+
+/* ───────── 3. Component tokens ───────── */
+:root {
+  --button-bg: var(--color-surface-2);
+  --button-bg-hover: var(--color-surface-3);
+  --button-fg: var(--color-text);
+  --button-border: var(--color-border-strong);
+  --button-radius: var(--radius-md);
+  --button-height: var(--touch-min);
+  --button-primary-bg: var(--gradient-brand);
+  --button-primary-bg-hover: var(--gradient-brand-hover);
+  --button-primary-fg: var(--color-text-on-primary);
+  --button-danger-fg: var(--color-danger);
+  --button-toggle-on-bg: var(--color-primary-soft);
+  --button-toggle-on-fg: var(--color-primary);
+
+  --input-bg: var(--color-bg-raised);
+  --input-border: var(--color-border-strong);
+  --input-radius: var(--radius-md);
+  --input-height: var(--touch-min);
+  --input-focus: var(--color-focus);
+
+  --card-bg: var(--color-surface);
+  --card-border: var(--color-border);
+  --card-radius: var(--radius-lg);
+  --card-shadow: var(--shadow-1);
+  --card-shadow-hover: var(--shadow-glow);
+
+  --panel-bg: var(--color-surface);
+  --panel-border: var(--color-border);
+  --panel-radius: var(--radius-lg);
+  --panel-header-bg: color-mix(in srgb, var(--color-surface-2) 55%, transparent);
+
+  --badge-bg: color-mix(in srgb, var(--color-slate-200) 9%, transparent);
+  --badge-fg: var(--color-text-muted);
+  --badge-border: var(--color-glass-border);
+
+  --appbar-bg: var(--color-glass);
+  --appbar-border: var(--color-glass-border);
+  --tabbar-bg: var(--color-glass);
+  --tabbar-fg: var(--color-text-faint);
+  --tabbar-fg-active: var(--color-text);
+  --sidebar-bg: var(--color-bg-raised);
+  --sidebar-link-fg: var(--color-text-muted);
+  --sidebar-link-active-bg: var(--color-primary-soft);
+  --sidebar-link-active-fg: var(--color-text);
+
+  --sheet-bg: color-mix(in srgb, var(--color-ink-850) 88%, transparent);
+  --sheet-radius: var(--radius-xl);
+  --toast-bg: var(--color-surface-2);
+  --toast-radius: var(--radius-md);
+
+  --progress-track: var(--color-bg-raised);
+  --progress-fill: var(--gradient-brand);
+  --skeleton-base: var(--color-surface-2);
+  --skeleton-shine: color-mix(in srgb, var(--color-slate-50) 10%, transparent);
+
+  --table-head-fg: var(--color-text-faint);
+  --table-row-border: var(--color-divider);
+  --table-row-hover: var(--color-hover);
+
+  --hero-glow-a: color-mix(in srgb, var(--color-violet-500) 55%, transparent);
+  --hero-glow-b: color-mix(in srgb, var(--color-cyan-400) 40%, transparent);
+  --hero-glow-c: color-mix(in srgb, var(--color-pink-400) 30%, transparent);
+  --hero-grid-line: color-mix(in srgb, var(--color-slate-200) 7%, transparent);
+}

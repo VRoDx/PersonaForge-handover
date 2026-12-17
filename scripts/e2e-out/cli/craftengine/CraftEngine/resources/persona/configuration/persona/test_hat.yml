@@ -1,0 +1,19 @@
+items:
+  persona:test_hat:
+    material: paper
+    model:
+      type: minecraft:select
+      property: minecraft:display_context
+      cases:
+        - when:
+            - gui
+          model:
+            type: minecraft:model
+            path: persona:item/persona/test_hat_icon
+      fallback:
+        type: minecraft:model
+        path: persona:item/persona/test_hat
+    data:
+      item-name: <!i><white>Test Hat
+      equippable:
+        slot: head

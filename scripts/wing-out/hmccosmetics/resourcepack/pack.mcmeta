@@ -1,0 +1,12 @@
+{
+  "pack": {
+    "pack_format": 75,
+    "supported_formats": {
+      "min_inclusive": 75,
+      "max_inclusive": 999
+    },
+    "min_format": 75,
+    "max_format": 999,
+    "description": "Persona Studio cosmetics for HMCCosmetics"
+  }
+}

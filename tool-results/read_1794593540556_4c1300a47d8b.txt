@@ -1,0 +1,445 @@
+     1→     1→import { createHash } from 'node:crypto';
+     2→     2→import type {
+     3→     3→  ArmSize, BodySize, Diagnostic, FaceName, IrBone, IrCube, IrFace, IrModel, IrTexture, PersonaCosmetic, PersonaMetadata, PersonaSourceFile, Vec3,
+     4→     4→} from '../ir/types.js';
+     5→     5→import { isZip, readZip, type ZipEntry } from '../archive/safeZip.js';
+     6→     6→import { autoAttachment, classify } from '../analysis/classify.js';
+     7→     7→import { parseBedrockAnimations } from './bedrockAnimation.js';
+     8→     8→import { guessVariant, parseBedrockGeometry } from './bedrockGeometry.js';
+     9→     9→import { inspectJavaPackEntries, looksLikeJavaPack } from './javaPack.js';
+    10→    10→import { parseLenientJson } from './lenientJson.js';
+    11→    11→import { buildTexture } from './textures.js';
+    12→    12→import type { RgbaImage } from './png.js';
+    13→    13→
+    14→    14→export function slugify(s: string): string {
+    15→    15→  const out = s.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/['’`]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '_').replace(/^_+|_+$/g, '');
+    16→    16→  return out || 'cosmetic';
+    17→    17→}
+    18→    18→
+    19→    19→const isObj = (v: unknown): v is Record<string, unknown> => typeof v === 'object' && v !== null && !Array.isArray(v);
+    20→    20→const str = (v: unknown) => (typeof v === 'string' ? v : undefined);
+    21→    21→const base = (p: string) => p.slice(p.lastIndexOf('/') + 1);
+    22→    22→const BODY_SIZES = ['tall', 'medium', 'small', 'smaller'];
+    23→    23→
+    24→    24→function kindOf(path: string): PersonaSourceFile['kind'] {
+    25→    25→  const p = path.toLowerCase();
+    26→    26→  if (p.endsWith('.meta.json')) return 'metadata';
+    27→    27→  if (base(p) === 'manifest.json') return 'manifest';
+    28→    28→  if (p.endsWith('.png') || p.endsWith('.tga') || p.endsWith('.jpg') || p.endsWith('.jpeg')) return 'texture';
+    29→    29→  if (p.endsWith('.lang') || base(p) === 'languages.json') return 'lang';
+    30→    30→  if (p.endsWith('.animation.json') || /animations?\//.test(p)) return 'animation';
+    31→    31→  if (p.endsWith('.geo.json') || p.endsWith('.geometry.json') || /geometry|models\//.test(p)) return p.endsWith('.json') ? 'geometry' : 'other';
+    32→    32→  return 'other';
+    33→    33→}
+    34→    34→
+    35→    35→function textureId(file: string, used: Set<string>): string {
+    36→    36→  const b = slugify(base(file).replace(/\.[a-z]+$/i, ''));
+    37→    37→  let id = b;
+    38→    38→  for (let n = 2; used.has(id); n++) id = `${b}_${n}`;
+    39→    39→  used.add(id);
+    40→    40→  return id;
+    41→    41→}
+    42→    42→
+    43→    43→function regionHasPixels(img: RgbaImage, x: number, y: number, w: number, h: number): boolean {
+    44→    44→  for (let j = y; j < Math.min(img.height, y + h); j++) for (let i = x; i < Math.min(img.width, x + w); i++) if (img.data[(j * img.width + i) * 4 + 3] > 0) return true;
+    45→    45→  return false;
+    46→    46→}
+    47→    47→
+    48→    48→/** Skin-style box UV for an 8x8x8 head at (u, v), scaled by k texels per pixel. */
+    49→    49→function headBoxFaces(u: number, v: number, k: number, tex: string): Partial<Record<FaceName, IrFace>> {
+    50→    50→  const r = (a: number, b: number, c: number, d: number): [number, number, number, number] => [(u + a) * k, (v + b) * k, (u + c) * k, (v + d) * k];
+    51→    51→  return {
+    52→    52→    east: { uv: r(0, 8, 8, 16), texture: tex }, north: { uv: r(8, 8, 16, 16), texture: tex },
+    53→    53→    west: { uv: r(16, 8, 24, 16), texture: tex }, south: { uv: r(24, 8, 32, 16), texture: tex },
+    54→    54→    up: { uv: r(16, 8, 8, 0), texture: tex }, down: { uv: r(24, 0, 16, 8), texture: tex },
+    55→    55→  };
+    56→    56→}
+    57→    57→
+    58→    58→/**
+    59→    59→ * Face-layer textures (use_face_uv) are 32x32-per-frame head sheets: rows 0-15 hold the head box, rows 16-31 the
+    60→    60→ * overlay box. Bedrock paints them onto the skin; Java cannot repaint a skin, so the layer is rebuilt as thin shells
+    61→    61→ * around the head. The geometry is synthetic and is tagged 'reconstructed'.
+    62→    62→ */
+    63→    63→function faceLayerBone(tex: IrTexture, img: RgbaImage): IrBone | null {
+    64→    64→  const k = tex.frameWidth / 32;
+    65→    65→  if (!Number.isInteger(k) || k < 1 || tex.frameHeight < 16 * k) return null;
+    66→    66→  const cubes: IrCube[] = [];
+    67→    67→  const layers: Array<{ v: number; inflate: number; name: string }> = [{ v: 0, inflate: 0.55, name: 'face_layer_base' }];
+    68→    68→  if (tex.frameHeight >= 32 * k) layers.push({ v: 16, inflate: 0.8, name: 'face_layer_overlay' });
+    69→    69→  for (const l of layers) {
+    70→    70→    let any = false;
+    71→    71→    for (let f = 0; f < tex.frameCount && !any; f++) {
+    72→    72→      const fx = (f % tex.layout.columns) * tex.frameWidth, fy = Math.floor(f / tex.layout.columns) * tex.frameHeight;
+    73→    73→      any = regionHasPixels(img, fx, fy + l.v * k, 32 * k, 16 * k);
+    74→    74→    }
+    75→    75→    if (!any) continue;
+    76→    76→    cubes.push({
+    77→    77→      id: `face_layer#${cubes.length}`, name: l.name, from: [-4, 24, -4], to: [4, 32, 4], origin: [0, 24, 0], rotation: [0, 0, 0],
+    78→    78→      inflate: l.inflate, mirror: false, faces: headBoxFaces(0, l.v, k, tex.id),
+    79→    79→    });
+    80→    80→  }
+    81→    81→  if (!cubes.length) return null;
+    82→    82→  return { id: `face_layer_${tex.id}`, name: 'face_layer', parent: 'head', skeletonParent: 'head', pivot: [0, 24, 0], rotation: [0, 0, 0], cubes, children: [], provenance: 'reconstructed' };
+    83→    83→}
+    84→    84→
+    85→    85→/** Skin-style box UV faces for a limb box at (u, v) sized (dx, dy, dz), optional mirror (left limbs). */
+    86→    86→function limbBoxFaces(u: number, v: number, dx: number, dy: number, dz: number, mirror: boolean, tex: string): Partial<Record<FaceName, IrFace>> {
+    87→    87→  const r = (a: number, b: number, c: number, d: number): [number, number, number, number] => [a, b, c, d];
+    88→    88→  const f: Record<FaceName, [number, number, number, number]> = {
+    89→    89→    east: r(u, v + dz, u + dz, v + dz + dy),
+    90→    90→    north: r(u + dz, v + dz, u + dz + dx, v + dz + dy),
+    91→    91→    west: r(u + dz + dx, v + dz, u + dz + dx + dz, v + dz + dy),
+    92→    92→    south: r(u + dz + dx + dz, v + dz, u + 2 * dz + 2 * dx, v + dz + dy),
+    93→    93→    up: r(u + dz + dx, v + dz, u + dz, v),
+    94→    94→    down: r(u + dz + dx + dx, v, u + dz + dx, v + dz),
+    95→    95→  };
+    96→    96→  if (mirror) {
+    97→    97→    const e = f.east; f.east = f.west; f.west = e;
+    98→    98→    for (const k of Object.keys(f) as FaceName[]) f[k] = [f[k][2], f[k][1], f[k][0], f[k][3]];
+    99→    99→  }
+   100→   100→  const out: Partial<Record<FaceName, IrFace>> = {};
+   101→   101→  for (const k of Object.keys(f) as FaceName[]) out[k] = { uv: f[k], texture: tex };
+   102→   102→  return out;
+   103→   103→}
+   104→   104→
+   105→   105→/**
+   106→   106→ * Body-layer textures (persona tops, bottoms, boots without geometry) are 2x2 grids of 64x64 tiles
+   107→   107→ * (one per Bedrock body size), each tile carrying the head-less skin layout shifted up one head row
+   108→   108→ * (see PERSONA_TILE_BOXES in convert/equipment.ts). Bedrock paints them onto the player. Java cannot
+   109→   109→ * repaint skins, so the garment is rebuilt as thin shells around the body boxes (torso, arms, legs)
+   110→   110→ * and tagged 'reconstructed'. The same regions feed the 1.21.4+ equipment layers, so the piece is
+   111→   111→ * still worn on its proper slot. Shells are built wherever the tile actually has art.
+   112→   112→ */
+   113→   113→const BODY_LIMB_ZONES: Record<string, Array<'body' | 'arms' | 'legs'>> = {
+   114→   114→  persona_top: ['body', 'arms'], persona_dress: ['body', 'arms'], persona_outerwear: ['body', 'arms'],
+   115→   115→  persona_arms: ['arms'], persona_hand: ['arms'],
+   116→   116→  persona_bottom: ['legs', 'body'], persona_legs: ['legs', 'body'], persona_high_pants: ['legs', 'body'],
+   117→   117→  persona_feet: ['legs'],
+   118→   118→};
+   119→   119→
+   120→   120→function bodyLayerBones(tex: IrTexture, img: RgbaImage, zones: Array<'body' | 'arms' | 'legs'>, covered: Set<string>): IrBone[] {
+   121→   121→  // Persona tiles are half a frame wide (128px frame = 64px tile); HD pieces scale k.
+   122→   122→  const tileW = tex.frameWidth >= 128 && tex.frameWidth % 128 === 0 ? tex.frameWidth / 2 : tex.frameWidth;
+   123→   123→  const k = tileW / 64;
+   124→   124→  if (!Number.isInteger(k) || k < 1 || tex.frameHeight < 64 * k) return [];
+   125→   125→  const w = (x: number) => x * k;
+   126→   126→  const bones: IrBone[] = [];
+   127→   127→  const add = (name: string, skeletonParent: string, from: [number, number, number], to: [number, number, number], pivot: [number, number, number], baseUv: { u: number; v: number }, overlayUv: { u: number; v: number } | undefined, dx: number, dy: number, dz: number, mirror: boolean) => {
+   128→   128→    if (covered.has(skeletonParent)) return;
+   129→   129→    const cubes: IrCube[] = [];
+   130→   130→    const faces = (box: { u: number; v: number }) => {
+   131→   131→      const sample = limbBoxFaces(Math.round(box.u * k), Math.round(box.v * k), Math.round(dx * k), Math.round(dy * k), Math.round(dz * k), mirror, tex.id);
+   132→   132→      const any = regionHasPixels(img, Math.round(box.u * k), Math.round(box.v * k), Math.round((2 * dz + 2 * dx) * k), Math.round((dz + dy) * k));
+   133→   133→      return { cube: { id: `body_layer#${cubes.length}`, name: `${name}${cubes.length ? '_overlay' : '_base'}`, from, to, origin: pivot, rotation: [0, 0, 0] as Vec3, inflate: cubes.length ? 0.8 : 0.5, mirror, faces: sample }, any };
+   134→   134→    };
+   135→   135→    for (const box of overlayUv ? [baseUv, overlayUv] : [baseUv]) {
+   136→   136→      const f = faces(box);
+   137→   137→      if (f.any) cubes.push(f.cube);
+   138→   138→    }
+   139→   139→    if (!cubes.length) return;
+   140→   140→    bones.push({ id: `body_layer_${name}`, name, parent: skeletonParent, skeletonParent, pivot: [...pivot] as Vec3, rotation: [0, 0, 0] as Vec3, cubes, children: [], provenance: 'reconstructed' });
+   141→   141→  };
+   142→   142→  // Head-less tile layout (rows shifted up one head row): arms beside the body in rows 1-2, legs in rows 3-4.
+   143→   143→  if (zones.includes('body')) add('bodyArmor', 'body', [-4, 12, -2], [4, 24, 2], [0, 24, 0], { u: 16, v: 0 }, { u: 16, v: 16 }, 8, 12, 4, false);
+   144→   144→  if (zones.includes('arms')) {
+   145→   145→    add('leftArmArmor', 'leftArm', [-8, 12, -2], [-4, 24, 2], [-5, 22, 0], { u: 0, v: 0 }, { u: 0, v: 16 }, 4, 12, 4, true);
+   146→   146→    add('rightArmArmor', 'rightArm', [4, 12, -2], [8, 24, 2], [5, 22, 0], { u: 40, v: 0 }, { u: 40, v: 16 }, 4, 12, 4, false);
+   147→   147→  }
+   148→   148→  if (zones.includes('legs')) {
+   149→   149→    add('rightLegArmor', 'rightLeg', [-0.1, 0, -2], [3.9, 12, 2], [1.9, 12, 0], { u: 16, v: 32 }, { u: 16, v: 48 }, 4, 12, 4, false);
+   150→   150→    add('leftLegArmor', 'leftLeg', [-3.9, 0, -2], [0.1, 12, 2], [-1.9, 12, 0], { u: 32, v: 32 }, { u: 32, v: 48 }, 4, 12, 4, true);
+   151→   151→  }
+   152→   152→  return bones;
+   153→   153→}
+   154→   154→
+   155→   155→export interface InspectResult {
+   156→   156→  cosmetics: PersonaCosmetic[];
+   157→   157→  /** Original bytes of each persona ZIP, keyed by cosmetic id. */
+   158→   158→  sources: Map<string, Uint8Array>;
+   159→   159→  errors: Array<{ file: string; error: string }>;
+   160→   160→}
+   161→   161→
+   162→   162→/** Inspects one persona package (already unzipped). One package always yields exactly one cosmetic. */
+   163→   163→export function inspectPersonaEntries(entries: ZipEntry[], sourceZip: string, sourceSha256: string): PersonaCosmetic {
+   164→   164→  const diagnostics: Diagnostic[] = [];
+   165→   165→  const files: PersonaSourceFile[] = entries.map((e) => ({ path: e.path, size: e.data.length, kind: kindOf(e.path) }));
+   166→   166→  const text = (e: ZipEntry) => Buffer.from(e.data).toString('utf8');
+   167→   167→  const json = (e: ZipEntry): unknown => {
+   168→   168→    try {
+   169→   169→      const r = parseLenientJson(text(e));
+   170→   170→      if (r.repaired) diagnostics.push({ level: 'info', code: 'json.repaired', message: `${e.path} needed cleanup (BOM, comments or trailing commas) before parsing` });
+   171→   171→      return r.value;
+   172→   172→    } catch (err) {
+   173→   173→      diagnostics.push({ level: 'error', code: 'json.invalid', message: `${e.path} is not valid JSON: ${(err as Error).message}` });
+   174→   174→      return undefined;
+   175→   175→    }
+   176→   176→  };
+   177→   177→  const byKind = (k: PersonaSourceFile['kind']) => entries.filter((e) => kindOf(e.path) === k);
+   178→   178→  if (entries.some((e) => e.path.toLowerCase().endsWith('.zip'))) {
+   179→   179→    diagnostics.push({ level: 'warning', code: 'package.nested_zip', message: 'The package contains nested ZIP files; they are kept in the source archive but not converted' });
+   180→   180→  }
+   181→   181→
+   182→   182→  // ---- metadata ----
+   183→   183→  const metas = byKind('metadata');
+   184→   184→  let raw: Record<string, unknown> = {};
+   185→   185→  if (!metas.length) diagnostics.push({ level: 'warning', code: 'package.no_metadata', message: 'No *.meta.json found; contents are inferred from file names' });
+   186→   186→  else {
+   187→   187→    if (metas.length > 1) diagnostics.push({ level: 'warning', code: 'package.multiple_metadata', message: `${metas.length} metadata files found; using ${metas[0].path}` });
+   188→   188→    const j = json(metas[0]);
+   189→   189→    if (isObj(j)) raw = j;
+   190→   190→  }
+   191→   191→  let officialTitle: string | undefined;
+   192→   192→  const lang = entries.find((e) => /(^|\/)en_us\.lang$/i.test(e.path)) ?? entries.find((e) => e.path.toLowerCase().endsWith('.lang'));
+   193→   193→  if (lang) {
+   194→   194→    for (const line of text(lang).split(/\r?\n/)) {
+   195→   195→      const m = /^\s*persona\.(.+?)\.title\s*=\s*(.+?)\s*(?:#.*)?$/.exec(line);
+   196→   196→      if (m) { officialTitle = m[2].trim(); break; }
+   197→   197→    }
+   198→   198→  }
+   199→   199→  // Browsers append " (1)" to repeated downloads; drop that and the "(persona)" tag.
+   200→   200→  const zipTitle = sourceZip.replace(/\.zip$/i, '').replace(/\s*\(\d+\)\s*$/, '').replace(/\s*\(persona\)\s*$/i, '').trim();
+   201→   201→  const pieceName = str(raw.piece_name) ?? zipTitle;
+   202→   202→  const displayName = zipTitle || officialTitle || pieceName;
+   203→   203→  const rootZone = Array.isArray(raw.zone) ? raw.zone.filter((z): z is string => typeof z === 'string') : undefined;
+   204→   204→  const metadata: PersonaMetadata = {
+   205→   205→    pieceId: str(raw.piece_id) ?? '', pieceName, pieceType: str(raw.piece_type) ?? 'unknown', displayName, officialTitle,
+   206→   206→    geometrySources: (Array.isArray(raw.geometry_sources) ? raw.geometry_sources : []).filter(isObj).map((g) => ({
+   207→   207→      geometry: str(g.geometry) ?? '', texture: str(g.texture),
+   208→   208→      bodySize: BODY_SIZES.includes(g.body_size as string) ? (g.body_size as BodySize) : undefined,
+   209→   209→      armSize: g.arm_size === 'slim' || g.arm_size === 'wide' ? (g.arm_size as ArmSize) : undefined,
+   210→   210→      animated: typeof g.animated === 'boolean' ? g.animated : undefined, frames: typeof g.frames === 'number' ? g.frames : undefined,
+   211→   211→      zone: Array.isArray(g.zone) ? g.zone.filter((z): z is string => typeof z === 'string') : rootZone,
+   212→   212→    })),
+   213→   213→    textureSources: (Array.isArray(raw.texture_sources) ? raw.texture_sources : []).filter(isObj).map((t) => ({
+   214→   214→      texture: str(t.texture) ?? '', animated: typeof t.animated === 'boolean' ? t.animated : undefined,
+   215→   215→      frames: typeof t.frames === 'number' ? t.frames : undefined, useFaceUv: typeof t.use_face_uv === 'boolean' ? t.use_face_uv : undefined,
+   216→   216→    })),
+   217→   217→    animationSources: (Array.isArray(raw.animation_sources) ? raw.animation_sources : []).filter(isObj).map((a) => ({
+   218→   218→      name: str(a.name) ?? '', animationFile: str(a.animationFile) ?? str(a.animation_file) ?? '',
+   219→   219→    })),
+   220→   220→    raw,
+   221→   221→  };
+   222→   222→
+   223→   223→  // ---- textures ----
+   224→   224→  const textures: IrTexture[] = [];
+   225→   225→  const images = new Map<string, RgbaImage>();
+   226→   226→  const texByFile = new Map<string, IrTexture>();
+   227→   227→  const usedIds = new Set<string>();
+   228→   228→  const findEntry = (name: string) => entries.find((e) => e.path === name) ?? entries.find((e) => base(e.path).toLowerCase() === base(name).toLowerCase());
+   229→   229→  const addTexture = (file: string, role: IrTexture['role'], frames?: number, animated?: boolean): IrTexture | undefined => {
+   230→   230→    const e = findEntry(file);
+   231→   231→    if (!e) { diagnostics.push({ level: 'error', code: 'texture.missing', message: `Texture ${file} is referenced by metadata but is not in the package` }); return undefined; }
+   232→   232→    const known = texByFile.get(e.path);
+   233→   233→    if (known) return known;
+   234→   234→    try {
+   235→   235→      const { texture, image } = buildTexture(textureId(e.path, usedIds), e.path, e.data, role, frames, animated);
+   236→   236→      textures.push(texture); images.set(texture.id, image); texByFile.set(e.path, texture);
+   237→   237→      return texture;
+   238→   238→    } catch (err) {
+   239→   239→      diagnostics.push({ level: 'error', code: 'texture.decode', message: `${e.path} could not be decoded as PNG: ${(err as Error).message}` });
+   240→   240→      return undefined;
+   241→   241→    }
+   242→   242→  };
+   243→   243→  for (const g of metadata.geometrySources) if (g.texture) addTexture(g.texture, 'geometry', g.frames, g.animated);
+   244→   244→  for (const t of metadata.textureSources) if (t.texture) addTexture(t.texture, t.useFaceUv ? 'face_layer' : 'body_layer', t.frames, t.animated);
+   245→   245→  for (const e of byKind('texture')) {
+   246→   246→    if (texByFile.has(e.path) || !e.path.toLowerCase().endsWith('.png')) continue;
+   247→   247→    diagnostics.push({ level: 'info', code: 'texture.unreferenced', message: `${e.path} is not referenced by metadata; kept as an extra texture` });
+   248→   248→    addTexture(e.path, 'geometry');
+   249→   249→  }
+   250→   250→
+   251→   251→  // ---- geometry ----
+   252→   252→  const parsed = new Map<string, IrModel>();
+   253→   253→  for (const e of byKind('geometry')) {
+   254→   254→    const j = json(e);
+   255→   255→    if (j === undefined) continue;
+   256→   256→    for (const g of parseBedrockGeometry(j, e.path, diagnostics)) if (!parsed.has(g.identifier)) parsed.set(g.identifier, g.model);
+   257→   257→  }
+   258→   258→  const models: IrModel[] = [];
+   259→   259→  const bind = (model: IrModel, tex: IrTexture | undefined, bodySize?: BodySize, armSize?: ArmSize) => {
+   260→   260→    const v = guessVariant(model.identifier);
+   261→   261→    model.bodySize = bodySize ?? v.bodySize;
+   262→   262→    model.armSize = armSize ?? v.armSize;
+   263→   263→    if (tex) {
+   264→   264→      if (model.textureWidth && (model.textureWidth !== tex.frameWidth || model.textureHeight !== tex.frameHeight)) {
+   265→   265→        diagnostics.push({ level: 'info', code: 'geometry.texture_size', message: `${model.identifier} declares ${model.textureWidth}x${model.textureHeight} but its texture frame is ${tex.frameWidth}x${tex.frameHeight}; UVs are read in texture pixels` });
+   266→   266→      }
+   267→   267→      model.textureId = tex.id; model.textureWidth = tex.frameWidth; model.textureHeight = tex.frameHeight;
+   268→   268→      for (const b of model.bones) for (const c of b.cubes) for (const f of Object.values(c.faces)) if (f && !f.texture) f.texture = tex.id;
+   269→   269→    } else {
+   270→   270→      diagnostics.push({ level: 'warning', code: 'geometry.no_texture', message: `${model.identifier} has no texture` });
+   271→   271→      model.textureWidth ||= 64; model.textureHeight ||= 64;
+   272→   272→    }
+   273→   273→    models.push(model);
+   274→   274→  };
+   275→   275→  const fallbackTex = () => textures.find((t) => t.role === 'geometry');
+   276→   276→  for (const g of metadata.geometrySources) {
+   277→   277→    const m = parsed.get(g.geometry);
+   278→   278→    if (!m) { diagnostics.push({ level: 'error', code: 'geometry.missing', message: `Geometry ${g.geometry} is listed in metadata but not found in the package` }); continue; }
+   279→   279→    if (models.includes(m)) continue;
+   280→   280→    const e = g.texture ? findEntry(g.texture) : undefined;
+   281→   281→    bind(m, (e && texByFile.get(e.path)) || fallbackTex(), g.bodySize, g.armSize);
+   282→   282→  }
+   283→   283→  for (const [id, m] of parsed) {
+   284→   284→    if (models.includes(m)) continue;
+   285→   285→    if (metadata.geometrySources.length) diagnostics.push({ level: 'info', code: 'geometry.unlisted', message: `Geometry ${id} is in the package but not listed in metadata; kept as an extra variant` });
+   286→   286→    bind(m, fallbackTex());
+   287→   287→  }
+   288→   288→
+   289→   289→  // ---- animations ----
+   290→   290→  const animations = byKind('animation').flatMap((e) => { const j = json(e); return j === undefined ? [] : parseBedrockAnimations(j, diagnostics, e.path); });
+   291→   291→  for (const a of metadata.animationSources) {
+   292→   292→    if (a.name && !animations.some((x) => x.name === a.name)) diagnostics.push({ level: 'error', code: 'animation.missing', message: `Animation ${a.name} is listed in metadata but not found in the package` });
+   293→   293→  }
+   294→   294→
+   295→   295→  // ---- variants ----
+   296→   296→  const pick = (arm: ArmSize | undefined) => {
+   297→   297→    const order: Array<BodySize | undefined> = ['medium', undefined, 'tall', 'small', 'smaller'];
+   298→   298→    for (const bs of order) {
+   299→   299→      const m = models.find((x) => x.bodySize === bs && (arm === 'slim' ? x.armSize === 'slim' : x.armSize !== 'slim'));
+   300→   300→      if (m) return m;
+   301→   301→    }
+   302→   302→    return undefined;
+   303→   303→  };
+   304→   304→  const primary = pick('wide') ?? models[0];
+   305→   305→  const slim = pick('slim');
+   306→   306→  if (primary && models.length > 1 && primary.bodySize !== 'medium') {
+   307→   307→    diagnostics.push({ level: 'warning', code: 'variant.no_medium', message: `No "medium" body-size variant; using ${primary.identifier} for the Java player` });
+   308→   308→  }
+   309→   309→
+   310→   310→  // ---- reconstruction from texture layers ----
+   311→   311→  const faceTex = textures.filter((t) => t.role === 'face_layer');
+   312→   312→  const bodyTex = textures.filter((t) => t.role === 'body_layer');
+   313→   313→  for (const t of faceTex) {
+   314→   314→    const bone = faceLayerBone(t, images.get(t.id)!);
+   315→   315→    if (!bone) {
+   316→   316→      diagnostics.push({ level: 'warning', code: 'texture.body_layer_unmapped', message: `${t.sourceFile} is a face layer with an unexpected ${t.frameWidth}x${t.frameHeight} frame; it could not be mapped onto the head` });
+   317→   317→      continue;
+   318→   318→    }
+   319→   319→    if (models.length) {
+   320→   320→      const targets = models.filter((m) => m.bodySize === undefined || m.bodySize === 'medium');
+   321→   321→      for (const m of targets.length ? targets : [primary!]) m.bones.push(structuredClone(bone));
+   322→   322→      diagnostics.push({ level: 'info', code: 'geometry.face_layer_added', message: `${t.sourceFile} paints the head in Bedrock; it was rebuilt as a head shell (reconstructed) on the medium variant(s)` });
+   323→   323→    } else {
+   324→   324→      let m = models.find((x) => x.provenance === 'reconstructed');
+   325→   325→      if (!m) {
+   326→   326→        m = { identifier: `geometry.reconstructed.${slugify(pieceName)}`, bodySize: 'medium', textureWidth: t.frameWidth, textureHeight: t.frameHeight, bones: [], textureId: t.id, provenance: 'reconstructed' };
+   327→   327→        models.push(m);
+   328→   328→      }
+   329→   329→      m.bones.push(bone);
+   330→   330→      diagnostics.push({ level: 'warning', code: 'geometry.reconstructed', message: `No source geometry: a head shell was reconstructed from ${t.sourceFile}. It approximates the painted skin layer and is not original geometry` });
+   331→   331→    }
+   332→   332→  }
+   333→   333→  for (const t of bodyTex) {
+   334→   334→    // Body layers are rebuilt as wearables only for piece types that hang off limbs; head/back pieces keep
+   335→   335→    // their skin layer untouched (their geometry already carries the piece, and the painting follows the skin).
+   336→   336→    const allowed = BODY_LIMB_ZONES[metadata.pieceType];
+   337→   337→    if (!allowed) {
+   338→   338→      diagnostics.push({
+   339→   339→        level: 'info', code: 'texture.body_layer_kept',
+   340→   340→        message: `${t.sourceFile} paints the player's body in Bedrock; the ${metadata.pieceType} piece carries its look in geometry/textures, so the skin layer ships with the source only`,
+   341→   341→      });
+   342→   342→      continue;
+   343→   343→    }
+   344→   344→    // The tile art decides which limbs actually exist (Mojang labels trousers persona_dress, suit
+   345→   345→    // jackets paint leg tails, ...) — so every limb zone is offered and empty ones build nothing.
+   346→   346→    const zones: Array<'body' | 'arms' | 'legs'> = ['body', 'arms', 'legs'];
+   347→   347→    const covered = new Set(models.flatMap((m) => m.bones.filter((b) => b.cubes.length && b.skeletonParent).map((b) => b.skeletonParent!)));
+   348→   348→    const bones = bodyLayerBones(t, images.get(t.id)!, zones, covered);
+   349→   349→    if (!bones.length) {
+   350→   350→      if (!covered.size) diagnostics.push({
+   351→   351→        level: 'warning', code: 'texture.body_layer_unmapped',
+   352→   352→        message: `${t.sourceFile} is a skin layer with an unexpected ${t.frameWidth}x${t.frameHeight} frame; it could not be mapped onto the body`,
+   353→   353→      });
+   354→   354→      continue;
+   355→   355→    }
+   356→   356→    if (models.length) {
+   357→   357→      const targets = models.filter((m) => m.bodySize === undefined || m.bodySize === 'medium');
+   358→   358→      for (const m of targets.length ? targets : [primary!]) m.bones.push(...structuredClone(bones));
+   359→   359→      diagnostics.push({ level: 'info', code: 'geometry.body_layer_added', message: `${t.sourceFile} paints the player's body in Bedrock; the painted ${bones.map((b) => b.name.replace('Armor', '')).join(' + ')} zones were rebuilt as body shells (reconstructed) so the piece previews and exports as a wearable` });
+   360→   360→    } else {
+   361→   361→      let m = models.find((x) => x.provenance === 'reconstructed');
+   362→   362→      if (!m) {
+   363→   363→        m = { identifier: `geometry.reconstructed.${slugify(pieceName)}`, bodySize: 'medium', textureWidth: t.frameWidth, textureHeight: t.frameHeight, bones: [], textureId: t.id, provenance: 'reconstructed' };
+   364→   364→        models.push(m);
+   365→   365→      }
+   366→   366→      m.bones.push(...bones);
+   367→   367→      diagnostics.push({ level: 'warning', code: 'geometry.reconstructed', message: `No source geometry: body shells were reconstructed from ${t.sourceFile}. They reproduce the painted skin layer and are not original geometry` });
+   368→   368→    }
+   369→   369→  }
+   370→   370→
+   371→   371→  const content: PersonaCosmetic['content'] = parsed.size ? 'geometry' : textures.length ? 'texture_only' : animations.length ? 'animation_only' : 'empty';
+   372→   372→  if (content === 'empty') diagnostics.push({ level: 'error', code: 'package.empty', message: 'The package has no geometry, textures or animations' });
+   373→   373→
+   374→   374→  const first = models.find((m) => m.provenance === 'reconstructed' && !primary) ?? primary ?? models[0];
+   375→   375→  const classification = classify(metadata, first, animations.length > 0, textures.map((t) => t.role));
+   376→   376→  return {
+   377→   377→    id: slugify(displayName), sourceZip, sourceSha256, metadata, files, content, textures, models, animations,
+   378→   378→    primaryModelId: first?.identifier, slimModelId: slim && slim !== first ? slim.identifier : undefined,
+   379→   379→    classification, attachment: autoAttachment(classification.category, first), diagnostics,
+   380→   380→  };
+   381→   381→}
+   382→   382→
+   383→   383→export async function inspectPersonaZip(bytes: Uint8Array, sourceZip: string): Promise<PersonaCosmetic> {
+   384→   384→  const entries = await readZip(bytes);
+   385→   385→  return inspectPersonaEntries(entries, sourceZip, createHash('sha256').update(bytes).digest('hex'));
+   386→   386→}
+   387→   387→
+   388→   388→const looksLikePersona = (entries: ZipEntry[]) => entries.some((e) => !e.path.includes('/') && (e.path.toLowerCase().endsWith('.meta.json') || e.path === 'manifest.json' || /\.(geometry|geo|animation)\.json$/i.test(e.path)));
+   389→   389→
+   390→   390→/**
+   391→   391→ * Accepts either one persona ZIP or a bundle of persona ZIPs (possibly in folders). Every inner persona ZIP
+   392→   392→ * becomes exactly one cosmetic; ids are made unique within the upload and against `existingIds`.
+   393→   393→ */
+   394→   394→export async function inspectUpload(bytes: Uint8Array, fileName: string, existingIds: Iterable<string> = []): Promise<InspectResult> {
+   395→   395→  const result: InspectResult = { cosmetics: [], sources: new Map(), errors: [] };
+   396→   396→  const taken = new Set(existingIds);
+   397→   397→  const add = (c: PersonaCosmetic, src: Uint8Array) => {
+   398→   398→    let id = c.id;
+   399→   399→    for (let n = 2; taken.has(id); n++) id = `${c.id}_${n}`;
+   400→   400→    taken.add(id); c.id = id;
+   401→   401→    result.cosmetics.push(c);
+   402→   402→    result.sources.set(id, src);
+   403→   403→  };
+   404→   404→  if (!isZip(bytes)) { result.errors.push({ file: fileName, error: 'Not a ZIP archive' }); return result; }
+   405→   405→  let entries: ZipEntry[];
+   406→   406→  try { entries = await readZip(bytes); } catch (e) { result.errors.push({ file: fileName, error: (e as Error).message }); return result; }
+   407→   407→  if (looksLikePersona(entries)) {
+   408→   408→    add(inspectPersonaEntries(entries, base(fileName), createHash('sha256').update(bytes).digest('hex')), bytes);
+   409→   409→    return result;
+   410→   410→  }
+   411→   411→  const inner = entries.filter((e) => e.path.toLowerCase().endsWith('.zip') && !base(e.path).startsWith('._') && !e.path.startsWith('__MACOSX/'));
+   412→   412→  if (!inner.length) {
+   413→   413→    // A single persona stored inside one top-level folder.
+   414→   414→    const tops = new Set(entries.map((e) => e.path.split('/')[0]));
+   415→   415→    if (tops.size === 1 && entries.every((e) => e.path.includes('/'))) {
+   416→   416→      const prefix = [...tops][0] + '/';
+   417→   417→      const stripped = entries.map((e) => ({ path: e.path.slice(prefix.length), data: e.data }));
+   418→   418→      if (looksLikePersona(stripped)) { add(inspectPersonaEntries(stripped, base(fileName), createHash('sha256').update(bytes).digest('hex')), bytes); return result; }
+   419→   419→    }
+   420→   420→    // A Java resource pack / ItemsAdder pack: each element-bearing model becomes one cosmetic.
+   421→   421→    if (looksLikeJavaPack(entries)) {
+   422→   422→      const sha = createHash('sha256').update(bytes).digest('hex');
+   423→   423→      let parsed = 0;
+   424→   424→      for (const c of inspectJavaPackEntries(entries, base(fileName), sha)) {
+   425→   425→        parsed++;
+   426→   426→        add(c, bytes);
+   427→   427→      }
+   428→   428→      if (!parsed) result.errors.push({ file: fileName, error: 'The Java pack has models and textures, but none of them could be converted (no element-bearing model with pack textures)' });
+   429→   429→      return result;
+   430→   430→    }
+   431→   431→    result.errors.push({ file: fileName, error: 'No persona package found: expected *.meta.json / geometry / animation files, a bundle of persona ZIPs, or a Java resource pack (models + textures)' });
+   432→   432→    return result;
+   433→   433→  }
+   434→   434→  for (const e of inner.sort((a, b) => a.path.localeCompare(b.path))) {
+   435→   435→    try {
+   436→   436→      if (!isZip(e.data)) throw new Error('Not a ZIP archive');
+   437→   437→      const sub = await readZip(e.data);
+   438→   438→      add(inspectPersonaEntries(sub, base(e.path), createHash('sha256').update(e.data).digest('hex')), e.data);
+   439→   439→    } catch (err) {
+   440→   440→      result.errors.push({ file: e.path, error: (err as Error).message });
+   441→   441→    }
+   442→   442→  }
+   443→   443→  return result;
+   444→   444→}
+   445→   445→

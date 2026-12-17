@@ -1,0 +1,16 @@
+# PersonaForge repo hygiene
+node_modules/
+.next/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+skills/
+apps/server/data/
+persona-studio/apps/server/data/
+mc-test/server/libraries/
+mc-test/server/cache/
+mc-test/server/versions/
+mc-test/server/paper-1.21.11.jar
+# packaged copies of this same content (avoid double-storing 840MB of zips)
+download/handover-split/

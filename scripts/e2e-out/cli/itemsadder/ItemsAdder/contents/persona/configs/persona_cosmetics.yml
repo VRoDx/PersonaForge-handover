@@ -1,0 +1,19 @@
+info:
+  namespace: persona
+items:
+  static_cap:
+    name: Static Cap
+    material: PAPER
+    graphics:
+      icon: item/persona/static_cap/_icon
+      model: item/persona/static_cap
+    behaviours:
+      hat: true
+  test_hat:
+    name: Test Hat
+    material: PAPER
+    graphics:
+      icon: item/persona/test_hat/hat
+      model: item/persona/test_hat
+    behaviours:
+      hat: true

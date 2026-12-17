@@ -1,0 +1,80 @@
+{
+  "generator": "Persona Studio",
+  "target": {
+    "plugin": "hmccosmetics",
+    "pluginVersion": "2.9.3",
+    "mcVersion": "1.21.11",
+    "namespace": "persona",
+    "rotationMode": "multi_axis"
+  },
+  "cosmetics": [
+    {
+      "id": "static_cap",
+      "name": "Static Cap",
+      "sourceZip": "Static Cap (persona).zip",
+      "category": "head",
+      "wearMode": "head_slot",
+      "status": "wearable",
+      "dependencies": [],
+      "files": [
+        "resourcepack/assets/persona/models/item/persona/static_cap.json",
+        "resourcepack/assets/persona/textures/item/persona/static_cap/cap.png",
+        "resourcepack/assets/persona/textures/item/persona/static_cap/_icon.png",
+        "resourcepack/assets/persona/models/item/persona/static_cap_icon.json",
+        "resourcepack/assets/persona/items/persona/static_cap.json",
+        "HMCCosmetics/cosmetics/persona.yml",
+        "HMCCosmetics/menus/persona.yml"
+      ],
+      "diagnostics": []
+    },
+    {
+      "id": "test_hat",
+      "name": "Test Hat",
+      "sourceZip": "Test Hat (persona).zip",
+      "category": "head",
+      "wearMode": "head_slot",
+      "status": "wearable",
+      "dependencies": [],
+      "files": [
+        "resourcepack/assets/persona/models/item/persona/test_hat.json",
+        "resourcepack/assets/persona/textures/item/persona/test_hat/hat.png",
+        "resourcepack/assets/persona/textures/item/persona/test_hat/hat.png.mcmeta",
+        "resourcepack/assets/persona/models/item/persona/test_hat_icon.json",
+        "resourcepack/assets/persona/items/persona/test_hat.json",
+        "HMCCosmetics/cosmetics/persona.yml",
+        "HMCCosmetics/menus/persona.yml"
+      ],
+      "diagnostics": []
+    },
+    {
+      "id": "wave",
+      "name": "Wave",
+      "sourceZip": "Wave (persona).zip",
+      "category": "emote",
+      "wearMode": "emote",
+      "status": "unsupported",
+      "dependencies": [],
+      "files": [],
+      "diagnostics": [
+        {
+          "level": "warning",
+          "code": "hmcc.emote_deprecated",
+          "message": "HMCCosmetics removed its emote cosmetics (they stopped working after 1.20.2); export emotes with ItemsAdder"
+        }
+      ]
+    }
+  ],
+  "diagnostics": [],
+  "validation": {
+    "ok": true,
+    "checks": 157,
+    "summary": "157 structural checks, 0 error(s), 1 warning(s). Structural validation does not replace in-game testing.",
+    "issues": [
+      {
+        "level": "warning",
+        "cosmetic": "wave",
+        "message": "Not exported for this plugin: hmcc.emote_deprecated"
+      }
+    ]
+  }
+}

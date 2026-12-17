@@ -1,0 +1,58 @@
+persona_static_cap:
+  itemname: <white>Static Cap
+  material: PAPER
+  unstackable: true
+  pack:
+    model: persona/static_cap
+    gui_model: persona/static_cap_icon
+  components:
+    max_stack_size: 1
+    equippable:
+      slot: HEAD
+persona_wing:
+  itemname: <white>wing
+  material: PAPER
+  unstackable: true
+  pack:
+    model: persona/wing
+    gui_model: persona/wing_icon
+  components:
+    max_stack_size: 1
+    equippable:
+      slot: HEAD
+persona_pants:
+  itemname: <white>pants
+  material: PAPER
+  unstackable: true
+  pack:
+    model: persona/pants
+    gui_model: persona/pants_icon
+  components:
+    max_stack_size: 1
+    equippable:
+      slot: LEGS
+      model: oraxen:pants
+persona_shirt:
+  itemname: <white>shirt
+  material: PAPER
+  unstackable: true
+  pack:
+    model: persona/shirt
+    gui_model: persona/shirt_icon
+  components:
+    max_stack_size: 1
+    equippable:
+      slot: CHEST
+      model: oraxen:shirt
+persona_shirt_legs:
+  itemname: <white>shirt — Legs
+  material: PAPER
+  unstackable: true
+  pack:
+    model: persona/shirt_legs
+    gui_model: persona/shirt_legs_icon
+  components:
+    max_stack_size: 1
+    equippable:
+      slot: LEGS
+      model: oraxen:shirt_legs

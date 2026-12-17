@@ -1,0 +1,20 @@
+persona_static_cap:
+  itemname: <white>Static Cap
+  material: PAPER
+  Pack:
+    model: persona:item/persona/static_cap
+  Components:
+    max_stack_size: 1
+    item_model: persona:static_cap
+    equippable:
+      slot: HEAD
+persona_test_hat:
+  itemname: <white>Test Hat
+  material: PAPER
+  Pack:
+    model: persona:item/persona/test_hat
+  Components:
+    max_stack_size: 1
+    item_model: persona:test_hat
+    equippable:
+      slot: HEAD

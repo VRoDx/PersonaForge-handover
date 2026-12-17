@@ -1,0 +1,8 @@
+persona_wings:
+  itemname: <white>Wings
+  material: PAPER
+  Pack:
+    model: persona:item/persona/wings
+  Components:
+    max_stack_size: 1
+    item_model: persona:wings

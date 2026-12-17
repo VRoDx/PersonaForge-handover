@@ -1,0 +1,39 @@
+{
+  "generator": "Persona Studio",
+  "target": {
+    "plugin": "hmccosmetics",
+    "pluginVersion": "2.9.3",
+    "mcVersion": "1.21.11",
+    "namespace": "persona",
+    "rotationMode": "multi_axis"
+  },
+  "cosmetics": [
+    {
+      "id": "wings",
+      "name": "Wings",
+      "sourceZip": "Wings (persona).zip",
+      "category": "back",
+      "wearMode": "back_armor_stand",
+      "status": "wearable",
+      "dependencies": [],
+      "files": [
+        "resourcepack/assets/persona/models/item/persona/wings.json",
+        "resourcepack/assets/persona/textures/item/persona/wings/wings.png",
+        "resourcepack/assets/persona/textures/item/persona/wings/wings.png.mcmeta",
+        "resourcepack/assets/persona/textures/item/persona/wings/_icon.png",
+        "resourcepack/assets/persona/models/item/persona/wings_icon.json",
+        "resourcepack/assets/persona/items/persona/wings.json",
+        "HMCCosmetics/cosmetics/persona.yml",
+        "HMCCosmetics/menus/persona.yml"
+      ],
+      "diagnostics": []
+    }
+  ],
+  "diagnostics": [],
+  "validation": {
+    "ok": true,
+    "checks": 85,
+    "summary": "85 structural checks, 0 error(s), 0 warning(s). Structural validation does not replace in-game testing.",
+    "issues": []
+  }
+}

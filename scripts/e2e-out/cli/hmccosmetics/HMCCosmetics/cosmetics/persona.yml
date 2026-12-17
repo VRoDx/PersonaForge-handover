@@ -1,0 +1,16 @@
+persona_static_cap:
+  slot: HELMET
+  permission: hmccosmetics.cosmetic.persona_static_cap
+  item:
+    material: PAPER
+    model-id: persona:persona/static_cap
+    name: <!i><white>Static Cap
+    amount: 1
+persona_test_hat:
+  slot: HELMET
+  permission: hmccosmetics.cosmetic.persona_test_hat
+  item:
+    material: PAPER
+    model-id: persona:persona/test_hat
+    name: <!i><white>Test Hat
+    amount: 1

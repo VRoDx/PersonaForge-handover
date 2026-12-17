@@ -1,0 +1,47 @@
+{
+  "generator": "Persona Studio",
+  "target": {
+    "plugin": "itemsadder",
+    "pluginVersion": "4.0.18",
+    "mcVersion": "1.21.4",
+    "namespace": "persona",
+    "rotationMode": "legacy_22_5"
+  },
+  "cosmetics": [
+    {
+      "id": "wing",
+      "name": "wing",
+      "sourceZip": "wing.zip",
+      "category": "back",
+      "wearMode": "head_slot",
+      "status": "wearable",
+      "dependencies": [],
+      "files": [
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/wing.json",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/wing/wings.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/wing/wings.png.mcmeta",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/wing_icon.json",
+        "ItemsAdder/contents/persona/configs/persona_cosmetics.yml"
+      ],
+      "diagnostics": [
+        {
+          "level": "warning",
+          "code": "java.rotation_approximated",
+          "message": "1 cube rotation(s) cannot be expressed exactly for Minecraft 1.21.4 (single axis, 22.5° steps); nearest allowed rotation used, worst error 0.614 px"
+        },
+        {
+          "level": "info",
+          "code": "java.version_hint",
+          "message": "Target 1.21.6+ for free single-axis angles or 1.21.11+ for exact multi-axis rotations"
+        }
+      ]
+    }
+  ],
+  "diagnostics": [],
+  "validation": {
+    "ok": true,
+    "checks": 70,
+    "summary": "70 structural checks, 0 error(s), 0 warning(s). Structural validation does not replace in-game testing.",
+    "issues": []
+  }
+}

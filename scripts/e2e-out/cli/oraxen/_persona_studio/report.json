@@ -1,0 +1,76 @@
+{
+  "generator": "Persona Studio",
+  "target": {
+    "plugin": "oraxen",
+    "pluginVersion": "1.220.1",
+    "mcVersion": "1.21.11",
+    "namespace": "persona",
+    "rotationMode": "multi_axis"
+  },
+  "cosmetics": [
+    {
+      "id": "static_cap",
+      "name": "Static Cap",
+      "sourceZip": "Static Cap (persona).zip",
+      "category": "head",
+      "wearMode": "head_slot",
+      "status": "wearable",
+      "dependencies": [],
+      "files": [
+        "Oraxen/pack/models/persona/static_cap.json",
+        "Oraxen/pack/textures/persona/static_cap/cap.png",
+        "Oraxen/pack/textures/persona/static_cap/_icon.png",
+        "Oraxen/pack/models/persona/static_cap_icon.json",
+        "Oraxen/items/persona_cosmetics.yml"
+      ],
+      "diagnostics": []
+    },
+    {
+      "id": "test_hat",
+      "name": "Test Hat",
+      "sourceZip": "Test Hat (persona).zip",
+      "category": "head",
+      "wearMode": "head_slot",
+      "status": "wearable",
+      "dependencies": [],
+      "files": [
+        "Oraxen/pack/models/persona/test_hat.json",
+        "Oraxen/pack/textures/persona/test_hat/hat.png",
+        "Oraxen/pack/textures/persona/test_hat/hat.png.mcmeta",
+        "Oraxen/pack/models/persona/test_hat_icon.json",
+        "Oraxen/items/persona_cosmetics.yml"
+      ],
+      "diagnostics": []
+    },
+    {
+      "id": "wave",
+      "name": "Wave",
+      "sourceZip": "Wave (persona).zip",
+      "category": "emote",
+      "wearMode": "emote",
+      "status": "unsupported",
+      "dependencies": [],
+      "files": [],
+      "diagnostics": [
+        {
+          "level": "warning",
+          "code": "oraxen.no_emotes",
+          "message": "Oraxen has no player animation system; export emotes with ItemsAdder"
+        }
+      ]
+    }
+  ],
+  "diagnostics": [],
+  "validation": {
+    "ok": true,
+    "checks": 139,
+    "summary": "139 structural checks, 0 error(s), 1 warning(s). Structural validation does not replace in-game testing.",
+    "issues": [
+      {
+        "level": "warning",
+        "cosmetic": "wave",
+        "message": "Not exported for this plugin: oraxen.no_emotes"
+      }
+    ]
+  }
+}

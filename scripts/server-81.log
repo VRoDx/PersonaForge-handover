@@ -1,0 +1,32 @@
+
+> start
+> npm run start -w @persona-studio/server
+
+
+> @persona-studio/server@0.2.0 start
+> tsx src/index.ts
+
+node:net:2368
+      const error = new UVExceptionWithHostPort(rval, 'listen', address, port);
+                    ^
+
+Error: listen EACCES: permission denied 0.0.0.0:81
+    at Server.setupListenHandle [as _listen2] (node:net:2368:21)
+    at listenInCluster (node:net:2499:12)
+    at node:net:2728:7
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21) {
+  code: 'EACCES',
+  errno: -13,
+  syscall: 'listen',
+  address: '0.0.0.0',
+  port: 81
+}
+
+Node.js v24.22.2
+npm error Lifecycle script `start` failed with error:
+npm error code 1
+npm error path /home/z/my-project/persona-studio/apps/server
+npm error workspace @persona-studio/server@0.2.0
+npm error location /home/z/my-project/persona-studio/apps/server
+npm error command failed
+npm error command sh -c tsx src/index.ts

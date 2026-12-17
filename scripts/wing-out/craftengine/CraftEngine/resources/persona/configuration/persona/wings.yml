@@ -1,0 +1,17 @@
+items:
+  persona:wings:
+    material: paper
+    model:
+      type: minecraft:select
+      property: minecraft:display_context
+      cases:
+        - when:
+            - gui
+          model:
+            type: minecraft:model
+            path: persona:item/persona/wings_icon
+      fallback:
+        type: minecraft:model
+        path: persona:item/persona/wings
+    data:
+      item-name: <!i><white>Wings

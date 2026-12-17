@@ -1,0 +1,7 @@
+persona_wings:
+  slot: BACKPACK
+  permission: hmccosmetics.cosmetic.persona_wings
+  item:
+    material: nexo:persona_wings
+    name: <!i><white>Wings
+    amount: 1

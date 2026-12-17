@@ -1,0 +1,18 @@
+persona_wings:
+  itemname: <white>Wings
+  material: PAPER
+  unstackable: true
+  pack:
+    model: persona/wings
+    gui_model: persona/wings_icon
+  components:
+    max_stack_size: 1
+    equippable:
+      slot: CHEST
+  mechanics:
+    backpack_cosmetic:
+      slot: CHEST
+      small: false
+      view_distance: 48
+      hide_while_swimming: true
+      hide_while_gliding: true

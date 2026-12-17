@@ -1,0 +1,186 @@
+{
+  "generator": "Persona Studio",
+  "target": {
+    "plugin": "hmccosmetics",
+    "pluginVersion": "2.9.3",
+    "mcVersion": "1.21.11",
+    "namespace": "persona",
+    "rotationMode": "multi_axis"
+  },
+  "cosmetics": [
+    {
+      "id": "static_cap",
+      "name": "Static Cap",
+      "sourceZip": "Static Cap (persona).zip",
+      "category": "head",
+      "wearMode": "head_slot",
+      "status": "wearable",
+      "dependencies": [],
+      "files": [
+        "resourcepack/assets/persona/models/item/persona/static_cap.json",
+        "resourcepack/assets/persona/textures/item/persona/static_cap/cap.png",
+        "resourcepack/assets/persona/textures/item/persona/static_cap/_icon.png",
+        "resourcepack/assets/persona/models/item/persona/static_cap_icon.json",
+        "resourcepack/assets/persona/items/persona/static_cap.json",
+        "HMCCosmetics/cosmetics/persona.yml",
+        "HMCCosmetics/menus/persona.yml"
+      ],
+      "diagnostics": []
+    },
+    {
+      "id": "wave",
+      "name": "Wave",
+      "sourceZip": "Wave (persona).zip",
+      "category": "emote",
+      "wearMode": "emote",
+      "status": "unsupported",
+      "dependencies": [],
+      "files": [],
+      "diagnostics": [
+        {
+          "level": "warning",
+          "code": "hmcc.emote_deprecated",
+          "message": "HMCCosmetics removed its emote cosmetics (they stopped working after 1.20.2); export emotes with ItemsAdder"
+        }
+      ]
+    },
+    {
+      "id": "wing",
+      "name": "wing",
+      "sourceZip": "wing.zip",
+      "category": "back",
+      "wearMode": "head_slot",
+      "status": "wearable",
+      "dependencies": [],
+      "files": [
+        "resourcepack/assets/persona/models/item/persona/wing.json",
+        "resourcepack/assets/persona/textures/item/persona/wing/wings.png",
+        "resourcepack/assets/persona/textures/item/persona/wing/wings.png.mcmeta",
+        "resourcepack/assets/persona/models/item/persona/wing_icon.json",
+        "resourcepack/assets/persona/items/persona/wing.json",
+        "HMCCosmetics/cosmetics/persona.yml",
+        "HMCCosmetics/menus/persona.yml"
+      ],
+      "diagnostics": []
+    },
+    {
+      "id": "pants",
+      "name": "pants",
+      "sourceZip": "pants.zip",
+      "category": "legs",
+      "wearMode": "limb_slot",
+      "status": "unsupported",
+      "dependencies": [],
+      "files": [],
+      "diagnostics": [
+        {
+          "level": "info",
+          "code": "wear.limb_slot",
+          "message": "Worn on the legs (trousers) through a 1.21.4+ equipment layer baked from the source geometry."
+        },
+        {
+          "level": "warning",
+          "code": "equipment.bake",
+          "message": "The source texture animates 2 frames; Java armour layers cannot animate, so the worn layer shows frame 0. The 3D display model and the site preview keep the full animation."
+        },
+        {
+          "level": "info",
+          "code": "equipment.animation_limit",
+          "message": "The source texture animates 2 frames. The legs armour layer Minecraft draws while worn cannot animate (vanilla limit), so it shows frame 0; the animated texture ships with the item model, so the icon and the item in hand keep the full animation."
+        },
+        {
+          "level": "warning",
+          "code": "hmcc.slot_unsupported",
+          "message": "Shirts, trousers and boots cannot be custom-armour on HMCCosmetics: its item builder (HibiscusCommons ItemSerializer) has no equippable component support, so the worn layer would be invisible. Export them with ItemsAdder, Oraxen, Nexo or CraftEngine."
+        }
+      ]
+    },
+    {
+      "id": "shirt",
+      "name": "shirt",
+      "sourceZip": "shirt.zip",
+      "category": "body",
+      "wearMode": "limb_slot",
+      "status": "unsupported",
+      "dependencies": [],
+      "files": [],
+      "diagnostics": [
+        {
+          "level": "info",
+          "code": "wear.split",
+          "message": "Torso + arms part of shirt; worn together with its sibling items."
+        },
+        {
+          "level": "warning",
+          "code": "equipment.bake",
+          "message": "The source texture animates 2 frames; Java armour layers cannot animate, so the worn layer shows frame 0. The 3D display model and the site preview keep the full animation."
+        },
+        {
+          "level": "info",
+          "code": "wear.split_summary",
+          "message": "Multi-zone piece exported as 2 wearable items: shirt, shirt_legs. Wear them together for the complete outfit."
+        },
+        {
+          "level": "warning",
+          "code": "hmcc.slot_unsupported",
+          "message": "Shirts, trousers and boots cannot be custom-armour on HMCCosmetics: its item builder (HibiscusCommons ItemSerializer) has no equippable component support, so the worn layer would be invisible. Export them with ItemsAdder, Oraxen, Nexo or CraftEngine."
+        }
+      ]
+    },
+    {
+      "id": "shirt_legs",
+      "name": "shirt — Legs",
+      "sourceZip": "shirt.zip",
+      "category": "legs",
+      "wearMode": "limb_slot",
+      "status": "unsupported",
+      "dependencies": [],
+      "files": [],
+      "diagnostics": [
+        {
+          "level": "info",
+          "code": "wear.split",
+          "message": "Legs part of shirt; worn together with its sibling items."
+        },
+        {
+          "level": "warning",
+          "code": "equipment.bake",
+          "message": "The source texture animates 2 frames; Java armour layers cannot animate, so the worn layer shows frame 0. The 3D display model and the site preview keep the full animation."
+        },
+        {
+          "level": "warning",
+          "code": "hmcc.slot_unsupported",
+          "message": "Shirts, trousers and boots cannot be custom-armour on HMCCosmetics: its item builder (HibiscusCommons ItemSerializer) has no equippable component support, so the worn layer would be invisible. Export them with ItemsAdder, Oraxen, Nexo or CraftEngine."
+        }
+      ]
+    }
+  ],
+  "diagnostics": [],
+  "validation": {
+    "ok": true,
+    "checks": 190,
+    "summary": "190 structural checks, 0 error(s), 4 warning(s). Structural validation does not replace in-game testing.",
+    "issues": [
+      {
+        "level": "warning",
+        "cosmetic": "wave",
+        "message": "Not exported for this plugin: hmcc.emote_deprecated"
+      },
+      {
+        "level": "warning",
+        "cosmetic": "pants",
+        "message": "Not exported for this plugin: equipment.bake, hmcc.slot_unsupported"
+      },
+      {
+        "level": "warning",
+        "cosmetic": "shirt",
+        "message": "Not exported for this plugin: equipment.bake, hmcc.slot_unsupported"
+      },
+      {
+        "level": "warning",
+        "cosmetic": "shirt_legs",
+        "message": "Not exported for this plugin: equipment.bake, hmcc.slot_unsupported"
+      }
+    ]
+  }
+}

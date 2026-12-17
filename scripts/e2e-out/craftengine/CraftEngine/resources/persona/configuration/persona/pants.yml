@@ -1,0 +1,24 @@
+equipments:
+  persona:pants:
+    type: component
+    humanoid_leggings: persona:entity/equipment/humanoid_leggings/pants
+items:
+  persona:pants:
+    material: paper
+    model:
+      type: minecraft:select
+      property: minecraft:display_context
+      cases:
+        - when:
+            - gui
+          model:
+            type: minecraft:model
+            path: persona:item/persona/pants_icon
+      fallback:
+        type: minecraft:model
+        path: persona:item/persona/pants
+    data:
+      item-name: <!i><white>pants
+      equippable:
+        slot: legs
+        asset_id: persona:pants

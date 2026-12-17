@@ -1,0 +1,67 @@
+{
+  "generator": "Persona Studio",
+  "target": {
+    "plugin": "itemsadder",
+    "pluginVersion": "4.0.18",
+    "mcVersion": "1.21.11",
+    "namespace": "persona",
+    "rotationMode": "multi_axis"
+  },
+  "cosmetics": [
+    {
+      "id": "static_cap",
+      "name": "Static Cap",
+      "sourceZip": "Static Cap (persona).zip",
+      "category": "head",
+      "wearMode": "head_slot",
+      "status": "wearable",
+      "dependencies": [],
+      "files": [
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/static_cap.json",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/static_cap/cap.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/static_cap/_icon.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/static_cap_icon.json",
+        "ItemsAdder/contents/persona/configs/persona_cosmetics.yml"
+      ],
+      "diagnostics": []
+    },
+    {
+      "id": "test_hat",
+      "name": "Test Hat",
+      "sourceZip": "Test Hat (persona).zip",
+      "category": "head",
+      "wearMode": "head_slot",
+      "status": "wearable",
+      "dependencies": [],
+      "files": [
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/test_hat.json",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/test_hat/hat.png",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/textures/item/persona/test_hat/hat.png.mcmeta",
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/item/persona/test_hat_icon.json",
+        "ItemsAdder/contents/persona/configs/persona_cosmetics.yml"
+      ],
+      "diagnostics": []
+    },
+    {
+      "id": "wave",
+      "name": "Wave",
+      "sourceZip": "Wave (persona).zip",
+      "category": "emote",
+      "wearMode": "emote",
+      "status": "emote",
+      "dependencies": [],
+      "files": [
+        "ItemsAdder/contents/persona/resourcepack/assets/persona/models/entity/persona_emotes/.player_animations",
+        "ItemsAdder/contents/persona/configs/persona_emotes.yml"
+      ],
+      "diagnostics": []
+    }
+  ],
+  "diagnostics": [],
+  "validation": {
+    "ok": true,
+    "checks": 150,
+    "summary": "150 structural checks, 0 error(s), 0 warning(s). Structural validation does not replace in-game testing.",
+    "issues": []
+  }
+}

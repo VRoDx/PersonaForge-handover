@@ -1,0 +1,19 @@
+items:
+  persona:static_cap:
+    material: paper
+    model:
+      type: minecraft:select
+      property: minecraft:display_context
+      cases:
+        - when:
+            - gui
+          model:
+            type: minecraft:model
+            path: persona:item/persona/static_cap_icon
+      fallback:
+        type: minecraft:model
+        path: persona:item/persona/static_cap
+    data:
+      item-name: <!i><white>Static Cap
+      equippable:
+        slot: head

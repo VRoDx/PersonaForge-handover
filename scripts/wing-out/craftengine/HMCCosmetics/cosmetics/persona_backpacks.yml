@@ -1,0 +1,7 @@
+persona_wings:
+  slot: BACKPACK
+  permission: hmccosmetics.cosmetic.persona_wings
+  item:
+    material: craftengine:persona:wings
+    name: <!i><white>Wings
+    amount: 1

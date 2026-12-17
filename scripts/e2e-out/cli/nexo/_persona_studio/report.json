@@ -1,0 +1,78 @@
+{
+  "generator": "Persona Studio",
+  "target": {
+    "plugin": "nexo",
+    "pluginVersion": "1.8",
+    "mcVersion": "1.21.11",
+    "namespace": "persona",
+    "rotationMode": "multi_axis"
+  },
+  "cosmetics": [
+    {
+      "id": "static_cap",
+      "name": "Static Cap",
+      "sourceZip": "Static Cap (persona).zip",
+      "category": "head",
+      "wearMode": "head_slot",
+      "status": "wearable",
+      "dependencies": [],
+      "files": [
+        "Nexo/pack/assets/persona/models/item/persona/static_cap.json",
+        "Nexo/pack/assets/persona/textures/item/persona/static_cap/cap.png",
+        "Nexo/pack/assets/persona/textures/item/persona/static_cap/_icon.png",
+        "Nexo/pack/assets/persona/models/item/persona/static_cap_icon.json",
+        "Nexo/pack/assets/persona/items/static_cap.json",
+        "Nexo/items/persona_cosmetics.yml"
+      ],
+      "diagnostics": []
+    },
+    {
+      "id": "test_hat",
+      "name": "Test Hat",
+      "sourceZip": "Test Hat (persona).zip",
+      "category": "head",
+      "wearMode": "head_slot",
+      "status": "wearable",
+      "dependencies": [],
+      "files": [
+        "Nexo/pack/assets/persona/models/item/persona/test_hat.json",
+        "Nexo/pack/assets/persona/textures/item/persona/test_hat/hat.png",
+        "Nexo/pack/assets/persona/textures/item/persona/test_hat/hat.png.mcmeta",
+        "Nexo/pack/assets/persona/models/item/persona/test_hat_icon.json",
+        "Nexo/pack/assets/persona/items/test_hat.json",
+        "Nexo/items/persona_cosmetics.yml"
+      ],
+      "diagnostics": []
+    },
+    {
+      "id": "wave",
+      "name": "Wave",
+      "sourceZip": "Wave (persona).zip",
+      "category": "emote",
+      "wearMode": "emote",
+      "status": "unsupported",
+      "dependencies": [],
+      "files": [],
+      "diagnostics": [
+        {
+          "level": "warning",
+          "code": "nexo.no_emotes",
+          "message": "Nexo has no player animation system (its \"emotes\" are chat glyphs); export emotes with ItemsAdder"
+        }
+      ]
+    }
+  ],
+  "diagnostics": [],
+  "validation": {
+    "ok": true,
+    "checks": 153,
+    "summary": "153 structural checks, 0 error(s), 1 warning(s). Structural validation does not replace in-game testing.",
+    "issues": [
+      {
+        "level": "warning",
+        "cosmetic": "wave",
+        "message": "Not exported for this plugin: nexo.no_emotes"
+      }
+    ]
+  }
+}

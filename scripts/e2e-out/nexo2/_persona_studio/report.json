@@ -1,0 +1,137 @@
+{
+  "generator": "Persona Studio",
+  "target": {
+    "plugin": "nexo",
+    "pluginVersion": "1.8",
+    "mcVersion": "1.21.11",
+    "namespace": "persona",
+    "rotationMode": "multi_axis"
+  },
+  "cosmetics": [
+    {
+      "id": "test_hat",
+      "name": "Test Hat",
+      "sourceZip": "Test Hat (persona).zip",
+      "category": "head",
+      "wearMode": "head_slot",
+      "status": "wearable",
+      "dependencies": [],
+      "files": [
+        "Nexo/pack/assets/persona/models/item/persona/test_hat.json",
+        "Nexo/pack/assets/persona/textures/item/persona/test_hat/hat.png",
+        "Nexo/pack/assets/persona/textures/item/persona/test_hat/hat.png.mcmeta",
+        "Nexo/pack/assets/persona/textures/item/persona/test_hat/_icon.png",
+        "Nexo/pack/assets/persona/models/item/persona/test_hat_icon.json",
+        "Nexo/pack/assets/persona/items/test_hat.json",
+        "Nexo/items/persona_cosmetics.yml"
+      ],
+      "diagnostics": []
+    },
+    {
+      "id": "wave",
+      "name": "Wave",
+      "sourceZip": "Wave (persona).zip",
+      "category": "emote",
+      "wearMode": "emote",
+      "status": "unsupported",
+      "dependencies": [],
+      "files": [],
+      "diagnostics": [
+        {
+          "level": "warning",
+          "code": "nexo.no_emotes",
+          "message": "Nexo has no player animation system (its \"emotes\" are chat glyphs); export emotes with ItemsAdder"
+        }
+      ]
+    },
+    {
+      "id": "wing",
+      "name": "wing",
+      "sourceZip": "wing.zip",
+      "category": "back",
+      "wearMode": "head_slot",
+      "status": "wearable",
+      "dependencies": [],
+      "files": [
+        "Nexo/pack/assets/persona/models/item/persona/wing.json",
+        "Nexo/pack/assets/persona/textures/item/persona/wing/wings.png",
+        "Nexo/pack/assets/persona/textures/item/persona/wing/wings.png.mcmeta",
+        "Nexo/pack/assets/persona/textures/item/persona/wing/_icon.png",
+        "Nexo/pack/assets/persona/models/item/persona/wing_icon.json",
+        "Nexo/pack/assets/persona/items/wing.json",
+        "Nexo/items/persona_cosmetics.yml"
+      ],
+      "diagnostics": []
+    },
+    {
+      "id": "pants",
+      "name": "pants",
+      "sourceZip": "pants.zip",
+      "category": "legs",
+      "wearMode": "limb_slot",
+      "status": "wearable",
+      "dependencies": [],
+      "files": [
+        "Nexo/pack/assets/persona/models/item/persona/pants.json",
+        "Nexo/pack/assets/persona/textures/item/persona/pants/pants.png",
+        "Nexo/pack/assets/persona/textures/item/persona/pants/pants.png.mcmeta",
+        "Nexo/pack/assets/persona/textures/item/persona/pants/_icon.png",
+        "Nexo/pack/assets/persona/models/item/persona/pants_icon.json",
+        "Nexo/pack/assets/persona/items/pants.json",
+        "Nexo/pack/assets/persona/textures/item/persona/pants_armor_layer_2.png",
+        "Nexo/items/persona_cosmetics.yml"
+      ],
+      "diagnostics": [
+        {
+          "level": "info",
+          "code": "wear.limb_slot",
+          "message": "Worn on the legs (trousers) through a 1.21.4+ equipment layer baked from the source geometry."
+        }
+      ]
+    },
+    {
+      "id": "shirt",
+      "name": "shirt",
+      "sourceZip": "shirt.zip",
+      "category": "body",
+      "wearMode": "limb_slot",
+      "status": "wearable",
+      "dependencies": [],
+      "files": [
+        "Nexo/pack/assets/persona/models/item/persona/shirt.json",
+        "Nexo/pack/assets/persona/textures/item/persona/shirt/shirt.png",
+        "Nexo/pack/assets/persona/textures/item/persona/shirt/shirt.png.mcmeta",
+        "Nexo/pack/assets/persona/textures/item/persona/shirt/_icon.png",
+        "Nexo/pack/assets/persona/models/item/persona/shirt_icon.json",
+        "Nexo/pack/assets/persona/items/shirt.json",
+        "Nexo/pack/assets/persona/textures/item/persona/shirt_armor_layer_1.png",
+        "Nexo/items/persona_cosmetics.yml"
+      ],
+      "diagnostics": [
+        {
+          "level": "info",
+          "code": "convert.reconstructed",
+          "message": "Part of this model was reconstructed from texture layers, not converted from source geometry"
+        },
+        {
+          "level": "info",
+          "code": "wear.limb_slot",
+          "message": "Worn on the chest (shirt) through a 1.21.4+ equipment layer baked from the source texture and geometry."
+        }
+      ]
+    }
+  ],
+  "diagnostics": [],
+  "validation": {
+    "ok": true,
+    "checks": 317,
+    "summary": "317 structural checks, 0 error(s), 1 warning(s). Structural validation does not replace in-game testing.",
+    "issues": [
+      {
+        "level": "warning",
+        "cosmetic": "wave",
+        "message": "Not exported for this plugin: nexo.no_emotes"
+      }
+    ]
+  }
+}

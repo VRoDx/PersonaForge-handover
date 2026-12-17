@@ -1,0 +1,24 @@
+equipments:
+  persona:shirt:
+    type: component
+    humanoid: persona:entity/equipment/humanoid/shirt
+items:
+  persona:shirt:
+    material: paper
+    model:
+      type: minecraft:select
+      property: minecraft:display_context
+      cases:
+        - when:
+            - gui
+          model:
+            type: minecraft:model
+            path: persona:item/persona/shirt_icon
+      fallback:
+        type: minecraft:model
+        path: persona:item/persona/shirt
+    data:
+      item-name: <!i><white>shirt
+      equippable:
+        slot: chest
+        asset_id: persona:shirt

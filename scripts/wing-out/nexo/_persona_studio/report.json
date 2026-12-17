@@ -1,0 +1,43 @@
+{
+  "generator": "Persona Studio",
+  "target": {
+    "plugin": "nexo",
+    "pluginVersion": "1.8",
+    "mcVersion": "1.21.11",
+    "namespace": "persona",
+    "rotationMode": "multi_axis"
+  },
+  "cosmetics": [
+    {
+      "id": "wings",
+      "name": "Wings",
+      "sourceZip": "Wings (persona).zip",
+      "category": "back",
+      "wearMode": "back_armor_stand",
+      "status": "wearable_with_dependency",
+      "dependencies": [
+        "HMCCosmetics",
+        "HibiscusCommons"
+      ],
+      "files": [
+        "Nexo/pack/assets/persona/models/item/persona/wings.json",
+        "Nexo/pack/assets/persona/textures/item/persona/wings/wings.png",
+        "Nexo/pack/assets/persona/textures/item/persona/wings/wings.png.mcmeta",
+        "Nexo/pack/assets/persona/textures/item/persona/wings/_icon.png",
+        "Nexo/pack/assets/persona/models/item/persona/wings_icon.json",
+        "Nexo/pack/assets/persona/items/wings.json",
+        "Nexo/items/persona_cosmetics.yml",
+        "HMCCosmetics/cosmetics/persona_backpacks.yml",
+        "HMCCosmetics/menus/persona_backpacks.yml"
+      ],
+      "diagnostics": []
+    }
+  ],
+  "diagnostics": [],
+  "validation": {
+    "ok": true,
+    "checks": 89,
+    "summary": "89 structural checks, 0 error(s), 0 warning(s). Structural validation does not replace in-game testing.",
+    "issues": []
+  }
+}

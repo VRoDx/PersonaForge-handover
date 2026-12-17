@@ -1,0 +1,24 @@
+{
+  "name": "persona-studio",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "build": "npm run build -w @persona-studio/engine && npm run build -w @persona-studio/web",
+    "typecheck": "npm run build -w @persona-studio/engine && npm run typecheck -w @persona-studio/server",
+    "test": "npm test -w @persona-studio/engine",
+    "dev:server": "npm run dev -w @persona-studio/server",
+    "dev:web": "npm run dev -w @persona-studio/web",
+    "start": "npm run start -w @persona-studio/server",
+    "convert": "node --import tsx packages/engine/src/cli.ts"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.65.0"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true
+  }
+}

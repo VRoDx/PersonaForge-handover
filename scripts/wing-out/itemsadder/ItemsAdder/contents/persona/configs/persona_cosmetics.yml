@@ -1,0 +1,9 @@
+info:
+  namespace: persona
+items:
+  wings:
+    name: Wings
+    material: PAPER
+    graphics:
+      icon: item/persona/wings/_icon
+      model: item/persona/wings

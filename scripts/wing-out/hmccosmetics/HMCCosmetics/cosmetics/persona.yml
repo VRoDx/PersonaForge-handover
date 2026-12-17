@@ -1,0 +1,8 @@
+persona_wings:
+  slot: BACKPACK
+  permission: hmccosmetics.cosmetic.persona_wings
+  item:
+    material: PAPER
+    model-id: persona:persona/wings
+    name: <!i><white>Wings
+    amount: 1

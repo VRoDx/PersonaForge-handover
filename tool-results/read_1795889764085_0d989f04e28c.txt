@@ -1,0 +1,493 @@
+     1→import type { FaceName, IrCube, IrModel, IrTexture, PersonaCosmetic } from '../ir/types.js';
+     2→import { FACE_NAMES } from '../ir/types.js';
+     3→import { decodePng, encodePng, newImage, type RgbaImage } from '../source/png.js';
+     4→
+     5→/**
+     6→ * Java armour/equipment layers (Minecraft 1.21.4+).
+     7→ *
+     8→ * Persona limb pieces (shirts, trousers, boots, dresses, hoodies) follow limbs in Bedrock; Java cannot
+     9→ * attach 3D item models to limbs, but the 1.21.4 `minecraft:equippable` component with an `asset_id`
+    10→ * renders a flat "equipment layer" on the chest, legs and feet slots — the same medium vanilla armour
+    11→ * uses. The layer texture is the classic 64x32 armour sheet with one box region per part; the left arm
+    12→ * and left leg reuse the right limb's region mirrored, exactly like vanilla armour and player skins.
+    13→ * This baker projects the persona piece onto that sheet so the shirt is worn as a shirt, the trousers
+    14→ * as trousers and the boots as boots, each on its correct slot.
+    15→ */
+    16→
+    17→export type EquipmentSlot = 'chest' | 'legs' | 'feet';
+    18→
+    19→/** Box UV rectangles inside a 64x32 armour sheet, per rendered part (vanilla HumanoidArmorModel offsets). */
+    20→export const ARMOR_BOXES: Record<'head' | 'body' | 'arm' | 'leg', { u: number; v: number; dx: number; dy: number; dz: number }> = {
+    21→  head: { u: 0, v: 0, dx: 8, dy: 8, dz: 8 },
+    22→  body: { u: 16, v: 16, dx: 8, dy: 12, dz: 4 },
+    23→  arm: { u: 40, v: 16, dx: 4, dy: 12, dz: 4 },
+    24→  leg: { u: 0, v: 16, dx: 4, dy: 12, dz: 4 },
+    25→};
+    26→
+    27→/** Standard box-UV face rectangle for a box at (u, v) sized (dx, dy, dz).
+    28→ *  Segment order matches the engine's `headBoxFaces` convention (validated in game):
+    29→ *  east | north | west | south across the strip, mirrored up/down on the top row. */
+    30→export function boxRect(box: { u: number; v: number; dx: number; dy: number; dz: number }, f: FaceName): [number, number, number, number] {
+    31→  const { u, v, dx, dy, dz } = box;
+    32→  switch (f) {
+    33→    case 'east': return [u, v + dz, u + dz, v + dz + dy];
+    34→    case 'north': return [u + dz, v + dz, u + dz + dx, v + dz + dy];
+    35→    case 'west': return [u + dz + dx, v + dz, u + dz + dx + dz, v + dz + dy];
+    36→    case 'south': return [u + dz + dx + dz, v + dz, u + 2 * dz + 2 * dx, v + dz + dy];
+    37→    case 'up': return [u + dz + dx, v + dz, u + dz, v];
+    38→    case 'down': return [u + dz + dx + dx, v, u + dz + dx, v + dz];
+    39→  }
+    40→}
+    41→
+    42→/** Persona/skin box origins in the 64x64 per-frame skin layout (used by the legacy path only). */
+    43→const SKIN_BOXES: Record<string, { u: number; v: number }> = {
+    44→  body: { u: 16, v: 16 }, armRight: { u: 40, v: 16 }, legRight: { u: 0, v: 16 },
+    45→  bodyOverlay: { u: 16, v: 32 }, armRightOverlay: { u: 40, v: 32 }, legRightOverlay: { u: 0, v: 32 },
+    46→  armLeft: { u: 32, v: 48 }, legLeft: { u: 16, v: 48 },
+    47→  armLeftOverlay: { u: 48, v: 48 }, legLeftOverlay: { u: 0, v: 48 },
+    48→};
+    49→
+    50→/**
+    51→ * Persona body-layer sheets: a 2x2 grid of 64x64 tiles (one per Bedrock body size), every tile carrying
+    52→ * the head-less skin layout shifted up one head row. Tile 0 layout (validated against trousers, jeans,
+    53→ * suit, shirt, tattoo and pyjama sources with 90-100% art coverage):
+    54→ *   row 1 (y 0..16):  armLeft(0,0)  body(16,0)  armRight(40,0)
+    55→ *   row 2 (y 16..32): armLeftOv(0,16) bodyOv(16,16) armRightOv(40,16)
+    56→ *   row 3 (y 32..48): legRight(16,32)  legLeft(32,32)
+    57→ *   row 4 (y 48..64): legRightOv(16,48) legLeftOv(32,48)
+    58→ */
+    59→export interface PersonaTileBox { u: number; v: number; dx: number; dy: number; dz: number; limb: 'body' | 'armRight' | 'armLeft' | 'legRight' | 'legLeft'; overlay: boolean }
+    60→export const PERSONA_TILE_BOXES: PersonaTileBox[] = [
+    61→  { u: 0, v: 0, dx: 4, dy: 12, dz: 4, limb: 'armLeft', overlay: false },
+    62→  { u: 16, v: 0, dx: 8, dy: 12, dz: 4, limb: 'body', overlay: false },
+    63→  { u: 40, v: 0, dx: 4, dy: 12, dz: 4, limb: 'armRight', overlay: false },
+    64→  { u: 0, v: 16, dx: 4, dy: 12, dz: 4, limb: 'armLeft', overlay: true },
+    65→  { u: 16, v: 16, dx: 8, dy: 12, dz: 4, limb: 'body', overlay: true },
+    66→  { u: 40, v: 16, dx: 4, dy: 12, dz: 4, limb: 'armRight', overlay: true },
+    67→  { u: 16, v: 32, dx: 4, dy: 12, dz: 4, limb: 'legRight', overlay: false },
+    68→  { u: 32, v: 32, dx: 4, dy: 12, dz: 4, limb: 'legLeft', overlay: false },
+    69→  { u: 16, v: 48, dx: 4, dy: 12, dz: 4, limb: 'legRight', overlay: true },
+    70→  { u: 32, v: 48, dx: 4, dy: 12, dz: 4, limb: 'legLeft', overlay: true },
+    71→];
+    72→
+    73→/** Size of one body-size tile inside a body-layer frame: frames are exactly two tiles wide (128px+). */
+    74→export const personaTileSize = (frameWidth: number): number => (frameWidth >= 128 && frameWidth % 128 === 0 ? frameWidth / 2 : frameWidth);
+    75→
+    76→export interface EquipmentPiece {
+    77→  slot: EquipmentSlot;
+    78→  /** Humanoid layer PNG (chest slot; also the boots sheet for the feet slot). */
+    79→  humanoid?: Uint8Array;
+    80→  /** Leggings layer PNG (legs slot). */
+    81→  humanoidLeggings?: Uint8Array;
+    82→  fromTexture: boolean;
+    83→  fromGeometry: boolean;
+    84→  animated: boolean;
+    85→  frameCount: number;
+    86→  warnings: string[];
+    87→}
+    88→
+    89→/** Which armour limb a persona skeleton bone (or its geometry bone) paints onto. */
+    90→export const LIMB_OF_BONE: Record<string, 'head' | 'body' | 'armRight' | 'armLeft' | 'legRight' | 'legLeft'> = {
+    91→  head: 'head', helmet: 'head', hat: 'head',
+    92→  body: 'body', bodyArmor: 'body', belt: 'body', hip: 'body', waist: 'body',
+    93→  rightArm: 'armRight', rightArmArmor: 'armRight', rightSleeve: 'armRight', rightItem: 'armRight',
+    94→  leftArm: 'armLeft', leftArmArmor: 'armLeft', leftSleeve: 'armLeft', leftItem: 'armLeft',
+    95→  rightLeg: 'legRight', rightLegging: 'legRight', rightSock: 'legRight', rightBoot: 'legRight', rightPants: 'legRight',
+    96→  leftLeg: 'legLeft', leftLegging: 'legLeft', leftSock: 'legLeft', leftBoot: 'legLeft', leftPants: 'legLeft',
+    97→};
+    98→
+    99→/** Cube count per player limb for a model — the ground truth for which armour slot a piece can wear. */
+   100→export function zoneCubesOf(model: IrModel | undefined): Record<string, number> {
+   101→  const zones: Record<string, number> = {};
+   102→  if (!model) return zones;
+   103→  for (const b of model.bones) {
+   104→    if (!b.cubes.length) continue;
+   105→    const limb = LIMB_OF_BONE[b.skeletonParent ?? ''] ?? LIMB_OF_BONE[b.name];
+   106→    if (limb) zones[limb] = (zones[limb] ?? 0) + b.cubes.length;
+   107→  }
+   108→  return zones;
+   109→}
+   110→
+   111→/** Fuzzy limb detection for bone names the persona authors invent (coat_tail, shoulder_pad_1, ...). */
+   112→function fuzzyLimb(name: string): 'head' | 'body' | 'armRight' | 'armLeft' | 'legRight' | 'legLeft' | undefined {
+   113→  const n = name.toLowerCase();
+   114→  const left = /(^|[^a-z])l(eft)?([^a-z]|$)/.test(n) || /left/.test(n);
+   115→  const right = /(^|[^a-z])r(ight)?([^a-z]|$)/.test(n) || /right/.test(n);
+   116→  if (/hood|helmet|hat(?!e)|head|mask|crown|horn|ear|glasses|goggle/.test(n)) return 'head';
+   117→  if (/sleeve|arm|hand|glove|cuff|shoulder|bracer/.test(n)) return left ? 'armLeft' : right ? 'armRight' : undefined;
+   118→  if (/leg|pant|trouser|jean|sock|boot|shoe|knee|thigh/.test(n)) return left ? 'legLeft' : right ? 'legRight' : undefined;
+   119→  if (/body|torso|coat|jacket|shirt|vest|chest|belt|hip|waist|dress|skirt|suit|armor|armour|apron|cape/.test(n)) return 'body';
+   120→  return undefined;
+   121→}
+   122→
+   123→/**
+   124→ * Resolves which armour limb a bone paints onto: exact canonical name, then the skeleton-parent chain,
+   125→ * then a fuzzy name match, and finally the bone's own name. `undefined` lets the caller fall back to
+   126→ * the cube's position on the player body, so decorative sub-bones never get silently dropped.
+   127→ */
+   128→export function resolveLimb(b: { name: string; skeletonParent?: string }, bones: Map<string, { name: string; skeletonParent?: string }>): 'head' | 'body' | 'armRight' | 'armLeft' | 'legRight' | 'legLeft' | undefined {
+   129→  const chain: string[] = [b.name];
+   130→  let cur = b.skeletonParent;
+   131→  for (let i = 0; cur && i < 16; i++) {
+   132→    chain.push(cur);
+   133→    const hit = LIMB_OF_BONE[cur];
+   134→    if (hit) return hit;
+   135→    cur = bones.get(cur)?.skeletonParent;
+   136→  }
+   137→  for (const n of chain) {
+   138→    const hit = LIMB_OF_BONE[n] ?? fuzzyLimb(n);
+   139→    if (hit) return hit;
+   140→  }
+   141→  return undefined;
+   142→}
+   143→
+   144→/** Persona skeleton bone (or geometry bone) → body limb it paints onto (see LIMB_OF_BONE). */
+   145→const armourBoxOf = (limb: string): 'head' | 'body' | 'arm' | 'leg' =>
+   146→  limb === 'head' ? 'head' : limb === 'body' ? 'body' : limb.startsWith('arm') ? 'arm' : 'leg';
+   147→const isLeft = (limb: string) => limb === 'armLeft' || limb === 'legLeft';
+   148→
+   149→const hasPixels = (img: RgbaImage, x0: number, y0: number, w: number, h: number): boolean => {
+   150→  for (let y = Math.max(0, y0); y < Math.min(img.height, y0 + h); y++) for (let x = Math.max(0, x0); x < Math.min(img.width, x0 + w); x++) if (img.data[(y * img.width + x) * 4 + 3] > 0) return true;
+   151→  return false;
+   152→};
+   153→
+   154→interface Patch { w: number; h: number; px: Uint8ClampedArray }
+   155→
+   156→/** Samples a UV rect (texel space, mirrored rects normalised) into a patch, no orientation changes. */
+   157→function samplePatch(img: RgbaImage, uv: [number, number, number, number]): Patch {
+   158→  let [x0, y0, x1, y1] = uv;
+   159→  const w = Math.max(1, Math.round(Math.abs(x1 - x0))), h = Math.max(1, Math.round(Math.abs(y1 - y0)));
+   160→  const px = new Uint8ClampedArray(w * h * 4);
+   161→  for (let j = 0; j < h; j++) for (let i = 0; i < w; i++) {
+   162→    const sx = Math.min(img.width - 1, Math.max(0, Math.round(x0 + (i * (x1 - x0)) / w)));
+   163→    const sy = Math.min(img.height - 1, Math.max(0, Math.round(y0 + (j * (y1 - y0)) / h)));
+   164→    const s = (sy * img.width + sx) * 4, d = (j * w + i) * 4;
+   165→    px[d] = img.data[s]; px[d + 1] = img.data[s + 1]; px[d + 2] = img.data[s + 2]; px[d + 3] = img.data[s + 3];
+   166→  }
+   167→  return { w, h, px };
+   168→}
+   169→
+   170→function flipX(p: Patch): Patch {
+   171→  const out = new Uint8ClampedArray(p.px.length);
+   172→  for (let j = 0; j < p.h; j++) for (let i = 0; i < p.w; i++) {
+   173→    const s = (j * p.w + i) * 4, d = (j * p.w + (p.w - 1 - i)) * 4;
+   174→    out[d] = p.px[s]; out[d + 1] = p.px[s + 1]; out[d + 2] = p.px[s + 2]; out[d + 3] = p.px[s + 3];
+   175→  }
+   176→  return { w: p.w, h: p.h, px: out };
+   177→}
+   178→
+   179→function flipY(p: Patch): Patch {
+   180→  const out = new Uint8ClampedArray(p.px.length);
+   181→  for (let j = 0; j < p.h; j++) for (let i = 0; i < p.w; i++) {
+   182→    const s = (j * p.w + i) * 4, d = ((p.h - 1 - j) * p.w + i) * 4;
+   183→    out[d] = p.px[s]; out[d + 1] = p.px[s + 1]; out[d + 2] = p.px[s + 2]; out[d + 3] = p.px[s + 3];
+   184→  }
+   185→  return { w: p.w, h: p.h, px: out };
+   186→}
+   187→
+   188→/** Scales a 64-space rect into a texture whose frame is k texels per skin pixel. */
+   189→const scaleRect = (r: [number, number, number, number], k: number): [number, number, number, number] =>
+   190→  k === 1 ? r : [r[0] * k, r[1] * k, r[2] * k, r[3] * k];
+   191→
+   192→/** Stretches a patch onto a target rect; transparent source pixels keep what is underneath. */
+   193→function paintRect(dst: RgbaImage, rect: [number, number, number, number], patch: Patch): void {
+   194→  const [x0, y0, x1, y1] = rect;
+   195→  const w = Math.max(1, Math.round(Math.abs(x1 - x0))), h = Math.max(1, Math.round(Math.abs(y1 - y0)));
+   196→  for (let j = 0; j < h; j++) for (let i = 0; i < w; i++) {
+   197→    const sx = Math.min(patch.w - 1, Math.floor((i * patch.w) / w)), sy = Math.min(patch.h - 1, Math.floor((j * patch.h) / h));
+   198→    const s = (sy * patch.w + sx) * 4;
+   199→    if (patch.px[s + 3] === 0) continue;
+   200→    const x = Math.round(Math.min(x0, x1)) + i, y = Math.round(Math.min(y0, y1)) + j;
+   201→    if (x < 0 || y < 0 || x >= dst.width || y >= dst.height) continue;
+   202→    const d = (y * dst.width + x) * 4;
+   203→    dst.data[d] = patch.px[s]; dst.data[d + 1] = patch.px[s + 1]; dst.data[d + 2] = patch.px[s + 2]; dst.data[d + 3] = patch.px[s + 3];
+   204→  }
+   205→}
+   206→
+   207→/** Frame 0 of a (possibly animated) texture sheet. */
+   208→function frame0(img: RgbaImage, t: IrTexture): RgbaImage {
+   209→  if (t.frameCount <= 1) return img;
+   210→  return { width: t.frameWidth, height: t.frameHeight, data: img.data.subarray(0, t.frameWidth * t.frameHeight * 4) };
+   211→}
+   212→
+   213→/** Paints one limb's box faces from a persona body-layer tile into an armour sheet (base before overlay, left before right). */
+   214→function paintTileBox(dst: RgbaImage, tile: RgbaImage, k: number, box: PersonaTileBox): void {
+   215→  for (const f of FACE_NAMES) {
+   216→    const patch = samplePatch(tile, scaleRect(boxRect({ u: box.u, v: box.v, dx: box.dx, dy: box.dy, dz: box.dz }, f), k));
+   217→    paintRect(dst, boxRect(ARMOR_BOXES[armourBoxOf(box.limb)], f), patch);
+   218→  }
+   219→}
+   220→
+   221→/** Paints the persona body-layer tile regions of the given limbs into both armour sheets. */
+   222→function paintPersonaTile(dst: RgbaImage, tile: RgbaImage, k: number, limbs: Array<'body' | 'armRight' | 'armLeft' | 'legRight' | 'legLeft'>): boolean {
+   223→  // Limb order matters: the armour sheet has ONE arm/leg box shared by both sides — the right side is
+   224→  // painted last so it wins, matching vanilla's convention of mirroring the right box for the left limb.
+   225→  const order: Array<'body' | 'armRight' | 'armLeft' | 'legRight' | 'legLeft'> = ['body', 'armLeft', 'armRight', 'legLeft', 'legRight'];
+   226→  let any = false;
+   227→  for (const limb of order) {
+   228→    if (!limbs.includes(limb)) continue;
+   229→    for (const box of PERSONA_TILE_BOXES.filter((b) => b.limb === limb)) {
+   230→      paintTileBox(dst, tile, k, box);
+   231→      any = true;
+   232→    }
+   233→  }
+   234→  return any;
+   235→}
+   236→
+   237→/** Rotates a patch by 90° steps (persona UV rotations). */
+   238→function rotatePatch(p: Patch, quarterTurns: number): Patch {
+   239→  let out = p;
+   240→  for (let i = 0; i < ((quarterTurns % 4) + 4) % 4; i++) {
+   241→    const rot = new Uint8ClampedArray(out.px.length);
+   242→    for (let j = 0; j < out.h; j++) for (let i2 = 0; i2 < out.w; i2++) {
+   243→      const s = (j * out.w + i2) * 4, d = (i2 * out.h + (out.h - 1 - j)) * 4;
+   244→      rot[d] = out.px[s]; rot[d + 1] = out.px[s + 1]; rot[d + 2] = out.px[s + 2]; rot[d + 3] = out.px[s + 3];
+   245→    }
+   246→    out = { w: out.h, h: out.w, px: rot };
+   247→  }
+   248→  return out;
+   249→}
+   250→
+   251→/** Persona/skin player-space box of each armour limb (right limbs sit at negative x, front = -z). */
+   252→const LIMB_IR: Record<'head' | 'body' | 'armRight' | 'armLeft' | 'legRight' | 'legLeft', { min: [number, number, number]; max: [number, number, number] }> = {
+   253→  head: { min: [-4, 24, -4], max: [4, 32, 4] },
+   254→  body: { min: [-4, 12, -2], max: [4, 24, 2] },
+   255→  armRight: { min: [-8, 12, -2], max: [-4, 24, 2] },
+   256→  armLeft: { min: [4, 12, -2], max: [8, 24, 2] },
+   257→  legRight: { min: [-4, 0, -2], max: [0, 12, 2] },
+   258→  legLeft: { min: [0, 0, -2], max: [4, 12, 2] },
+   259→};
+   260→
+   261→const EPS = 0.01;
+   262→
+   263→/**
+   264→ * Paints a geometry cube's faces onto the armour box of the limb it wraps, POSITION-ACCURATELY.
+   265→ *
+   266→ * Each face is projected onto the limb's box region only where the cube actually lies: a boot foot
+   267→ * (2 px tall) lands on the bottom rows of the leg box instead of being stretched over all 12 rows,
+   268→ * a hand tattoo lands on the hand area of the arm box. A face is painted only when it is visible
+   269→ * from outside the limb volume (its plane sits on or beyond the limb surface along its normal) and
+   270→ * its span actually overlaps the limb box along both in-plane axes — otherwise it was occluded in
+   271→ * the source and painting it would smear art over the worn layer. Faces sticking out past the limb
+   272→ * (toes, brims) clamp to the limb box; a span that merely touches the box edge keeps a 1 px strip.
+   273→ * `samplePatch` yields the content as Bedrock displays it; the armour sheet's left-limb region is
+   274→ * rendered mirrored by the client, so left limbs are mapped through mirrored x (and east/west face
+   275→ * swap) with the patch flipped to compensate. Per-face UV rotations are applied before painting.
+   276→ */
+   277→function paintCube(dst: RgbaImage, cube: IrCube, limb: string, tex: RgbaImage): void {
+   278→  const armourBox = ARMOR_BOXES[armourBoxOf(limb)];
+   279→  const ir = LIMB_IR[limb as keyof typeof LIMB_IR];
+   280→  if (!armourBox || !ir) return;
+   281→  const left = isLeft(limb);
+   282→  const [L0, L1] = [ir.min, ir.max];
+   283→  // Left limbs are sampled mirrored by the client: fold them into the right limb's space.
+   284→  const fx = (p: number) => (left ? -p : p);
+   285→  const cFrom: [number, number, number] = [fx(cube.from[0]), cube.from[1], cube.from[2]];
+   286→  const cTo: [number, number, number] = [fx(cube.to[0]), cube.to[1], cube.to[2]];
+   287→  for (const [f, face] of Object.entries(cube.faces) as Array<[FaceName, NonNullable<IrCube['faces'][FaceName]>]>) {
+   288→    if (!face) continue;
+   289→    // Face name after the left-limb fold (x mirror swaps east and west).
+   290→    const ef: FaceName = left ? (f === 'east' ? 'west' : f === 'west' ? 'east' : f) : f;
+   291→    let visible = false, plane = 0;
+   292→    switch (ef) {
+   293→      case 'north': plane = cFrom[2]; visible = plane <= L0[2] + EPS; break;
+   294→      case 'south': plane = cTo[2]; visible = plane >= L1[2] - EPS; break;
+   295→      case 'east': plane = cTo[0]; visible = plane >= L1[0] - EPS; break;
+   296→      case 'west': plane = cFrom[0]; visible = plane <= L0[0] + EPS; break;
+   297→      case 'up': plane = cTo[1]; visible = plane >= L1[1] - EPS; break;
+   298→      case 'down': plane = cFrom[1]; visible = plane <= L0[1] + EPS; break;
+   299→    }
+   300→    if (!visible) continue;
+   301→    // In-plane axes of the face and the cube's span on them (A = horizontal, B = vertical).
+   302→    let aAxis = 0, bAxis = 1;
+   303→    if (ef === 'east' || ef === 'west') { aAxis = 2; bAxis = 1; }
+   304→    else if (ef === 'up' || ef === 'down') { aAxis = 0; bAxis = 2; }
+   305→    let a0 = Math.max(cFrom[aAxis], L0[aAxis]), a1 = Math.min(cTo[aAxis], L1[aAxis]);
+   306→    let b0 = Math.max(cFrom[bAxis], L0[bAxis]), b1 = Math.min(cTo[bAxis], L1[bAxis]);
+   307→    if (cTo[aAxis] < L0[aAxis] || cFrom[aAxis] > L1[aAxis]) continue; // disjoint from the limb: occluded elsewhere
+   308→    if (cTo[bAxis] < L0[bAxis] || cFrom[bAxis] > L1[bAxis]) continue;
+   309→    if (a1 - a0 < 1e-6) { a0 = Math.min(Math.max(a0, L0[aAxis]), L1[aAxis] - 1); a1 = a0 + 1; }
+   310→    if (b1 - b0 < 1e-6) { b0 = Math.min(Math.max(b0, L0[bAxis]), L1[bAxis] - 1); b1 = b0 + 1; }
+   311→    const rect = boxRect(armourBox, ef);
+   312→    // Map a span onto the face rect: u(p) = rx0 + (rx1-rx0) * fracTL(p), per the client's corner order.
+   313→    const frac = (axis: 0 | 1 | 2, p: number, fromTLMax: boolean) =>
+   314→      fromTLMax ? (L1[axis] - p) / (L1[axis] - L0[axis]) : (p - L0[axis]) / (L1[axis] - L0[axis]);
+   315→    let aFromTLMax: boolean, bFromTLMax: boolean;
+   316→    switch (ef) {
+   317→      case 'north': aFromTLMax = true; bFromTLMax = true; break;   // TL = (maxX, maxY)
+   318→      case 'south': aFromTLMax = false; bFromTLMax = true; break;  // TL = (minX, maxY)
+   319→      case 'east': aFromTLMax = true; bFromTLMax = true; break;    // TL = (maxZ, maxY)
+   320→      case 'west': aFromTLMax = false; bFromTLMax = true; break;   // TL = (minZ, maxY)
+   321→      case 'up': aFromTLMax = false; bFromTLMax = false; break;    // TL = (minX, minZ)
+   322→      case 'down': aFromTLMax = false; bFromTLMax = true; break;   // TL = (minX, maxZ)
+   323→    }
+   324→    const u0 = rect[0] + (rect[2] - rect[0]) * frac(aAxis as 0 | 1 | 2, a0, aFromTLMax);
+   325→    const u1 = rect[0] + (rect[2] - rect[0]) * frac(aAxis as 0 | 1 | 2, a1, aFromTLMax);
+   326→    const v0 = rect[1] + (rect[3] - rect[1]) * frac(bAxis as 0 | 1 | 2, b0, bFromTLMax);
+   327→    const v1 = rect[1] + (rect[3] - rect[1]) * frac(bAxis as 0 | 1 | 2, b1, bFromTLMax);
+   328→    let patch = samplePatch(tex, face.uv);
+   329→    if (face.rotation) patch = rotatePatch(patch, Math.round(face.rotation / 90));
+   330→    if (face.uv[3] < face.uv[1]) patch = flipY(patch);
+   331→    if (left) patch = flipX(patch);
+   332→    paintRect(dst, [u0, v0, u1, v1], patch);
+   333→  }
+   334→}
+   335→
+   336→/**
+   337→ * Chooses the equipment slot from the limbs the model actually paints (zone cubes = ground truth),
+   338→ * falling back to the reconciled classification and then the metadata piece type.
+   339→ */
+   340→export function equipmentSlotFor(cos: PersonaCosmetic, model?: IrModel): EquipmentSlot | null {
+   341→  const zones = zoneCubesOf(model);
+   342→  const arms = (zones.armRight ?? 0) + (zones.armLeft ?? 0);
+   343→  const legs = (zones.legRight ?? 0) + (zones.legLeft ?? 0);
+   344→  const t = cos.metadata.pieceType;
+   345→  if (t === 'persona_feet') return 'feet';
+   346→  if (arms && legs) return arms >= legs ? 'chest' : 'legs';
+   347→  if (arms) return 'chest';
+   348→  if (legs) return 'legs';
+   349→  const c = cos.classification.category;
+   350→  if (c === 'legs') return 'legs';
+   351→  if (c === 'feet') return 'feet';
+   352→  if (c === 'body' || c === 'arms') return 'chest';
+   353→  if (t === 'persona_bottom' || t === 'persona_legs' || t === 'persona_high_pants') return 'legs';
+   354→  if (t === 'persona_top' || t === 'persona_dress' || t === 'persona_outerwear' || t === 'persona_hood' || t === 'persona_arms' || t === 'persona_hand') return 'chest';
+   355→  return null;
+   356→}
+   357→
+   358→export interface BakeEquipmentOptions {
+   359→  /** Force the slot instead of deriving it (used by split companions). */
+   360→  slot?: EquipmentSlot;
+   361→  /** Restrict the painted limbs (used by split companions, e.g. legs-only). */
+   362→  limbs?: Array<'body' | 'armRight' | 'armLeft' | 'legRight' | 'legLeft'>;
+   363→}
+   364→
+   365→/**
+   366→ * Projects a persona piece onto the Java armour sheets. Body-layer tiles and geometry cubes are
+   367→ * painted into the limb box regions of 64x32 sheets: chest (humanoid), legs (humanoid_leggings) and
+   368→ * boots (the humanoid sheet's leg region). Animated sheets bake frame 0 — entity textures cannot
+   369→ * animate in vanilla Java — while the 3D display model and inventory preview keep the full animation.
+   370→ */
+   371→export function bakeEquipment(cos: PersonaCosmetic, model: IrModel | undefined, opts: BakeEquipmentOptions = {}): EquipmentPiece | null {
+   372→  const slot = opts.slot ?? equipmentSlotFor(cos, model);
+   373→  if (!slot) return null;
+   374→  const warnings: string[] = [];
+   375→  const humanoid = newImage(64, 32);
+   376→  const leggings = newImage(64, 32);
+   377→  const bodyLayerTex = cos.textures.find((t) => t.role === 'body_layer');
+   378→  const geoTex = cos.textures.find((t) => t.id === model?.textureId) ?? cos.textures.find((t) => t.role === 'geometry');
+   379→  let fromTexture = false, fromGeometry = false;
+   380→
+   381→  // Which limbs this slot actually renders; other regions are skipped so stray
+   382→  // skin-layer art cannot bleed onto the sheet.
+   383→  const slotLimbs: Array<'body' | 'armRight' | 'armLeft' | 'legRight' | 'legLeft'> = opts.limbs
+   384→    ?? (slot === 'chest'
+   385→      ? ['body', 'armRight', 'armLeft']
+   386→      : slot === 'legs'
+   387→        ? ['body', 'legRight', 'legLeft']
+   388→        : ['legRight', 'legLeft']);
+   389→
+   390→  if (bodyLayerTex) {
+   391→    try {
+   392→      const sheet = decodePng(bodyLayerTex.png);
+   393→      const frame = frame0(sheet, bodyLayerTex);
+   394→      const tileW = personaTileSize(bodyLayerTex.frameWidth);
+   395→      const k = tileW / 64;
+   396→      if (!Number.isInteger(k) || k < 1 || frame.height < 64 * k || frame.width < tileW) {
+   397→        warnings.push(`body layer ${bodyLayerTex.sourceFile} has an unexpected ${bodyLayerTex.frameWidth}x${bodyLayerTex.frameHeight} frame; it was not mapped onto the armour sheet`);
+   398→      } else {
+   399→        // Tile 0 = the primary body size. The tile carries the head-less skin layout (see PERSONA_TILE_BOXES).
+   400→        // The frame is row-major over its FULL width, so the left tile must be copied row by row —
+   401→        // a flat subarray of the first tileW*64*k pixels would grab the frame's top rows instead of
+   402→        // its left columns and the tile art (the real garment paint) would silently never land.
+   403→        const tile: RgbaImage = { width: tileW, height: 64 * k, data: new Uint8ClampedArray(tileW * 64 * k * 4) };
+   404→        for (let y = 0; y < 64 * k; y++) {
+   405→          const rowStart = y * frame.width * 4;
+   406→          tile.data.set(frame.data.subarray(rowStart, rowStart + tileW * 4), y * tileW * 4);
+   407→        }
+   408→        // Both sheets get every limb: the slot decides which sheet ships, and the body region
+   409→        // exists on both the humanoid and the leggings sheets.
+   410→        paintPersonaTile(humanoid, tile, k, slotLimbs);
+   411→        paintPersonaTile(leggings, tile, k, slotLimbs);
+   412→        fromTexture = true;
+   413→      }
+   414→    } catch (e) {
+   415→      warnings.push(`body layer ${bodyLayerTex.sourceFile} could not be decoded: ${(e as Error).message}`);
+   416→    }
+   417→  }
+   418→
+   419→  if (model && geoTex) {
+   420→    let tex: RgbaImage;
+   421→    try {
+   422→      tex = frame0(decodePng(geoTex.png), geoTex);
+   423→    } catch (e) {
+   424→      warnings.push(`texture ${geoTex.sourceFile} could not be decoded: ${(e as Error).message}`);
+   425→      tex = newImage(4, 4);
+   426→    }
+   427→    const boneMap = new Map(model.bones.map((b) => [b.name, { name: b.name, skeletonParent: b.skeletonParent }]));
+   428→    const cubes: Array<{ cube: IrCube; limb: string }> = [];
+   429→    const unmapped: string[] = [];
+   430→    for (const b of model.bones) {
+   431→      if (!b.cubes.length) continue;
+   432→      let limb = resolveLimb(b, boneMap);
+   433→      if (limb && !slotLimbs.includes(limb as 'body' | 'armRight' | 'armLeft' | 'legRight' | 'legLeft')) {
+   434→        // This bone belongs to another slot's limb (e.g. a head bone on a legs piece); it is
+   435→        // deliberately not painted here, the slot's own piece carries it after the split.
+   436→        limb = undefined;
+   437→      }
+   438→      for (const c of b.cubes) {
+   439→        let target = limb;
+   440→        if (!target) {
+   441→          // Position fallback: place the cube on the player limb it actually wraps, so decorative
+   442→          // sub-bones (coat tails, straps, buttons) land on the right limb instead of being dropped.
+   443→          // Right limbs sit at negative x in persona space, so cx < 0 is the RIGHT side.
+   444→          const cx = (c.from[0] + c.to[0]) / 2, cy = (c.from[1] + c.to[1]) / 2;
+   445→          if (cy < 12) target = cx < 0 ? 'legRight' : 'legLeft';
+   446→          else if (cy < 24) target = Math.abs(cx) > 4.5 ? (cx < 0 ? 'armRight' : 'armLeft') : 'body';
+   447→          else target = 'head';
+   448→          if (!slotLimbs.includes(target as 'body' | 'armRight' | 'armLeft' | 'legRight' | 'legLeft')) {
+   449→            unmapped.push(b.name);
+   450→            continue;
+   451→          }
+   452→        }
+   453→        cubes.push({ cube: c, limb: target });
+   454→      }
+   455→    }
+   456→    cubes.sort((a, b) => a.cube.inflate - b.cube.inflate);
+   457→    for (const { cube, limb } of cubes) {
+   458→      paintCube(humanoid, cube, limb, tex);
+   459→      paintCube(leggings, cube, limb, tex);
+   460→    }
+   461→    fromGeometry = cubes.length > 0;
+   462→    if (unmapped.length) {
+   463→      warnings.push(`Parts hanging off bones this slot cannot render (${[...new Set(unmapped)].join(', ')}) were not painted onto the armour layer; they stay on the 3D display model.`);
+   464→    }
+   465→    if (model.bones.some((b) => b.cubes.some((c) => c.rotation.some((v) => Math.abs(v) > 1e-6)))) {
+   466→      warnings.push('Rotated 3D parts (skirt flaps, straps) are projected flat onto the armour layer; the 3D display model keeps their shape when the item is held or shown.');
+   467→    }
+   468→  } else if (!fromTexture) {
+   469→    return null;
+   470→  }
+   471→
+   472→  const used = (img: RgbaImage) => img.data.some((v, i) => i % 4 === 3 && v > 0);
+   473→  const piece: EquipmentPiece = {
+   474→    slot,
+   475→    humanoid: used(humanoid) ? encodePng(humanoid) : undefined,
+   476→    humanoidLeggings: used(leggings) ? encodePng(leggings) : undefined,
+   477→    fromTexture, fromGeometry,
+   478→    animated: Math.max(bodyLayerTex?.frameCount ?? 1, geoTex?.frameCount ?? 1) > 1,
+   479→    frameCount: Math.max(bodyLayerTex?.frameCount ?? 1, geoTex?.frameCount ?? 1),
+   480→    warnings,
+   481→  };
+   482→  if (slot === 'chest' && !piece.humanoid && piece.humanoidLeggings) { piece.humanoid = piece.humanoidLeggings; }
+   483→  if (slot === 'legs' && !piece.humanoidLeggings && piece.humanoid) { piece.humanoidLeggings = piece.humanoid; }
+   484→  if (slot === 'feet' && !piece.humanoid && piece.humanoidLeggings) { piece.humanoid = piece.humanoidLeggings; }
+   485→  if (!piece.humanoid && !piece.humanoidLeggings) return null;
+   486→  if (slot === 'legs') piece.humanoid = undefined;
+   487→  if (slot !== 'legs') piece.humanoidLeggings = undefined;
+   488→  if (piece.animated) {
+   489→    warnings.push(`The source texture animates ${piece.frameCount} frames; Java armour layers cannot animate, so the worn layer shows frame 0. The 3D display model and the site preview keep the full animation.`);
+   490→  }
+   491→  return piece;
+   492→}
+   493→

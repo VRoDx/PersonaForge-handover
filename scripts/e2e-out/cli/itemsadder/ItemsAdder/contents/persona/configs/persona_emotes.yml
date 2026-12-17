@@ -1,0 +1,7 @@
+info:
+  namespace: persona
+emotes:
+  wave:
+    id: wave
+    enabled: true
+    can_player_move: false

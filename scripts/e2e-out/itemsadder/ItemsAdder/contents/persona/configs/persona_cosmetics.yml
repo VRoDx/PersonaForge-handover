@@ -1,0 +1,59 @@
+info:
+  namespace: persona
+equipments:
+  pants:
+    type: armor
+    layer_2: armor/pants/layer_2
+  shirt:
+    type: armor
+    layer_1: armor/shirt/layer_1
+  shirt_legs:
+    type: armor
+    layer_2: armor/shirt_legs/layer_2
+items:
+  static_cap:
+    name: Static Cap
+    material: PAPER
+    graphics:
+      icon: item/persona/static_cap/_icon
+      model: item/persona/static_cap
+    behaviours:
+      hat: true
+  wing:
+    name: wing
+    material: PAPER
+    graphics:
+      icon: item/persona/wing/wings
+      model: item/persona/wing
+    behaviours:
+      hat: true
+  pants:
+    name: pants
+    material: IRON_LEGGINGS
+    graphics:
+      icon: item/persona/pants/pants
+      model: item/persona/pants
+    equipment:
+      id: persona:pants
+      slot_attribute_modifiers:
+        armor: 0
+  shirt:
+    name: shirt
+    material: IRON_CHESTPLATE
+    graphics:
+      icon: item/persona/shirt/shirt
+      model: item/persona/shirt
+    equipment:
+      id: persona:shirt
+      slot_attribute_modifiers:
+        armor: 0
+  shirt_legs:
+    name: shirt — Legs
+    material: IRON_LEGGINGS
+    graphics:
+      icon: item/persona/shirt/shirt
+      model: item/persona/shirt_legs
+    equipment:
+      id: persona:shirt_legs
+      slot_attribute_modifiers:
+        armor: 0

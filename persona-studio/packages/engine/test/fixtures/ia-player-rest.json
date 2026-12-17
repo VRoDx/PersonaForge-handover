@@ -1,0 +1,181 @@
+[
+  {
+    "name": "hat_slot",
+    "boneType": "hatPivot",
+    "parents": [],
+    "pos": [
+      0,
+      -0.4755,
+      -0.0125
+    ],
+    "rot": [
+      0,
+      0,
+      0
+    ],
+    "scales": [
+      "1-1-1"
+    ]
+  },
+  {
+    "name": "left_arm_slot",
+    "boneType": "leftHandPivot",
+    "parents": [],
+    "pos": [
+      0.3844,
+      -0.538,
+      -0.0312
+    ],
+    "rot": [
+      0,
+      0,
+      0
+    ],
+    "scales": [
+      "1-1-1"
+    ]
+  },
+  {
+    "name": "right_arm_slot",
+    "boneType": "rightHandPivot",
+    "parents": [],
+    "pos": [
+      -0.2969,
+      -0.538,
+      -0.0312
+    ],
+    "rot": [
+      0,
+      0,
+      0
+    ],
+    "scales": [
+      "1-1-1"
+    ]
+  },
+  {
+    "name": "phead_0",
+    "boneType": "head",
+    "maxHeadRotX": 40,
+    "maxHeadRotY": 75,
+    "parents": [
+      "pbody_2",
+      "main"
+    ],
+    "pos": [
+      0,
+      -0.413,
+      0
+    ],
+    "rot": [
+      0,
+      0,
+      0
+    ],
+    "scales": [
+      "1-1-1"
+    ]
+  },
+  {
+    "name": "parm_left_3",
+    "boneType": "",
+    "parents": [
+      "pbody_2",
+      "main"
+    ],
+    "pos": [
+      0.3219,
+      -0.538,
+      0
+    ],
+    "rot": [
+      0,
+      0,
+      0
+    ],
+    "scales": [
+      "1-1-1"
+    ]
+  },
+  {
+    "name": "pbody_2",
+    "boneType": "",
+    "parents": [
+      "main"
+    ],
+    "pos": [
+      0,
+      -1.163,
+      0
+    ],
+    "rot": [
+      0,
+      0,
+      0
+    ],
+    "scales": [
+      "1-1-1"
+    ]
+  },
+  {
+    "name": "pleg_left_1",
+    "boneType": "",
+    "parents": [
+      "main"
+    ],
+    "pos": [
+      0.1125,
+      -1.163,
+      0
+    ],
+    "rot": [
+      0,
+      0,
+      0
+    ],
+    "scales": [
+      "1-1-1"
+    ]
+  },
+  {
+    "name": "pleg_right_5",
+    "boneType": "",
+    "parents": [
+      "main"
+    ],
+    "pos": [
+      -0.1187,
+      -1.163,
+      0
+    ],
+    "rot": [
+      0,
+      0,
+      0
+    ],
+    "scales": [
+      "1-1-1"
+    ]
+  },
+  {
+    "name": "parm_right_4",
+    "boneType": "",
+    "parents": [
+      "pbody_2",
+      "main"
+    ],
+    "pos": [
+      -0.3281,
+      -0.538,
+      0
+    ],
+    "rot": [
+      0,
+      0,
+      0
+    ],
+    "scales": [
+      "1-1-1"
+    ]
+  }
+]
